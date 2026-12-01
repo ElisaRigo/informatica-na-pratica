@@ -55,7 +55,7 @@ import fbAvatar6 from "@/versoes/homebackup/assets/avatar-6.jpg";
 import fbAvatar7 from "@/versoes/homebackup/assets/avatar-7.jpg";
 import fbAvatar8 from "@/versoes/homebackup/assets/avatar-8.jpg";
 
-import { openHotmartCheckout } from "@/versoes/homebackup/lib/checkoutTracking";
+import { openHotmartCheckout } from "./lib/checkoutTracking";
 import { HeroBonuses } from "@/versoes/homebackup/components/aprender/HeroBonuses";
 import { Button } from "@/components/ui/button";
 
@@ -1174,7 +1174,7 @@ const BonusBeneficios = () => {
         </div>
         <div className="hc3-offer mt-4 rounded-2xl border-2 border-dashed border-green-300 bg-green-50 px-4 py-4 text-center">
           <p className="text-base text-slate-600">Só os bônus valem <span className="font-bold line-through decoration-red-500 decoration-2">R$ 368</span></p>
-          <p className="mt-1 text-lg font-black leading-tight text-slate-900">Hoje você leva <span className="!text-green-700">tudo por R$ 297</span></p>
+          <p className="mt-1 text-lg font-black leading-tight text-slate-900">Hoje você leva <span className="!text-green-700">tudo por R$ 197</span></p>
           <Button onClick={openCheckout} className="hc3-offer-button cta-pulse mt-3 h-auto w-full gap-1.5 rounded-xl px-2 py-3.5 text-xl font-extrabold leading-tight min-[390px]:text-[22px]">
             <Monitor className="h-[1em] w-[1em] shrink-0" aria-hidden="true" />
             <span className="whitespace-nowrap">Quero tudo isso!</span>
@@ -1222,28 +1222,31 @@ const OFFER_SEALS = [
 ];
 
 const MiniValueSection = () => (
-  <section id="primeiro-valor" className="py-6 md:py-8 px-3">
-    <div className="hc3-offer relative mx-auto max-w-md overflow-hidden rounded-3xl border-4 border-border bg-background text-center text-foreground shadow-2xl">
-      <div className="bg-gradient-to-r from-blue-700 to-sky-600 px-4 py-2.5">
-        <p className="text-sm font-black uppercase tracking-wide !text-white">Oferta especial · Acesso vitalício</p>
+  <section id="primeiro-valor" className="py-8 md:py-10 px-3">
+    <div className="hc3-offer relative mx-auto max-w-lg overflow-hidden rounded-3xl border-4 border-border bg-background text-center text-foreground shadow-2xl">
+      <div className="bg-gradient-to-r from-red-600 to-rose-500 px-4 py-3">
+        <p className="flex items-center justify-center gap-2 font-black uppercase tracking-wide !text-white [font-size:min(5vw,20px)]">
+          <Clock className="h-[1.15em] w-[1.15em] shrink-0 animate-pulse" aria-hidden="true" />
+          Promoção por tempo limitado
+        </p>
       </div>
-      <div className="px-5 pb-6 pt-5">
-        <h2 className="text-2xl font-black leading-tight text-foreground">Curso Completo de Informática</h2>
-        <p className="mt-1 text-base text-muted-foreground">Do zero, com calma e no seu ritmo</p>
-        <div className="mt-5 rounded-2xl border-2 border-dashed border-green-300 bg-green-50/70 px-4 py-4">
-          <p className="text-lg text-muted-foreground">De <span className="font-bold line-through decoration-red-500 decoration-2">R$ 497,00</span> por apenas</p>
-          <p className="mt-1 text-6xl font-black leading-none text-success">R$ 297</p>
-          <p className="mt-2 text-lg text-muted-foreground">ou <strong className="text-foreground">12x de R$ 30,72</strong> no cartão</p>
-          <p className="mt-2 flex items-center justify-center gap-1.5 whitespace-nowrap font-bold !text-green-700 [font-size:min(4.2vw,17px)]">
+      <div className="px-5 pb-7 pt-6">
+        <h2 className="font-black leading-tight text-foreground [font-size:min(8.2vw,42px)]">Aprenda a usar o computador</h2>
+        <p className="mt-2 text-muted-foreground [font-size:min(4.8vw,19px)]">Do zero, com calma e sem medo de errar</p>
+        <div className="mt-6 rounded-2xl border-2 border-dashed border-green-300 bg-green-50/70 px-4 py-5">
+          <p className="text-muted-foreground [font-size:min(4.6vw,19px)]">De <span className="font-bold line-through decoration-red-500 decoration-2">R$ 497,00</span> por apenas</p>
+          <p className="mt-1 font-black leading-none text-success [font-size:min(21vw,92px)]">R$ 197</p>
+          <p className="mt-2 text-muted-foreground [font-size:min(4.4vw,18px)]">ou <strong className="text-foreground">12x de R$ 20,37</strong> no cartão</p>
+          <p className="mt-3 flex items-center justify-center gap-1.5 whitespace-nowrap font-bold !text-green-700 [font-size:min(4.6vw,18px)]">
             <Zap className="h-[1.2em] w-[1.2em] shrink-0 !text-green-700" aria-hidden="true" /> Acesso imediato
           </p>
-          <p className="mt-3 inline-flex items-center gap-2 rounded-full bg-amber-400 px-4 py-1.5 text-base font-black text-slate-900">
-            <CheckCircle2 className="h-5 w-5 shrink-0" /> Você economiza R$ 200
+          <p className="mt-4 inline-flex w-full items-center justify-center gap-2 rounded-full bg-amber-400 px-3 py-2 font-black text-slate-900 [font-size:min(4.6vw,18px)]">
+            <CheckCircle2 className="h-[1.2em] w-[1.2em] shrink-0" aria-hidden="true" /> Você economiza R$ 300
           </p>
         </div>
-        <p className="mt-3 text-base font-semibold text-foreground">Pagamento único · Seu para sempre</p>
+        <p className="mt-4 font-semibold text-foreground [font-size:min(4.6vw,18px)]">Pagamento único · Acesso vitalício</p>
         <div className="mt-4">
-          <Button onClick={openCheckout} className="hc3-offer-button cta-pulse h-auto w-full gap-1.5 rounded-xl px-2 py-4 text-xl font-extrabold leading-tight min-[360px]:text-[23px] min-[390px]:text-2xl md:text-[26px]">
+          <Button onClick={openCheckout} className="hc3-offer-button cta-pulse h-auto w-full gap-1.5 rounded-xl px-2 py-5 font-extrabold leading-tight [font-size:min(5.8vw,27px)]">
             <Monitor className="h-[1em] w-[1em] shrink-0" aria-hidden="true" />
             <span className="whitespace-nowrap">Quero começar agora!</span>
           </Button>
@@ -1257,7 +1260,7 @@ const MiniValueSection = () => (
           ))}
         </div>
         <div className="mt-5 rounded-2xl border-2 border-green-200 bg-green-50 px-2 py-3 text-center">
-          <p className="flex items-center justify-center gap-1.5 font-black uppercase !text-green-700 [font-size:min(3.7vw,17px)] whitespace-nowrap">
+          <p className="flex items-center justify-center gap-1.5 font-black uppercase !text-green-700 [font-size:min(3.3vw,17px)] whitespace-nowrap">
             <ShieldCheck className="h-[1.25em] w-[1.25em] shrink-0 !text-green-700" aria-hidden="true" /> Garantia incondicional de 7 dias
           </p>
           <p className="mt-2 [font-size:min(4vw,16px)] leading-snug !text-slate-700">
@@ -1275,7 +1278,7 @@ const Pricing = () => (
     <div className="container mx-auto px-4 max-w-3xl">
       <div className="text-center mb-8">
         <span className="inline-block bg-yellow-400 text-blue-900 text-xs font-black px-3 py-1.5 rounded-full mb-4 uppercase tracking-wide">
-          🔥 Oferta especial • 40% OFF
+          🔥 Oferta especial • 60% OFF
         </span>
         <h2 className="text-3xl md:text-5xl font-black mb-3">Garanta sua vaga hoje</h2>
         <p className="text-blue-100 text-base md:text-lg">Acesso vitalício • Comece agora mesmo</p>
@@ -1288,13 +1291,13 @@ const Pricing = () => (
         <div className="bg-slate-50 rounded-2xl p-6 text-center mb-6">
           <p className="text-slate-500 line-through text-lg md:text-xl mb-1">De R$ 497,00</p>
           <p className="text-sm text-slate-600 font-semibold mb-1">por apenas</p>
-          <p className="text-5xl md:text-7xl font-black text-green-600 leading-none">R$ 297</p>
+          <p className="text-5xl md:text-7xl font-black text-green-600 leading-none">R$ 197</p>
           <p className="text-amber-600 font-bold text-sm md:text-base mt-2 flex items-center justify-center gap-1.5">
             <span>🎁</span> Hoje você leva 4 bônus exclusivos
           </p>
           <p className="text-lg text-slate-700 mt-2">à vista no PIX</p>
           <p className="text-base text-slate-600 mt-1">
-            ou <strong className="text-slate-900">12x de R$ 30,72</strong> no cartão
+            ou <strong className="text-slate-900">12x de R$ 20,37</strong> no cartão
           </p>
         </div>
 
