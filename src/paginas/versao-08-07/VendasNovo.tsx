@@ -55,7 +55,7 @@ import fbAvatar6 from "@/versoes/v0607/assets/avatar-6.jpg";
 import fbAvatar7 from "@/versoes/v0607/assets/avatar-7.jpg";
 import fbAvatar8 from "@/versoes/v0607/assets/avatar-8.jpg";
 
-import { openHotmartCheckout } from "@/versoes/v0607/lib/checkoutTracking";
+import { openHotmartCheckout } from "./lib/checkoutTracking";
 import { HeroBonuses } from "@/versoes/v0607/components/aprender/HeroBonuses";
 import { QuizIdentificacao } from "@/versoes/v0607/components/aprender/QuizIdentificacao";
 
@@ -374,20 +374,23 @@ const AulaDemonstrativa = () => {
 // ───────────────────────── Mini Value Section (acima do Instructor) ─────────────────────────
 const MiniValueSection = () => {
   return (
-    <section id="primeiro-valor" className="py-4 md:py-6 bg-blue-50">
+    <section id="primeiro-valor" className="py-4 md:py-8 bg-blue-50">
       <div className="container mx-auto px-4 max-w-xl text-center">
+        <div className="inline-block bg-red-600 text-white text-[10px] md:text-xs font-black px-3 py-1 rounded-full mb-3 uppercase tracking-wider animate-pulse">
+          Condição Especial por Tempo Limitado
+        </div>
         <h2 className="text-slate-900 font-black text-xl md:text-2xl leading-tight">Curso Completo de Informática</h2>
         <p className="text-slate-500 text-sm md:text-base mt-1">+90 videoaulas • Suporte Direto • Acesso vitalício</p>
         <div className="w-16 h-1 bg-blue-500 rounded-full mx-auto mt-3 mb-5" />
         <p className="text-slate-500 text-sm md:text-base">
           de <span className="line-through text-slate-400">R$ 497,00</span> por apenas
         </p>
-        <p className="text-green-600 font-black text-4xl md:text-5xl leading-tight mt-1">R$ 297,00</p>
+        <p className="text-green-600 font-black text-4xl md:text-5xl leading-tight mt-1">R$ 197,00</p>
         <p className="text-amber-600 font-bold text-sm md:text-base mt-2 flex items-center justify-center gap-1.5">
           <span>🎁</span> Hoje você leva 4 bônus exclusivos
         </p>
         <p className="text-slate-600 text-base md:text-lg mt-1">
-          ou <span className="font-semibold text-slate-800">12x de R$ 30,72</span> no cartão
+          ou <span className="font-semibold text-slate-800">12x de R$ 20,37</span> no cartão
         </p>
         <p className="inline-flex items-center justify-center gap-1.5 text-slate-500 text-xs md:text-sm mt-2">
           <ShieldCheck className="w-3.5 h-3.5" /> Pagamento 100% seguro · Acesso imediato
@@ -891,11 +894,11 @@ const Pricing = () => (
   <section id="oferta" className="py-4 md:py-6 bg-gradient-to-b from-blue-600 to-blue-700 text-white">
     <div className="container mx-auto px-4 max-w-3xl">
       <div className="text-center mb-8">
-        <span className="inline-block bg-yellow-400 text-blue-900 text-xs font-black px-3 py-1.5 rounded-full mb-4 uppercase tracking-wide">
-          🔥 Oferta especial • 40% OFF
+        <span className="inline-block bg-red-600 text-white text-xs font-black px-3 py-1.5 rounded-full mb-4 uppercase tracking-wide animate-pulse">
+          🔥 ÚLTIMAS VAGAS COM DESCONTO EXTRA
         </span>
-        <h2 className="text-3xl md:text-5xl font-black mb-3">Garanta sua vaga hoje</h2>
-        <p className="text-blue-100 text-base md:text-lg">Acesso vitalício • Comece agora mesmo</p>
+        <h2 className="text-3xl md:text-5xl font-black mb-3">Promoção de R$ 197</h2>
+        <p className="text-blue-100 text-base md:text-lg">Aproveite enquanto o valor ainda não voltou para R$ 297</p>
       </div>
 
       <div className="bg-white text-slate-900 rounded-3xl shadow-2xl p-6 md:p-10 border-4 border-yellow-400">
@@ -903,15 +906,15 @@ const Pricing = () => (
         <p className="text-center text-slate-500 text-sm mb-6">+90 videoaulas • 6 módulos • Acesso vitalício</p>
 
         <div className="bg-slate-50 rounded-2xl p-6 text-center mb-6">
-          <p className="text-slate-500 line-through text-lg md:text-xl mb-1">De R$ 497,00</p>
-          <p className="text-sm text-slate-600 font-semibold mb-1">por apenas</p>
-          <p className="text-5xl md:text-7xl font-black text-green-600 leading-none">R$ 297</p>
+          <p className="text-slate-500 line-through text-lg md:text-xl mb-1">De R$ 297,00</p>
+          <p className="text-sm text-red-600 font-black mb-1">LOTE ESPECIAL POR:</p>
+          <p className="text-5xl md:text-7xl font-black text-green-600 leading-none">R$ 197</p>
           <p className="text-amber-600 font-bold text-sm md:text-base mt-2 flex items-center justify-center gap-1.5">
             <span>🎁</span> Hoje você leva 4 bônus exclusivos
           </p>
           <p className="text-lg text-slate-700 mt-2">à vista no PIX</p>
           <p className="text-base text-slate-600 mt-1">
-            ou <strong className="text-slate-900">12x de R$ 30,72</strong> no cartão
+            ou <strong className="text-slate-900">12x de R$ 20,37</strong> no cartão
           </p>
         </div>
 
