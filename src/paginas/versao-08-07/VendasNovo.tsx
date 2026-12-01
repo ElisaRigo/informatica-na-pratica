@@ -384,7 +384,7 @@ const MiniValueSection = () => {
           </p>
         </div>
         <div className="px-5 pb-7 pt-6">
-          <h2 className="font-black leading-tight text-slate-900 [font-size:min(8.2vw,42px)]">Aprenda a usar o computador</h2>
+          <h2 className="font-black leading-tight text-slate-900 [font-size:min(8.2vw,42px)]">Curso Completo de Informática</h2>
           <p className="mt-2 text-slate-500 [font-size:min(4.8vw,19px)]">Do zero, com calma e sem medo de errar</p>
           <div className="mt-6 rounded-2xl border-2 border-dashed border-green-300 bg-green-50/70 px-4 py-5">
             <p className="text-slate-500 [font-size:min(4.6vw,19px)]">
