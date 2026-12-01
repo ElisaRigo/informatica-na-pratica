@@ -31,6 +31,7 @@ import {
   ThumbsUp,
   Heart,
   Headphones,
+  Zap,
 } from "lucide-react";
 import logoBlue from "@/versoes/v0607/assets/logo-blue.png";
 import elisaTeaching from "@/versoes/v0607/assets/elisa-teaching.jpg";
@@ -374,39 +375,45 @@ const AulaDemonstrativa = () => {
 // ───────────────────────── Mini Value Section (acima do Instructor) ─────────────────────────
 const MiniValueSection = () => {
   return (
-    <section id="primeiro-valor" className="py-4 md:py-8 bg-blue-50">
-      <div className="container mx-auto px-4 max-w-xl text-center">
-        <div className="inline-block bg-red-600 text-white text-[10px] md:text-xs font-black px-3 py-1 rounded-full mb-3 uppercase tracking-wider animate-pulse">
-          Condição Especial por Tempo Limitado
-        </div>
-        <h2 className="text-slate-900 font-black text-xl md:text-2xl leading-tight">Curso Completo de Informática</h2>
-        <p className="text-slate-500 text-sm md:text-base mt-1">+90 videoaulas • Suporte Direto • Acesso vitalício</p>
-        <div className="w-16 h-1 bg-blue-500 rounded-full mx-auto mt-3 mb-5" />
-        <p className="text-slate-500 text-sm md:text-base">
-          de <span className="line-through text-slate-400">R$ 497,00</span> por apenas
-        </p>
-        <p className="text-green-600 font-black text-4xl md:text-5xl leading-tight mt-1">R$ 197,00</p>
-        <p className="text-amber-600 font-bold text-sm md:text-base mt-2 flex items-center justify-center gap-1.5">
-          <span>🎁</span> Hoje você leva 4 bônus exclusivos
-        </p>
-        <p className="text-slate-600 text-base md:text-lg mt-1">
-          ou <span className="font-semibold text-slate-800">12x de R$ 20,37</span> no cartão
-        </p>
-        <p className="inline-flex items-center justify-center gap-1.5 text-slate-500 text-xs md:text-sm mt-2">
-          <ShieldCheck className="w-3.5 h-3.5" /> Pagamento 100% seguro · Acesso imediato
-        </p>
-        <div className="mt-5">
-          <CTA>Quero acessar as aulas</CTA>
-        </div>
-        <div className="mt-5 rounded-xl border-2 border-green-200 bg-green-50 px-5 py-4 text-center shadow-sm">
-          <p className="flex flex-row items-center justify-center gap-1.5 text-green-700 font-black text-sm md:text-lg">
-            <ShieldCheck className="w-5 h-5" />{" "}
-            <span className="whitespace-nowrap">GARANTIA INCONDICIONAL DE 7 DIAS</span>
+    <section id="primeiro-valor" className="py-6 md:py-8 bg-blue-50 px-3">
+      <div className="mx-auto max-w-lg overflow-hidden rounded-3xl border-4 border-slate-200 bg-white text-center shadow-2xl">
+        <div className="bg-gradient-to-r from-red-600 to-rose-500 px-4 py-3">
+          <p className="flex items-center justify-center gap-2 font-black uppercase tracking-wide text-white [font-size:min(5vw,20px)]">
+            <Clock className="h-[1.15em] w-[1.15em] shrink-0 animate-pulse" aria-hidden="true" />
+            Promoção por tempo limitado
           </p>
-          <p className="text-slate-700 text-sm md:text-base mt-1.5 leading-snug">
-            <span className="text-blue-600 font-bold">RISCO ZERO!</span> Se não gostar, devolvemos{" "}
-            <span className="text-green-700 font-bold whitespace-nowrap">100% do seu dinheiro.</span>
-          </p>
+        </div>
+        <div className="px-5 pb-7 pt-6">
+          <h2 className="font-black leading-tight text-slate-900 [font-size:min(8.2vw,42px)]">Aprenda a usar o computador</h2>
+          <p className="mt-2 text-slate-500 [font-size:min(4.8vw,19px)]">Do zero, com calma e sem medo de errar</p>
+          <div className="mt-6 rounded-2xl border-2 border-dashed border-green-300 bg-green-50/70 px-4 py-5">
+            <p className="text-slate-500 [font-size:min(4.6vw,19px)]">
+              De <span className="font-bold line-through decoration-red-500 decoration-2">R$ 497,00</span> por apenas
+            </p>
+            <p className="mt-1 font-black leading-none text-green-600 [font-size:min(21vw,92px)]">R$ 197</p>
+            <p className="mt-2 text-slate-500 [font-size:min(4.4vw,18px)]">
+              ou <strong className="text-slate-900">12x de R$ 20,37</strong> no cartão
+            </p>
+            <p className="mt-3 flex items-center justify-center gap-1.5 whitespace-nowrap font-bold text-green-700 [font-size:min(4.6vw,18px)]">
+              <Zap className="h-[1.2em] w-[1.2em] shrink-0" aria-hidden="true" /> Acesso imediato
+            </p>
+            <p className="mt-4 inline-flex w-full items-center justify-center gap-2 rounded-full bg-amber-400 px-3 py-2 font-black text-slate-900 [font-size:min(4.6vw,18px)]">
+              <CheckCircle2 className="h-[1.2em] w-[1.2em] shrink-0" aria-hidden="true" /> Você economiza R$ 300
+            </p>
+          </div>
+          <p className="mt-4 font-semibold text-slate-900 [font-size:min(4.6vw,18px)]">Pagamento único · Acesso vitalício</p>
+          <div className="mt-4">
+            <CTA>Quero começar agora!</CTA>
+          </div>
+          <div className="mt-5 rounded-xl border-2 border-green-200 bg-green-50 px-2 py-3 text-center shadow-sm">
+            <p className="flex items-center justify-center gap-1.5 font-black uppercase text-green-700 [font-size:min(3.3vw,17px)] whitespace-nowrap">
+              <ShieldCheck className="h-[1.25em] w-[1.25em] shrink-0" aria-hidden="true" /> Garantia incondicional de 7 dias
+            </p>
+            <p className="mt-2 leading-snug text-slate-700 [font-size:min(4vw,16px)]">
+              <span className="font-bold text-blue-600">RISCO ZERO!</span> Se não gostar, devolvemos{" "}
+              <span className="font-bold text-green-700 whitespace-nowrap">100% do seu dinheiro.</span>
+            </p>
+          </div>
         </div>
       </div>
     </section>
@@ -895,7 +902,7 @@ const Pricing = () => (
     <div className="container mx-auto px-4 max-w-3xl">
       <div className="text-center mb-8">
         <span className="inline-block bg-yellow-400 text-blue-900 text-xs font-black px-3 py-1.5 rounded-full mb-4 uppercase tracking-wide">
-          🔥 Oferta especial • 40% OFF
+          🔥 Oferta especial • 60% OFF
         </span>
         <h2 className="text-3xl md:text-5xl font-black mb-3">Garanta sua vaga hoje</h2>
         <p className="text-blue-100 text-base md:text-lg">Acesso vitalício • Comece agora mesmo</p>
