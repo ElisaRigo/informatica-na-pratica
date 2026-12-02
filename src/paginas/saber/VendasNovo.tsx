@@ -59,7 +59,10 @@ import { openHotmartCheckout } from "@/versoes/v0607/lib/checkoutTracking";
 import { HeroBonuses } from "@/versoes/v0607/components/aprender/HeroBonuses";
 import { QuizIdentificacao } from "@/versoes/v0607/components/aprender/QuizIdentificacao";
 
-const openCheckout = () => openHotmartCheckout();
+const SABER_CHECKOUT_URL =
+  "https://pay.hotmart.com/L103057645P?off=ifpheech&bid=1796164423212";
+
+const openCheckout = () => openHotmartCheckout(SABER_CHECKOUT_URL);
 
 // ───────────────────────── CTA Button ─────────────────────────
 const CTA = ({ children = "Começar o curso", icon: Icon = Monitor }: any) => (
