@@ -1,0 +1,95 @@
+.saber-top {
+  --top-surface: 0 0% 100%;
+  --top-text: 222 47% 11%;
+  --top-muted: 215 25% 27%;
+  --top-line: 214 32% 88%;
+  --top-blue: 221 83% 45%;
+  --top-sky: 199 89% 48%;
+  --top-glow: 190 95% 70%;
+  --top-tint: 214 95% 93%;
+  --instructor-surface: 210 40% 98%;
+  --instructor-label: 224 82% 48%;
+  --instructor-stars: 45 93% 58%;
+  --instructor-card-line: 201 94% 86%;
+  --instructor-muted: 215 25% 28%;
+  --cta-fill: 142 71% 45%;
+  --cta-hover: 142 76% 36%;
+  --cta-text: 0 0% 100%;
+  --float-surface: 222 47% 11%;
+  --float-accent: 156 72% 67%;
+}
+.saber-header { background: hsl(var(--top-surface)); color: hsl(var(--top-text)); border-bottom: 1px solid hsl(var(--top-line)); padding: 8px 12px; text-align: center; }
+.saber-logo { display: inline-block; padding: 10px; border: 1px solid hsl(var(--top-line)); border-radius: 8px; box-shadow: 0 0 24px hsl(var(--top-glow) / .5); margin-bottom: 8px; }
+.saber-logo img { height: 64px; width: auto; }
+.saber-brand { font-size: 33.7px; font-weight: 900; line-height: 1; }
+.saber-blue { background: linear-gradient(to right, hsl(var(--top-blue)), hsl(var(--top-sky)), hsl(var(--top-blue))); background-clip: text; color: transparent; }
+.saber-tagline { margin-top: 8px; color: hsl(var(--top-muted)); font-size: 17.6px; font-weight: 700; letter-spacing: 0; }
+.saber-hero { background: linear-gradient(to bottom, hsl(var(--top-tint)), hsl(var(--top-surface))); }
+.saber-headline { color: hsl(var(--top-text)); margin-bottom: 16px; font-weight: 900; line-height: 1.1; }
+.saber-headline > span { display: block; }
+.saber-intro { font-size: 44px; line-height: 1; white-space: nowrap; }
+.saber-computer { margin-top: 4px; font-size: 54px; line-height: 1; white-space: nowrap; }
+.saber-reassurance { margin-top: 4px; font-size: 26px; line-height: 1.25; }
+.saber-invitation { color: hsl(var(--top-muted)); }
+.saber-top .saber-instructor { background: hsl(var(--instructor-surface)); color: hsl(var(--top-text)); }
+.saber-top .saber-instructor-body { color: hsl(var(--top-muted)); }
+.saber-top .saber-instructor-muted { color: hsl(var(--instructor-muted)); }
+.saber-top .saber-instructor-accent { color: hsl(var(--top-blue)); }
+.saber-top .saber-instructor-label { background: hsl(var(--instructor-label)); color: hsl(var(--top-surface)); }
+.saber-top .saber-instructor-avatar { border-color: hsl(var(--top-surface)); }
+.saber-top .saber-instructor-star { color: hsl(var(--instructor-stars)); fill: currentColor; }
+.saber-top .saber-instructor-card { background: hsl(var(--top-surface)); border-color: hsl(var(--instructor-card-line)); }
+.saber-top .saber-cta { background: hsl(var(--cta-fill)); color: hsl(var(--cta-text)); font-size: 22px; line-height: 1.2; padding: 20px 16px; min-height: 68px; box-shadow: 0 6px 16px hsl(var(--cta-fill) / .24); }
+.saber-top .saber-cta:hover { background: hsl(var(--cta-hover)); }
+.saber-top .saber-cta-icon { width: 24px; height: 24px; flex-shrink: 0; }
+.saber-top .saber-fixed-cta { background: linear-gradient(to bottom, hsl(var(--whatsapp)), hsl(var(--whatsapp-strong))); color: hsl(var(--cta-text)); font-size: 23px; line-height: 1.15; padding: 16px 4px; white-space: nowrap; box-shadow: 0 0 24px hsl(var(--whatsapp) / .55); border: 2px solid hsl(var(--float-accent) / .6); }
+.saber-top .saber-fixed-icon { width: 20px; height: 20px; flex-shrink: 0; }
+@media (min-width: 360px) { .saber-top .saber-fixed-cta { font-size: 27px; } }
+@media (min-width: 390px) { .saber-top .saber-fixed-cta { font-size: 30px; } }
+.saber-top .saber-whats, .saber-top .saber-whats:hover { background: hsl(var(--float-surface) / .6); color: hsl(var(--cta-text)); border: 1px solid hsl(var(--cta-text) / .4); box-shadow: 0 8px 28px hsl(var(--float-surface) / .35); }
+.saber-top .saber-whats-avatar { box-shadow: 0 0 0 2px hsl(var(--whatsapp)); }
+.saber-top .saber-whats-badge { background: hsl(var(--whatsapp)); box-shadow: 0 0 0 2px hsl(var(--cta-text)); }
+.saber-top .saber-whats-icon { width: 10px; height: 10px; }
+.saber-top .saber-whats-caption { color: hsl(var(--float-accent)); }
+@media (min-width: 768px) { .saber-top .saber-cta { font-size: 28px; padding: 24px 32px; min-height: 82px; } }
+@media (min-width: 375px) and (max-width: 390px) {
+  .saber-computer { font-size: 52px; }
+}
+@media (max-width: 374px) {
+  .saber-brand { font-size: 27px; }
+  .saber-tagline { font-size: 14px; }
+  .saber-intro { font-size: 36px; }
+  .saber-computer { font-size: 44px; }
+  .saber-reassurance { font-size: 22px; }
+}
+@media (min-width: 360px) and (max-width: 374px) {
+  .saber-brand { font-size: 30.5px; }
+  .saber-tagline { font-size: 16px; }
+}
+@media (min-width: 375px) and (max-width: 389px) {
+  .saber-brand { font-size: 32px; }
+  .saber-tagline { font-size: 16.7px; }
+}
+@media (min-width: 414px) and (max-width: 767px) {
+  .saber-brand { font-size: 35.6px; }
+  .saber-tagline { font-size: 18.6px; }
+}
+@media (min-width: 768px) {
+  .saber-logo img { height: 96px; }
+  .saber-brand { font-size: 68px; }
+  .saber-tagline { font-size: 35.5px; }
+  .saber-intro { font-size: 80px; }
+  .saber-computer { font-size: 108px; }
+  .saber-reassurance { font-size: 56px; }
+}
+@media (min-width: 1024px) {
+  .saber-brand { font-size: 91px; }
+  .saber-tagline { font-size: 47px; }
+  .saber-intro { font-size: 88px; }
+  .saber-computer { font-size: 144px; }
+  .saber-reassurance { font-size: 73px; }
+}
+@media (min-width: 1280px) {
+  .saber-brand { font-size: 114px; }
+  .saber-tagline { font-size: 59.5px; }
+}
