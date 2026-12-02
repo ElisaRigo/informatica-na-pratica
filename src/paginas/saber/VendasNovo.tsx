@@ -379,6 +379,15 @@ const MiniValueSection = () => {
   return (
     <section id="primeiro-valor" className="py-4 md:py-6 bg-blue-50">
       <div className="container mx-auto px-4 max-w-xl text-center">
+        <div className="mb-4 rounded-2xl border-2 border-amber-300 bg-gradient-to-r from-amber-100 via-yellow-50 to-amber-100 px-3 py-2.5 shadow-sm">
+          <p className="flex flex-wrap items-center justify-center gap-x-2 gap-y-1 leading-none">
+            <span className="text-slate-800 font-black text-base md:text-xl">🔥 Oferta especial</span>
+            <span className="text-amber-500 font-black text-base md:text-xl">•</span>
+            <span className="rounded-xl bg-amber-400 px-2.5 py-1 text-slate-900 font-black text-2xl md:text-4xl leading-none">
+              60% OFF
+            </span>
+          </p>
+        </div>
         <h2 className="text-slate-900 font-black text-xl md:text-2xl leading-tight">Curso Completo de Informática</h2>
         <p className="text-slate-500 text-sm md:text-base mt-1">+90 videoaulas • Suporte Direto • Acesso vitalício</p>
         <div className="w-16 h-1 bg-blue-500 rounded-full mx-auto mt-3 mb-5" />
@@ -386,6 +395,9 @@ const MiniValueSection = () => {
           de <span className="line-through text-slate-400">R$ 497,00</span> por apenas
         </p>
         <p className="text-green-600 font-black text-4xl md:text-5xl leading-tight mt-1">R$ 197,00</p>
+        <p className="inline-flex items-center gap-1.5 rounded-full border border-green-300 bg-green-100 px-3 py-1 text-green-800 font-black text-xs md:text-sm mt-2">
+          <span className="whitespace-nowrap">Você economiza R$ 300</span>
+        </p>
         <p className="text-amber-600 font-bold text-sm md:text-base mt-2 flex items-center justify-center gap-1.5">
           <span>🎁</span> Hoje você leva 4 bônus exclusivos
         </p>
@@ -895,7 +907,7 @@ const Pricing = () => (
     <div className="container mx-auto px-4 max-w-3xl">
       <div className="text-center mb-8">
         <span className="inline-block bg-yellow-400 text-blue-900 text-xs font-black px-3 py-1.5 rounded-full mb-4 uppercase tracking-wide">
-          🔥 Oferta especial • 40% OFF
+          🔥 Oferta especial • 60% OFF
         </span>
         <h2 className="text-3xl md:text-5xl font-black mb-3">Garanta sua vaga hoje</h2>
         <p className="text-blue-100 text-base md:text-lg">Acesso vitalício • Comece agora mesmo</p>
