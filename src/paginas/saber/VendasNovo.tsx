@@ -391,8 +391,12 @@ const MiniValueSection = () => {
         <h2 className="text-slate-900 font-black text-xl md:text-2xl leading-tight">Curso Completo de Informática</h2>
         <p className="text-slate-500 text-sm md:text-base mt-1">+90 videoaulas • Suporte Direto • Acesso vitalício</p>
         <div className="w-16 h-1 bg-blue-500 rounded-full mx-auto mt-3 mb-5" />
-        <p className="text-slate-500 text-sm md:text-base">
-          de <span className="line-through text-slate-400">R$ 497,00</span> por apenas
+        <p className="flex items-baseline justify-center gap-x-2 text-slate-500">
+          <span className="text-xs md:text-sm font-semibold">de</span>
+          <span className="line-through decoration-slate-400 decoration-2 text-slate-600 font-black text-2xl md:text-3xl leading-none">
+            R$ 497,00
+          </span>
+          <span className="text-xs md:text-sm font-semibold">por apenas</span>
         </p>
         <p className="text-green-600 font-black text-4xl md:text-5xl leading-tight mt-1">R$ 197,00</p>
         <p className="inline-flex items-center gap-1.5 rounded-full border border-green-300 bg-green-100 px-3 py-1 text-green-800 font-black text-xs md:text-sm mt-2">
