@@ -381,7 +381,7 @@ const MiniValueSection = () => {
       <div className="container mx-auto px-4 max-w-xl text-center">
         <div className="mb-4 rounded-2xl border-2 border-amber-300 bg-gradient-to-r from-amber-100 via-yellow-50 to-amber-100 px-3 py-2.5 shadow-sm">
           <p className="flex flex-wrap items-center justify-center gap-x-2 gap-y-1 leading-none">
-            <span className="text-slate-800 font-black text-base md:text-xl">🔥 Oferta Limitada</span>
+            <span className="text-slate-800 font-black text-base md:text-xl">🔥 Condição especial por tempo Limitado</span>
             <span className="text-amber-500 font-black text-base md:text-xl">•</span>
             <span className="rounded-xl bg-amber-400 px-2.5 py-1 text-slate-900 font-black text-2xl md:text-4xl leading-none">
               60% OFF
