@@ -93,3 +93,16 @@
   .saber-brand { font-size: 114px; }
   .saber-tagline { font-size: 59.5px; }
 }
+
+/* Pulsing play button on the hero video: it breathes and throws a soft ring so the click is invited. */
+@keyframes saber-play-pulse {
+  0%, 100% { transform: scale(1); box-shadow: 0 6px 18px rgba(0, 0, 0, .25), 0 0 0 0 hsl(0 0% 100% / .75); }
+  50% { transform: scale(1.12); box-shadow: 0 6px 18px rgba(0, 0, 0, .25), 0 0 0 20px hsl(0 0% 100% / 0); }
+}
+.saber-play-pulse { animation: saber-play-pulse 1.9s ease-in-out infinite; }
+/* The cover is dark blue, so the play mark goes solid white with a soft shadow to stay readable. */
+.saber-play-pulse svg { stroke: #fff; filter: drop-shadow(0 2px 4px rgba(0, 0, 0, .65)); }
+.saber-play-pulse svg polygon { fill: #fff; stroke: #fff; stroke-width: 2; }
+@media (prefers-reduced-motion: reduce) {
+  .saber-play-pulse { animation: none; }
+}

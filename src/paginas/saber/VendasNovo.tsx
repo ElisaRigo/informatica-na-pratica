@@ -148,8 +148,8 @@ const Hero = () => {
                   height={768}
                 />
                 <div className="absolute inset-0 flex items-center justify-center">
-                  <div className="w-20 h-20 md:w-24 md:h-24 rounded-full bg-white/40 backdrop-blur-sm flex items-center justify-center shadow-2xl group-hover:scale-110 transition-transform">
-                    <PlayCircle className="w-14 h-14 md:w-16 md:h-16 text-blue-600" strokeWidth={1.5} />
+                  <div className="saber-play-pulse w-16 h-16 md:w-20 md:h-20 rounded-full bg-white/30 border-2 border-white/70 backdrop-blur-sm flex items-center justify-center shadow-lg transition-colors group-hover:bg-white/45">
+                    <PlayCircle className="w-10 h-10 md:w-12 md:h-12 text-white" strokeWidth={1.5} />
                   </div>
                 </div>
               </div>
