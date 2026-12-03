@@ -128,7 +128,7 @@ const Hero = () => {
           <h1 className="saber-headline mx-auto w-full text-center">
             <span className="saber-intro">Aprenda usar o</span>
             <span className="saber-computer saber-blue">Computador</span>
-            <span className="saber-reassurance">(Mesmo que você nunca tenha ligado um na vida.)</span>
+            <span className="saber-reassurance">Mesmo que você nunca tenha ligado um na vida.</span>
           </h1>
 
           <p className="saber-invitation mx-auto max-w-3xl mb-5 text-lg md:text-2xl leading-relaxed">

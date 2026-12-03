@@ -6,7 +6,6 @@
   --top-blue: 221 83% 45%;
   --top-sky: 199 89% 48%;
   --top-glow: 190 95% 70%;
-  --top-gold: 28 90% 38%;
   --top-tint: 214 95% 93%;
   --instructor-surface: 210 40% 98%;
   --instructor-label: 224 82% 48%;
@@ -30,7 +29,7 @@
 .saber-headline > span { display: block; }
 .saber-intro { font-size: 44px; line-height: 1; white-space: nowrap; }
 .saber-computer { margin-top: 4px; font-size: 54px; line-height: 1; white-space: nowrap; }
-.saber-reassurance { margin-top: 4px; font-size: 26px; line-height: 1.25; color: hsl(var(--top-gold)); }
+.saber-reassurance { margin-top: 4px; font-size: 26px; line-height: 1.25; }
 .saber-invitation { color: hsl(var(--top-muted)); }
 .saber-top .saber-instructor { background: hsl(var(--instructor-surface)); color: hsl(var(--top-text)); }
 .saber-top .saber-instructor-body { color: hsl(var(--top-muted)); }
