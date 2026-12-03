@@ -100,6 +100,9 @@
   50% { transform: scale(1.12); box-shadow: 0 6px 18px rgba(0, 0, 0, .25), 0 0 0 20px hsl(0 0% 100% / 0); }
 }
 .saber-play-pulse { animation: saber-play-pulse 1.9s ease-in-out infinite; }
+.saber-top .saber-video-play { width: 44px; height: 44px; padding: 0; background: hsl(var(--cta-text) / .2); color: hsl(var(--cta-text)); border: 1px solid hsl(var(--cta-text) / .65); }
+.saber-top .saber-video-play:hover { background: hsl(var(--cta-text) / .3); }
+@media (min-width: 768px) { .saber-top .saber-video-play { width: 52px; height: 52px; } }
 /* The cover is dark blue, so the play mark goes solid white with a soft shadow to stay readable. */
 .saber-play-pulse svg { stroke: #fff; filter: drop-shadow(0 2px 4px rgba(0, 0, 0, .65)); }
 .saber-play-pulse svg polygon { fill: #fff; stroke: #fff; stroke-width: 2; }

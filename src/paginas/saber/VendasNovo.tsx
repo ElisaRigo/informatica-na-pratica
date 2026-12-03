@@ -149,9 +149,14 @@ const Hero = () => {
                   height={768}
                 />
                 <div className="absolute inset-0 flex items-center justify-center">
-                  <div className="saber-play-pulse w-16 h-16 md:w-20 md:h-20 rounded-full bg-white/30 border-2 border-white/70 backdrop-blur-sm flex items-center justify-center shadow-lg transition-colors group-hover:bg-white/45">
-                    <PlayCircle className="w-10 h-10 md:w-12 md:h-12 text-white" strokeWidth={1.5} />
-                  </div>
+                  <Button
+                    type="button"
+                    aria-label="Assista à primeira aula"
+                    className="saber-play-pulse saber-video-play flex flex-col items-center justify-center gap-0.5 rounded-full backdrop-blur-sm"
+                  >
+                    <PlayCircle className="w-5 h-5 md:w-6 md:h-6" strokeWidth={1.5} />
+                    <span className="text-[9px] md:text-[10px] leading-none font-semibold">Assista</span>
+                  </Button>
                 </div>
               </div>
             ) : (
