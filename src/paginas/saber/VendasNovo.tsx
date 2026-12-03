@@ -399,8 +399,10 @@ const MiniValueSection = () => {
           <span className="text-xs md:text-sm font-semibold">por apenas</span>
         </p>
         <p className="text-green-600 font-black text-[clamp(26px,8.5vw,44px)] leading-tight mt-1">12x de R$ 20,37</p>
-        <p className="text-slate-600 text-sm md:text-base mt-1">
-          no cartão, ou <span className="font-bold text-slate-800">R$ 197,00 à vista</span>
+        <p className="flex flex-wrap items-baseline justify-center gap-x-1.5 text-slate-600 text-sm md:text-base mt-1">
+          <span>no cartão, ou</span>
+          <span className="font-black text-slate-900 text-[clamp(18px,5.5vw,28px)] leading-none">R$ 197,00</span>
+          <span>à vista</span>
         </p>
         <p className="inline-flex items-center gap-1.5 rounded-full border border-green-300 bg-green-100 px-3 py-1 text-green-800 font-black text-xs md:text-sm mt-2">
           <span className="whitespace-nowrap">Você economiza R$ 300</span>
