@@ -376,51 +376,75 @@ const AulaDemonstrativa = () => {
 
 // ───────────────────────── Mini Value Section (acima do Instructor) ─────────────────────────
 const MiniValueSection = () => {
+  const beneficios = [
+    "Mais de 90 videoaulas passo a passo",
+    "Acesso vitalício, sem mensalidades",
+    "Suporte direto para tirar suas dúvidas",
+    "Certificado de conclusão de 120 horas",
+    "4 bônus exclusivos",
+  ];
   return (
     <section id="primeiro-valor" className="py-4 md:py-6 bg-blue-50">
       <div className="container mx-auto px-4 max-w-xl text-center">
         <div className="mb-4 rounded-2xl border-2 border-amber-300 bg-gradient-to-r from-amber-100 via-yellow-50 to-amber-100 px-3 py-2.5 shadow-sm">
-          <p className="flex flex-wrap items-center justify-center gap-x-2 gap-y-1 leading-none">
-            <span className="text-slate-800 font-black text-base md:text-xl">🔥 Oferta Limitada</span>
-            <span className="text-amber-500 font-black text-base md:text-xl">•</span>
+          <p className="flex flex-col items-center justify-center gap-y-1.5 leading-none md:flex-row md:gap-x-2">
+            <span className="text-slate-800 font-black text-sm md:text-lg">
+              🔥 CONDIÇÃO ESPECIAL POR TEMPO LIMITADO
+            </span>
+            <span className="hidden text-amber-500 font-black text-base md:inline md:text-xl">•</span>
             <span className="rounded-xl bg-amber-400 px-2.5 py-1 text-slate-900 font-black text-2xl md:text-4xl leading-none">
               60% OFF
             </span>
           </p>
         </div>
-        <h2 className="text-slate-900 font-black text-xl md:text-2xl leading-tight">Curso Completo de Informática</h2>
-        <p className="text-slate-500 text-sm md:text-base mt-1">+90 videoaulas • Suporte Direto • Acesso vitalício</p>
-        <div className="w-16 h-1 bg-blue-500 rounded-full mx-auto mt-3 mb-5" />
-        <p className="flex items-baseline justify-center gap-x-2 text-slate-500">
-          <span className="text-xs md:text-sm font-semibold">de</span>
-          <span className="line-through decoration-slate-400 decoration-2 text-slate-600 font-black text-2xl md:text-3xl leading-none">
-            R$ 497,00
-          </span>
-          <span className="text-xs md:text-sm font-semibold">por apenas</span>
+        <h2 className="text-slate-900 font-black text-2xl md:text-3xl leading-tight">
+          Chegou a sua vez de aprender informática!
+        </h2>
+        <p className="text-slate-600 text-base md:text-lg mt-2 leading-snug">
+          Mesmo começando do absoluto zero, você vai aprender no seu ritmo, com explicações simples e passo a passo.
         </p>
-        <p className="text-green-600 font-black text-4xl md:text-5xl leading-tight mt-1">R$ 197,00</p>
-        <p className="inline-flex items-center gap-1.5 rounded-full border border-green-300 bg-green-100 px-3 py-1 text-green-800 font-black text-xs md:text-sm mt-2">
-          <span className="whitespace-nowrap">Você economiza R$ 300</span>
-        </p>
-        <p className="text-amber-600 font-bold text-sm md:text-base mt-2 flex items-center justify-center gap-1.5">
-          <span>🎁</span> Hoje você leva 4 bônus exclusivos
-        </p>
-        <p className="text-slate-600 text-base md:text-lg mt-1">
-          ou <span className="font-semibold text-slate-800">12x de R$ 20,37</span> no cartão
-        </p>
-        <p className="inline-flex items-center justify-center gap-1.5 text-slate-500 text-xs md:text-sm mt-2">
-          <ShieldCheck className="w-3.5 h-3.5" /> Pagamento 100% seguro · Acesso imediato
-        </p>
-        <div className="mt-5">
-          <CTA>Quero acessar as aulas</CTA>
+        <div className="mt-4 rounded-2xl border border-slate-200 bg-white p-4 md:p-6 text-left shadow-sm">
+          <h3 className="text-center text-slate-900 font-black text-xl md:text-2xl leading-tight">
+            Curso Completo de Informática
+          </h3>
+          <div className="my-4 h-px bg-slate-200" />
+          <ul className="space-y-2.5">
+            {beneficios.map((item) => (
+              <li key={item} className="flex items-center gap-2.5 text-slate-700 text-base md:text-lg">
+                <CheckCircle2 className="w-5 h-5 md:w-6 md:h-6 text-green-600 flex-shrink-0" />
+                <span>{item}</span>
+              </li>
+            ))}
+          </ul>
+          <div className="my-4 h-px bg-slate-200" />
+          <p className="flex items-baseline justify-center gap-x-2 text-slate-500">
+            <span className="text-xs md:text-sm font-semibold">De</span>
+            <span className="line-through decoration-slate-400 decoration-2 text-slate-600 font-black text-2xl md:text-3xl leading-none">
+              R$ 497,00
+            </span>
+            <span className="text-xs md:text-sm font-semibold">por apenas</span>
+          </p>
+          <p className="text-slate-900 font-black text-3xl md:text-5xl leading-tight mt-1">12x de R$ 20,37</p>
+          <p className="text-green-600 font-black text-xl md:text-2xl leading-tight mt-1">ou R$ 197,00 à vista</p>
+          <p className="text-slate-500 text-sm md:text-base mt-1">Pagamento único. O curso é seu para sempre!</p>
+          <div className="mt-4">
+            <CTA>
+              <span className="flex flex-col items-center leading-tight">
+                <span>Quero começar a aprender</span>
+                <span className="text-xs md:text-sm font-semibold opacity-90">Acesso imediato ao curso</span>
+              </span>
+            </CTA>
+          </div>
+          <p className="flex items-center justify-center gap-1.5 text-slate-500 text-xs md:text-sm mt-3">
+            <Lock className="w-3.5 h-3.5" /> Compra segura e protegida
+          </p>
         </div>
-        <div className="mt-5 rounded-xl border-2 border-green-200 bg-green-50 px-5 py-4 text-center shadow-sm">
+        <div className="mt-4 rounded-xl border-2 border-green-200 bg-green-50 px-5 py-4 text-center shadow-sm">
           <p className="flex flex-row items-center justify-center gap-1.5 text-green-700 font-black text-sm md:text-lg">
-            <ShieldCheck className="w-5 h-5" />{" "}
-            <span className="whitespace-nowrap">GARANTIA INCONDICIONAL DE 7 DIAS</span>
+            <ShieldCheck className="w-5 h-5" /> <span>Experimente por 7 dias, sem risco!</span>
           </p>
           <p className="text-slate-700 text-sm md:text-base mt-1.5 leading-snug">
-            <span className="text-blue-600 font-bold">RISCO ZERO!</span> Se não gostar, devolvemos{" "}
+            Se não gostar do curso, devolvemos{" "}
             <span className="text-green-700 font-bold whitespace-nowrap">100% do seu dinheiro.</span>
           </p>
         </div>
