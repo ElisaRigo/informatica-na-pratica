@@ -382,14 +382,14 @@ const MiniValueSection = () => {
         <div className="mb-4 rounded-2xl border-2 border-amber-300 bg-gradient-to-r from-amber-100 via-yellow-50 to-amber-100 px-3 py-2.5 shadow-sm">
           <p className="flex flex-wrap items-center justify-center gap-x-2 gap-y-1 leading-none">
             <span className="text-slate-800 font-black text-base md:text-xl">🔥 Condição especial por tempo Limitado</span>
-            <span className="text-amber-500 font-black text-base md:text-xl">•</span>
+            <span className="hidden md:inline text-amber-500 font-black text-base md:text-xl">•</span>
             <span className="rounded-xl bg-amber-400 px-2.5 py-1 text-slate-900 font-black text-2xl md:text-4xl leading-none">
               60% OFF
             </span>
           </p>
         </div>
         <h2 className="text-slate-900 font-black text-xl md:text-2xl leading-tight">Curso Completo de Informática</h2>
-        <p className="text-slate-500 text-sm md:text-base mt-1">+90 videoaulas • Suporte Direto • Acesso vitalício</p>
+        <p className="text-slate-500 text-sm md:text-base mt-1">+90 videoaulas • Suporte • Vitalício</p>
         <div className="w-16 h-1 bg-blue-500 rounded-full mx-auto mt-3 mb-5" />
         <p className="flex items-baseline justify-center gap-x-2 text-slate-500">
           <span className="text-xs md:text-sm font-semibold">de</span>
@@ -401,19 +401,16 @@ const MiniValueSection = () => {
         <p className="text-green-600 font-black text-[clamp(26px,8.5vw,44px)] leading-tight mt-1">12x de R$ 20,37</p>
         <p className="flex flex-wrap items-baseline justify-center gap-x-1.5 text-slate-600 text-sm md:text-base mt-1">
           <span>{"\u00a0ou"}</span>
-          <span className="font-black text-slate-900 text-[clamp(18px,5.5vw,28px)] leading-none">R$ 197,00</span>
+          <span className="font-bold text-slate-700 text-[clamp(16px,4.4vw,22px)] leading-none">R$ 197,00</span>
           <span>à vista</span>
         </p>
-        <p className="inline-flex items-center gap-1.5 rounded-full border border-green-300 bg-green-100 px-3 py-1 text-green-800 font-black text-xs md:text-sm mt-2">
-          <span className="whitespace-nowrap">Você economiza R$ 300</span>
-        </p>
-        <p className="text-amber-600 font-bold text-sm md:text-base mt-2 flex items-center justify-center gap-1.5">
+        <p className="text-amber-600 font-bold text-sm md:text-base mt-3 flex items-center justify-center gap-1.5">
           <span>🎁</span> Hoje você leva 4 bônus exclusivos
         </p>
         <p className="inline-flex items-center justify-center gap-1.5 text-slate-500 text-xs md:text-sm mt-2">
           <ShieldCheck className="w-3.5 h-3.5" /> Pagamento 100% seguro · Acesso imediato
         </p>
-        <div className="mt-5">
+        <div className="mt-7">
           <CTA>Quero acessar as aulas</CTA>
         </div>
         <div className="mt-5 rounded-xl border-2 border-green-200 bg-green-50 px-5 py-4 text-center shadow-sm">
