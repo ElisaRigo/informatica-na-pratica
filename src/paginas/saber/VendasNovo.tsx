@@ -35,7 +35,7 @@ import {
 import logoBlue from "@/versoes/v0607/assets/logo-blue.png";
 import elisaTeaching from "@/versoes/v0607/assets/elisa-teaching.jpg";
 import heroCover from "@/versoes/v0607/assets/hero-video-cover-home.jpg";
-const homeVideoThumb = "/images/capa-primeiro-video-08-07.jpg";
+const homeVideoThumb = "/images/capa-primeiro-video-saber.jpg";
 import certificado from "@/versoes/v0607/assets/certificado-exemplo.png";
 const aulaGratisThumb = "/images/capa-segunda-aula.jpg";
 import freeClassThumb from "@/versoes/v0607/assets/aprenda-comigo-thumb.jpg";
