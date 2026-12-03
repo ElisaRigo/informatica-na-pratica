@@ -35,7 +35,8 @@ import {
 import logoBlue from "@/versoes/v0607/assets/logo-blue.png";
 import elisaTeaching from "@/versoes/v0607/assets/elisa-teaching.jpg";
 import heroCover from "@/versoes/v0607/assets/hero-video-cover-home.jpg";
-const homeVideoThumb = "/images/capa-primeiro-video-saber.jpg";
+import saberVideoCover from "@/assets/saber-primeira-aula-dezembro.png.asset.json";
+const homeVideoThumb = saberVideoCover.url;
 import certificado from "@/versoes/v0607/assets/certificado-exemplo.png";
 const aulaGratisThumb = "/images/capa-segunda-aula.jpg";
 import freeClassThumb from "@/versoes/v0607/assets/aprenda-comigo-thumb.jpg";
@@ -135,7 +136,7 @@ const Hero = () => {
           </p>
 
           {/* Video */}
-          <div className="relative max-w-5xl mx-auto rounded-2xl overflow-hidden shadow-2xl shadow-blue-900/10 border border-slate-200 mb-5">
+          <div className="relative left-1/2 -translate-x-1/2 w-screen max-w-none overflow-hidden mb-5">
             {!isPlaying ? (
               <div data-home-video-trigger className="relative aspect-video cursor-pointer group" onClick={() => setIsPlaying(true)}>
                 <img
@@ -144,7 +145,7 @@ const Hero = () => {
                   className="w-full h-full object-cover"
                   loading="eager"
                   fetchPriority="high"
-                  width={1365}
+                  width={1366}
                   height={768}
                 />
                 <div className="absolute inset-0 flex items-center justify-center">
