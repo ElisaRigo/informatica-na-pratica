@@ -29,28 +29,7 @@
 .saber-headline > span { display: block; }
 .saber-intro { font-size: 44px; line-height: 1; white-space: nowrap; }
 .saber-computer { margin-top: 4px; font-size: 54px; line-height: 1; white-space: nowrap; }
-.saber-reassurance {
-  position: relative;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 100vw;
-  max-width: none;
-  margin-top: 14px;
-  padding: 9px 14px;
-  background: linear-gradient(to right, hsl(48 100% 89%), hsl(54 100% 97%), hsl(48 100% 89%));
-  border-top: 2px solid hsl(43 96% 72%);
-  border-bottom: 2px solid hsl(43 96% 72%);
-  font-size: 26px;
-  line-height: 1.2;
-}
-.saber-reassurance-line { display: block; }
-.saber-reassurance-peak {
-  color: hsl(24 95% 38%);
-  text-decoration: underline;
-  text-decoration-thickness: 3px;
-  text-decoration-color: hsl(43 96% 52%);
-  text-underline-offset: 5px;
-}
+.saber-reassurance { margin-top: 4px; font-size: 26px; line-height: 1.25; }
 .saber-invitation { color: hsl(var(--top-muted)); }
 .saber-top .saber-instructor { background: hsl(var(--instructor-surface)); color: hsl(var(--top-text)); }
 .saber-top .saber-instructor-body { color: hsl(var(--top-muted)); }
