@@ -408,7 +408,7 @@ const MiniValueSection = () => {
         <p className="flex flex-wrap items-baseline justify-center gap-x-1.5 text-slate-600 text-sm md:text-base mt-1">
           <span>{"\u00a0ou"}</span>
           <span className="font-bold text-slate-700 text-[clamp(16px,4.4vw,22px)] leading-none">12x de R$ 20,37</span>
-          <span>{'\u00a0'}ou</span>
+          <span>{'\u00a0'}no cartão</span>
         </p>
         <p className="text-amber-600 font-bold text-sm md:text-base mt-3 flex items-center justify-center gap-1.5">
           <span>🎁</span> Hoje você leva 4 bônus exclusivos
