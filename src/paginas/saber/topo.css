@@ -18,12 +18,12 @@
   --float-surface: 222 47% 11%;
   --float-accent: 156 72% 67%;
 }
-.saber-header { background: hsl(var(--top-surface)); color: hsl(var(--top-text)); border-bottom: 1px solid hsl(var(--top-line)); padding: 8px 12px; text-align: center; }
-.saber-logo { display: inline-block; padding: 10px; border: 1px solid hsl(var(--top-line)); border-radius: 8px; box-shadow: 0 0 24px hsl(var(--top-glow) / .5); margin-bottom: 8px; }
-.saber-logo img { height: 64px; width: auto; }
-.saber-brand { font-size: 33.7px; font-weight: 900; line-height: 1; }
+.saber-header { background: hsl(var(--top-surface)); color: hsl(var(--top-text)); border-bottom: 1px solid hsl(var(--top-line)); padding: 6px 10px; text-align: center; }
+.saber-logo { display: inline-block; padding: 8px; border: 1px solid hsl(var(--top-line)); border-radius: 6px; box-shadow: 0 0 19px hsl(var(--top-glow) / .5); margin-bottom: 6px; }
+.saber-logo img { height: 51px; width: auto; }
+.saber-brand { font-size: 27px; font-weight: 900; line-height: 1; }
 .saber-blue { background: linear-gradient(to right, hsl(var(--top-blue)), hsl(var(--top-sky)), hsl(var(--top-blue))); background-clip: text; color: transparent; }
-.saber-tagline { margin-top: 8px; color: hsl(var(--top-muted)); font-size: 17.6px; font-weight: 700; letter-spacing: 0; }
+.saber-tagline { margin-top: 6px; color: hsl(var(--top-muted)); font-size: 14px; font-weight: 700; letter-spacing: 0; }
 .saber-hero { background: linear-gradient(to bottom, hsl(var(--top-tint)), hsl(var(--top-surface))); }
 .saber-headline { color: hsl(var(--top-text)); margin-bottom: 16px; font-weight: 900; line-height: 1.1; }
 .saber-headline > span { display: block; }
@@ -56,42 +56,42 @@
   .saber-computer { font-size: 52px; }
 }
 @media (max-width: 374px) {
-  .saber-brand { font-size: 27px; }
-  .saber-tagline { font-size: 14px; }
+  .saber-brand { font-size: 21.6px; }
+  .saber-tagline { font-size: 11.2px; }
   .saber-intro { font-size: 36px; }
   .saber-computer { font-size: 44px; }
   .saber-reassurance { font-size: 22px; }
 }
 @media (min-width: 360px) and (max-width: 374px) {
-  .saber-brand { font-size: 30.5px; }
-  .saber-tagline { font-size: 16px; }
+  .saber-brand { font-size: 24.4px; }
+  .saber-tagline { font-size: 12.8px; }
 }
 @media (min-width: 375px) and (max-width: 389px) {
-  .saber-brand { font-size: 32px; }
-  .saber-tagline { font-size: 16.7px; }
+  .saber-brand { font-size: 25.6px; }
+  .saber-tagline { font-size: 13.4px; }
 }
 @media (min-width: 414px) and (max-width: 767px) {
-  .saber-brand { font-size: 35.6px; }
-  .saber-tagline { font-size: 18.6px; }
+  .saber-brand { font-size: 28.5px; }
+  .saber-tagline { font-size: 14.9px; }
 }
 @media (min-width: 768px) {
-  .saber-logo img { height: 96px; }
-  .saber-brand { font-size: 68px; }
-  .saber-tagline { font-size: 35.5px; }
+  .saber-logo img { height: 77px; }
+  .saber-brand { font-size: 54.4px; }
+  .saber-tagline { font-size: 28.4px; }
   .saber-intro { font-size: 80px; }
   .saber-computer { font-size: 108px; }
   .saber-reassurance { font-size: 56px; }
 }
 @media (min-width: 1024px) {
-  .saber-brand { font-size: 91px; }
-  .saber-tagline { font-size: 47px; }
+  .saber-brand { font-size: 72.8px; }
+  .saber-tagline { font-size: 37.6px; }
   .saber-intro { font-size: 88px; }
   .saber-computer { font-size: 144px; }
   .saber-reassurance { font-size: 73px; }
 }
 @media (min-width: 1280px) {
-  .saber-brand { font-size: 114px; }
-  .saber-tagline { font-size: 59.5px; }
+  .saber-brand { font-size: 91.2px; }
+  .saber-tagline { font-size: 47.6px; }
 }
 
 /* Pulsing play button on the hero video: it breathes and throws a soft ring so the click is invited. */

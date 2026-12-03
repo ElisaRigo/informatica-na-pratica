@@ -1164,7 +1164,7 @@ const Footer = () => (
 
 // ───────────────────────── Sticky Mobile CTA ─────────────────────────
 const StickyMobile = () => (
-  <div className="saber-sticky md:hidden fixed bottom-0 inset-x-0 z-30 px-2 pb-3 pt-2">
+  <div className="saber-sticky md:hidden fixed bottom-0 inset-x-0 z-30 px-2 pb-0 pt-2">
     <Button
       onClick={openCheckout}
       className="saber-fixed-cta cta-pulse cta-shine relative flex w-full h-auto items-center justify-center gap-1.5 overflow-hidden font-extrabold rounded-xl active:brightness-95"
