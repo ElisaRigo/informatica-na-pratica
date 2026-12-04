@@ -923,13 +923,13 @@ const Pricing = () => (
         <div className="bg-slate-50 rounded-2xl p-6 text-center mb-6">
           <p className="text-slate-500 line-through text-lg md:text-xl mb-1">De R$ 497,00</p>
           <p className="text-sm text-slate-600 font-semibold mb-1">por apenas</p>
-          <p className="text-5xl md:text-7xl font-black text-green-600 leading-none">R$ 197</p>
+          <p className="text-5xl md:text-7xl font-black text-green-600 leading-none">R$ 297</p>
           <p className="text-amber-600 font-bold text-sm md:text-base mt-2 flex items-center justify-center gap-1.5">
             <span>🎁</span> Hoje você leva 4 bônus exclusivos
           </p>
           <p className="text-lg text-slate-700 mt-2">à vista no PIX</p>
           <p className="text-base text-slate-600 mt-1">
-            ou <strong className="text-slate-900">12x de R$ 20,37</strong> no cartão
+            ou <strong className="text-slate-900">12x de R$ 30,72</strong> no cartão
           </p>
         </div>
 
