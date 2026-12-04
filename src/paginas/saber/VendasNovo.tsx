@@ -39,7 +39,7 @@ import saberVideoCover from "@/assets/saber-primeira-aula-dezembro.png.asset.jso
 const homeVideoThumb = saberVideoCover.url;
 import certificado from "@/versoes/v0607/assets/certificado-exemplo.png";
 const aulaGratisThumb = "/images/capa-segunda-aula.jpg";
-import freeClassThumb from "@/versoes/v0607/assets/aprenda-comigo-thumb.jpg";
+const freeClassThumb = "/images/capa-segundo-video-saber.jpg";
 import avatar1 from "@/versoes/v0607/assets/testimonial-new-1.jpg";
 import avatar2 from "@/versoes/v0607/assets/testimonial-new-2.jpg";
 import avatar3 from "@/versoes/v0607/assets/testimonial-new-3.jpg";
@@ -60,10 +60,7 @@ import { openHotmartCheckout } from "@/versoes/v0607/lib/checkoutTracking";
 import { HeroBonuses } from "@/versoes/v0607/components/aprender/HeroBonuses";
 import { QuizIdentificacao } from "@/versoes/v0607/components/aprender/QuizIdentificacao";
 
-const SABER_CHECKOUT_URL =
-  "https://pay.hotmart.com/L103057645P?off=ifpheech&bid=1796164423212";
-
-const openCheckout = () => openHotmartCheckout(SABER_CHECKOUT_URL);
+const openCheckout = () => openHotmartCheckout();
 
 // ───────────────────────── CTA Button ─────────────────────────
 const CTA = ({ children = "Começar o curso", icon: Icon = Monitor }: any) => (
