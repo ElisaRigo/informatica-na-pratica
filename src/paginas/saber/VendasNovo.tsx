@@ -390,7 +390,7 @@ const MiniValueSection = () => {
             <span className="text-slate-800 font-black text-base md:text-xl">🔥 Condição especial por tempo Limitado</span>
             <span className="hidden md:inline text-amber-500 font-black text-base md:text-xl">•</span>
             <span className="rounded-xl bg-amber-400 px-2.5 py-1 text-slate-900 font-black text-2xl md:text-4xl leading-none">
-              60% OFF
+              40% OFF
             </span>
           </p>
         </div>
@@ -404,10 +404,10 @@ const MiniValueSection = () => {
           </span>
           <span className="text-xs md:text-sm font-semibold">por apenas</span>
         </p>
-        <p className="text-green-600 font-black text-[clamp(26px,8.5vw,44px)] leading-tight mt-1">R$ 197,00</p>
+        <p className="text-green-600 font-black text-[clamp(26px,8.5vw,44px)] leading-tight mt-1">R$ 297,00</p>
         <p className="flex flex-wrap items-baseline justify-center gap-x-1.5 text-slate-600 text-sm md:text-base mt-1">
           <span>{"\u00a0ou"}</span>
-          <span className="font-bold text-slate-700 text-[clamp(16px,4.4vw,22px)] leading-none">12x de R$ 20,37</span>
+          <span className="font-bold text-slate-700 text-[clamp(16px,4.4vw,22px)] leading-none">12x de R$ 30,72</span>
           <span>{'\u00a0'}no cartão</span>
         </p>
         <p className="text-amber-600 font-bold text-sm md:text-base mt-3 flex items-center justify-center gap-1.5">
