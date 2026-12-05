@@ -122,7 +122,7 @@ const Hero = () => {
       <div className="container mx-auto px-4 py-2 md:py-3">
         <div className="max-w-5xl mx-auto text-center">
           <h1 className="versao0807-headline mx-auto w-full text-center">
-            <span className="versao0807-intro">Aprenda usar o</span>
+            <span className="versao0807-intro">Aprenda a usar o</span>
             <span className="versao0807-computer versao0807-blue">Computador</span>
             <span className="versao0807-reassurance">Mesmo que você nunca tenha ligado um na vida.</span>
           </h1>
@@ -166,7 +166,7 @@ const Hero = () => {
           </div>
 
           <p className="text-base md:text-xl text-slate-700 max-w-3xl mx-auto mb-3">
-            Aprenda a criar documentos, planilhas, enviar e-mails e muito mais!
+            Em poucas aulas, você já estará criando documentos, planilhas, enviando e-mails e muito mais!
           </p>
 
           <CTA>Sim, quero aprender!</CTA>
