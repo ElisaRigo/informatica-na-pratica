@@ -9,7 +9,7 @@ html[data-initial-home] #root { display: none; }
 #initial-home .versao0807-header .initial-container { display: flex; flex-direction: column; align-items: center; }
 #initial-home .versao0807-logo img { width: auto; }
 #initial-home .versao0807-brand, #initial-home .versao0807-tagline { white-space: nowrap; }
-#initial-home .versao0807-tagline { margin-top: 8px; }
+#initial-home .versao0807-tagline { margin-top: 6px; }
 #initial-home .initial-hero-inner { padding: 8px 16px; }
 #initial-home .initial-content { max-width: 1024px; margin-inline: auto; text-align: center; }
 #initial-home .versao0807-headline { margin-bottom: 16px; }
