@@ -128,7 +128,7 @@ const Hero = () => {
           </h1>
 
           <p className="versao0807-invitation mx-auto max-w-3xl mb-5 text-lg md:text-2xl leading-relaxed">
-            Perca o MEDO e aprenda passo a passo, no seu ritmo, sem depender de NINGUÉM!
+            Perca o <strong className="font-black">MEDO</strong> e aprenda passo a passo, no seu ritmo, sem depender de <strong className="font-black">NINGUÉM</strong>!
           </p>
 
           {/* Video */}
