@@ -35,7 +35,7 @@ import {
 import logoBlue from "@/versoes/v0607/assets/logo-blue.png";
 import elisaTeaching from "@/versoes/v0607/assets/elisa-teaching.jpg";
 import heroCover from "@/versoes/v0607/assets/hero-video-cover-home.jpg";
-const homeVideoThumb = "/images/capa-primeiro-video-08-07.jpg";
+const homeVideoThumb = "/images/capa-primeiro-video-home-v2.jpg";
 import certificado from "@/versoes/v0607/assets/certificado-exemplo.png";
 const aulaGratisThumb = "/images/capa-segunda-aula.jpg";
 import freeClassThumb from "@/versoes/v0607/assets/aprenda-comigo-thumb.jpg";
@@ -132,23 +132,18 @@ const Hero = () => {
           </p>
 
           {/* Video */}
-          <div className="relative max-w-5xl mx-auto rounded-2xl overflow-hidden shadow-2xl shadow-blue-900/10 border border-slate-200 mb-5">
+          <div className="relative left-1/2 -translate-x-1/2 w-screen max-w-none overflow-hidden mb-5">
             {!isPlaying ? (
-              <div data-home-video-trigger className="relative aspect-video cursor-pointer group" onClick={() => setIsPlaying(true)}>
+              <div data-home-video-trigger className="relative aspect-video cursor-pointer" onClick={() => setIsPlaying(true)}>
                 <img
                   src={homeVideoThumb}
                   alt="Aula demonstrativa gratuita"
                   className="w-full h-full object-cover"
                   loading="eager"
                   fetchPriority="high"
-                  width={1365}
-                  height={768}
+                  width={1600}
+                  height={900}
                 />
-                <div className="absolute inset-0 flex items-center justify-center">
-                  <div className="w-20 h-20 md:w-24 md:h-24 rounded-full bg-white/40 backdrop-blur-sm flex items-center justify-center shadow-2xl group-hover:scale-110 transition-transform">
-                    <PlayCircle className="w-14 h-14 md:w-16 md:h-16 text-blue-600" strokeWidth={1.5} />
-                  </div>
-                </div>
               </div>
             ) : (
               <div className="aspect-video relative">
