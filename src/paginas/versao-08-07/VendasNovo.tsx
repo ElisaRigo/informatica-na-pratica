@@ -161,7 +161,7 @@ const Hero = () => {
             )}
             <div className="versao0807-video-banner px-5 py-4 md:px-8 md:py-5">
               <p className="mx-auto max-w-3xl text-lg md:text-2xl font-bold leading-snug">
-                O Método certo para você perder o <strong className="font-black">MEDO</strong> e aprender com calma no seu ritmo, sem depender de <strong className="font-black">NINGUÉM</strong>!
+                O Método certo para você perder o <strong className="font-black">MEDO</strong> e não depender de mais&nbsp;<strong className="font-black">NINGUÉM</strong>!
               </p>
             </div>
           </div>
