@@ -365,6 +365,15 @@ const MiniValueSection = () => {
   return (
     <section id="primeiro-valor" className="py-4 md:py-6 bg-blue-50">
       <div className="container mx-auto px-4 max-w-xl text-center">
+        <div className="mb-4 rounded-2xl border-2 border-amber-300 bg-gradient-to-r from-amber-100 via-yellow-50 to-amber-100 px-3 py-2.5 shadow-sm">
+          <p className="flex flex-wrap items-center justify-center gap-x-2 gap-y-1 leading-none">
+            <span className="text-slate-800 font-black text-base md:text-xl">🔥 Condição especial por tempo Limitado</span>
+            <span className="hidden md:inline text-amber-500 font-black text-base md:text-xl">•</span>
+            <span className="rounded-xl bg-amber-400 px-2.5 py-1 text-slate-900 font-black text-2xl md:text-4xl leading-none">
+              40% OFF
+            </span>
+          </p>
+        </div>
         <h2 className="text-slate-900 font-black text-xl md:text-2xl leading-tight">Curso Completo de Informática</h2>
         <p className="text-slate-500 text-sm md:text-base mt-1">+90 videoaulas • Suporte Direto • Acesso vitalício</p>
         <div className="w-16 h-1 bg-blue-500 rounded-full mx-auto mt-3 mb-5" />
