@@ -26,7 +26,6 @@ export type Database = {
           source: string | null
           updated_at: string
         }
-        ComputedFields: never
         Insert: {
           converted?: boolean | null
           cpf?: string | null
@@ -59,7 +58,6 @@ export type Database = {
           payment_id: string
           user_id: string
         }
-        ComputedFields: never
         Insert: {
           accessed_at?: string | null
           action: string
@@ -89,7 +87,6 @@ export type Database = {
           updated_at: string | null
           webhook_data: Json | null
         }
-        ComputedFields: never
         Insert: {
           amount?: number | null
           created_at?: string | null
@@ -137,7 +134,6 @@ export type Database = {
           phone: string | null
           updated_at: string | null
         }
-        ComputedFields: never
         Insert: {
           course_access?: boolean | null
           created_at?: string | null
@@ -171,7 +167,6 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
-        ComputedFields: never
         Insert: {
           created_at?: string | null
           id?: string

@@ -48,8 +48,6 @@ const Informa2 = lazy(() => import("./pages/Informa2"));
 const Informa3 = lazy(() => import("./pages/Informa3"));
 const Independencia = lazy(() => import("./paginas/independencia/Independencia"));
 const Icone2 = lazy(() => import("./pages/Icone2"));
-const Saber = lazy(() => import("./pages/Saber"));
-const SaberCopia = lazy(() => import("./pages/SaberCopia"));
 
 
 const queryClient = new QueryClient();
@@ -95,8 +93,6 @@ const App = () => (
             <Route path="/versao-07-07" element={<Versao0707 />} />
             <Route path="/versao-08-07" element={<Versao0807 />} />
             <Route path="/08-07" element={<Versao0807 />} />
-            <Route path="/saber" element={<Saber />} />
-            <Route path="/saber-copia" element={<SaberCopia />} />
             <Route path="/versao-17-07" element={<Versao1707 />} />
             <Route path="/versao-17-06" element={<Versao1706 />} />
             <Route path="/versao-28-10" element={<Versao2810 />} />

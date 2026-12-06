@@ -31,13 +31,11 @@ import {
   ThumbsUp,
   Heart,
   Headphones,
-  CreditCard,
-  Zap,
 } from "lucide-react";
 import logoBlue from "@/versoes/v0607/assets/logo-blue.png";
 import elisaTeaching from "@/versoes/v0607/assets/elisa-teaching.jpg";
 import heroCover from "@/versoes/v0607/assets/hero-video-cover-home.jpg";
-const homeVideoThumb = "/images/capa-primeiro-video-home-v2.jpg";
+const homeVideoThumb = "/images/capa-primeiro-video-08-07.jpg";
 import certificado from "@/versoes/v0607/assets/certificado-exemplo.png";
 const aulaGratisThumb = "/images/capa-segunda-aula.jpg";
 import freeClassThumb from "@/versoes/v0607/assets/aprenda-comigo-thumb.jpg";
@@ -64,15 +62,14 @@ import { QuizIdentificacao } from "@/versoes/v0607/components/aprender/QuizIdent
 const openCheckout = () => openHotmartCheckout();
 
 // ───────────────────────── CTA Button ─────────────────────────
-const CTA = ({ children = "Começar o curso", icon: Icon = Monitor, trailingIcon: TrailingIcon, className = "" }: any) => (
+const CTA = ({ children = "Começar o curso", icon: Icon = Monitor }: any) => (
   <Button
     data-home-checkout-trigger
     onClick={openCheckout}
-    className={`versao0807-cta w-full h-auto whitespace-normal font-extrabold rounded-xl active:scale-[.99] ${className}`}
+    className="versao0807-cta w-full h-auto whitespace-normal font-extrabold rounded-xl active:scale-[.99]"
   >
     <Icon aria-hidden="true" className="versao0807-cta-icon" />
     <span>{children}</span>
-    {TrailingIcon ? <TrailingIcon aria-hidden="true" className="versao0807-cta-icon" /> : null}
   </Button>
 );
 
@@ -125,24 +122,33 @@ const Hero = () => {
       <div className="container mx-auto px-4 py-2 md:py-3">
         <div className="max-w-5xl mx-auto text-center">
           <h1 className="versao0807-headline mx-auto w-full text-center">
-            <span className="versao0807-intro">Aprenda a usar o</span>
+            <span className="versao0807-intro">Aprenda usar o</span>
             <span className="versao0807-computer versao0807-blue">Computador</span>
             <span className="versao0807-reassurance">Mesmo que você nunca tenha ligado um na vida.</span>
           </h1>
 
+          <p className="versao0807-invitation mx-auto max-w-3xl mb-5 text-lg md:text-2xl leading-relaxed">
+            Imagine usar o computador com confiança e transformar a sua rotina, sem depender de ninguém!
+          </p>
+
           {/* Video */}
-          <div className="relative left-1/2 -translate-x-1/2 w-screen max-w-none overflow-hidden mb-5">
+          <div className="relative max-w-5xl mx-auto rounded-2xl overflow-hidden shadow-2xl shadow-blue-900/10 border border-slate-200 mb-5">
             {!isPlaying ? (
-              <div data-home-video-trigger className="relative aspect-video cursor-pointer" onClick={() => setIsPlaying(true)}>
+              <div data-home-video-trigger className="relative aspect-video cursor-pointer group" onClick={() => setIsPlaying(true)}>
                 <img
                   src={homeVideoThumb}
                   alt="Aula demonstrativa gratuita"
                   className="w-full h-full object-cover"
                   loading="eager"
                   fetchPriority="high"
-                  width={1600}
-                  height={900}
+                  width={1365}
+                  height={768}
                 />
+                <div className="absolute inset-0 flex items-center justify-center">
+                  <div className="w-20 h-20 md:w-24 md:h-24 rounded-full bg-white/40 backdrop-blur-sm flex items-center justify-center shadow-2xl group-hover:scale-110 transition-transform">
+                    <PlayCircle className="w-14 h-14 md:w-16 md:h-16 text-blue-600" strokeWidth={1.5} />
+                  </div>
+                </div>
               </div>
             ) : (
               <div className="aspect-video relative">
@@ -162,12 +168,11 @@ const Hero = () => {
                 ></a>
               </div>
             )}
-            <div className="versao0807-video-banner px-5 py-4 md:px-8 md:py-5">
-              <p className="mx-auto max-w-3xl text-lg md:text-2xl font-bold leading-snug">
-                O Método certo para você perder o <strong className="font-black">MEDO</strong> e não depender de mais&nbsp;<strong className="font-black">NINGUÉM</strong>!
-              </p>
-            </div>
           </div>
+
+          <p className="text-base md:text-xl text-slate-700 max-w-3xl mx-auto mb-3">
+            Em poucas aulas, você vai criar documentos e planilhas, organizar arquivos, enviar e-mails e muito mais...
+          </p>
 
           <CTA>Sim, quero aprender!</CTA>
 
@@ -255,6 +260,9 @@ const AulaDemonstrativa = () => {
           <h2 className="text-2xl md:text-4xl font-black text-slate-900 leading-tight">
             Veja como você vai aprender, <span className="text-blue-600">clique por clique</span>
           </h2>
+          <p className="text-slate-600 text-base md:text-lg mt-3 max-w-2xl mx-auto">
+            Assista agora uma aula e veja o computador deixar de ser um mistério. Sem cadastro, sem complicação.
+          </p>
         </div>
 
         <div className="relative max-w-4xl mx-auto rounded-2xl overflow-hidden shadow-2xl shadow-blue-900/10 border-2 border-green-200">
@@ -272,7 +280,7 @@ const AulaDemonstrativa = () => {
                 </div>
               </div>
               <div className="absolute top-3 right-3 md:top-4 md:right-4 bg-green-600 text-white text-xs md:text-sm font-bold px-3 py-1.5 rounded-lg">
-                Clique para assistir
+                Conheça — clique para assistir
               </div>
             </div>
           ) : (
@@ -299,12 +307,12 @@ const AulaDemonstrativa = () => {
 
         <p className="text-center text-slate-600 text-sm md:text-base mt-3 mb-8 md:mb-10 leading-relaxed flex items-start justify-center gap-2 max-w-2xl mx-auto">
           <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-1" />
-          Em poucas aulas, você já estará criando documentos, planilhas, enviando e-mails e muito mais!
+          Sem termos difíceis. Sem pressa. A professora explica cada clique como se você estivesse do lado dela.
         </p>
 
         <div className="text-center mb-3 md:mb-4">
           <h3 className="text-2xl md:text-4xl font-black text-slate-900 leading-tight">
-            Você vai prender passo a passo - <span className="versao0807-instructor-accent">Com calma e paciência!</span>
+            Aprender Informática - <span className="versao0807-instructor-accent">Pode mudar sua vida!</span>
           </h3>
         </div>
 
@@ -366,56 +374,36 @@ const AulaDemonstrativa = () => {
 // ───────────────────────── Mini Value Section (acima do Instructor) ─────────────────────────
 const MiniValueSection = () => {
   return (
-    <section id="primeiro-valor" className="versao0807-value">
-      <div className="versao0807-value-inner">
-        <div className="versao0807-value-offer">
-          <p className="versao0807-value-offer-title">
-            <span aria-hidden="true">🔥</span> Condição Especial por Tempo Limitado!
+    <section id="primeiro-valor" className="py-4 md:py-6 bg-blue-50">
+      <div className="container mx-auto px-4 max-w-xl text-center">
+        <h2 className="text-slate-900 font-black text-xl md:text-2xl leading-tight">Curso Completo de Informática</h2>
+        <p className="text-slate-500 text-sm md:text-base mt-1">+90 videoaulas • Suporte Direto • Acesso vitalício</p>
+        <div className="w-16 h-1 bg-blue-500 rounded-full mx-auto mt-3 mb-5" />
+        <p className="text-slate-500 text-sm md:text-base">
+          de <span className="line-through text-slate-400">R$ 497,00</span> por apenas
+        </p>
+        <p className="text-green-600 font-black text-4xl md:text-5xl leading-tight mt-1">R$ 297,00</p>
+        <p className="text-amber-600 font-bold text-sm md:text-base mt-2 flex items-center justify-center gap-1.5">
+          <span>🎁</span> Hoje você leva 4 bônus exclusivos
+        </p>
+        <p className="text-slate-600 text-base md:text-lg mt-1">
+          ou <span className="font-semibold text-slate-800">12x de R$ 30,72</span> no cartão
+        </p>
+        <p className="inline-flex items-center justify-center gap-1.5 text-slate-500 text-xs md:text-sm mt-2">
+          <ShieldCheck className="w-3.5 h-3.5" /> Pagamento 100% seguro · Acesso imediato
+        </p>
+        <div className="mt-5">
+          <CTA>Quero acessar as aulas</CTA>
+        </div>
+        <div className="mt-5 rounded-xl border-2 border-green-200 bg-green-50 px-5 py-4 text-center shadow-sm">
+          <p className="flex flex-row items-center justify-center gap-1.5 text-green-700 font-black text-sm md:text-lg">
+            <ShieldCheck className="w-5 h-5" />{" "}
+            <span className="whitespace-nowrap">GARANTIA INCONDICIONAL DE 7 DIAS</span>
           </p>
-          <div className="versao0807-value-discount-row">
-            <span className="versao0807-value-rays" aria-hidden="true"><i /><i /><i /></span>
-            <span className="versao0807-value-discount">40% OFF</span>
-            <span className="versao0807-value-rays versao0807-value-rays-right" aria-hidden="true"><i /><i /><i /></span>
-          </div>
-        </div>
-
-        <h2 className="versao0807-value-title">Curso Completo de <span>Informática</span></h2>
-
-        <div className="versao0807-value-features" aria-label="+90 videoaulas, Suporte Direto e Acesso Vitalício">
-          <span><Play aria-hidden="true" className="versao0807-value-feature-icon versao0807-value-play-icon" /> +90 videoaulas</span>
-          <i aria-hidden="true" />
-          <span><Headphones aria-hidden="true" className="versao0807-value-feature-icon" /> Suporte Direto</span>
-          <i aria-hidden="true" />
-          <span><InfinityIcon aria-hidden="true" className="versao0807-value-feature-icon" /> Acesso Vitalício</span>
-        </div>
-
-        <div className="versao0807-value-divider" />
-        <p className="versao0807-value-anchor">de <span>R$ 497,00</span> por apenas</p>
-        <p className="versao0807-value-price"><span>R$ 297,00</span></p>
-        <p className="versao0807-value-bonus">
-          <span aria-hidden="true">🎁</span> Hoje você leva <strong>4 Bônus Exclusivos</strong>
-        </p>
-        <p className="versao0807-value-installments">
-          <CreditCard aria-hidden="true" /> ou <strong>12x de R$ 30,72</strong> no cartão
-        </p>
-        <p className="versao0807-value-security">
-          <span><Lock aria-hidden="true" /> Pagamento 100% seguro</span>
-          <i aria-hidden="true" />
-          <span><Zap aria-hidden="true" /> Acesso imediato</span>
-        </p>
-
-        <CTA className="versao0807-value-cta" trailingIcon={ArrowRight}>Quero acessar as aulas!</CTA>
-
-        <div className="versao0807-value-guarantee">
-          <ShieldCheck aria-hidden="true" className="versao0807-value-guarantee-icon" />
-          <i aria-hidden="true" />
-          <div>
-            <p className="versao0807-value-guarantee-title">GARANTIA INCONDICIONAL DE 7 DIAS</p>
-            <p className="versao0807-value-guarantee-copy">
-              <strong>RISCO ZERO!</strong> Se não gostar, devolvemos
-              <span>100% do seu dinheiro.</span>
-            </p>
-          </div>
+          <p className="text-slate-700 text-sm md:text-base mt-1.5 leading-snug">
+            <span className="text-blue-600 font-bold">RISCO ZERO!</span> Se não gostar, devolvemos{" "}
+            <span className="text-green-700 font-bold whitespace-nowrap">100% do seu dinheiro.</span>
+          </p>
         </div>
       </div>
     </section>
@@ -1157,7 +1145,7 @@ const StickyMobile = () => (
       onClick={openCheckout}
       className="versao0807-fixed-cta cta-pulse cta-shine relative flex w-full h-auto items-center justify-center gap-1.5 overflow-hidden font-extrabold rounded-xl active:brightness-95"
     >
-      <Monitor aria-hidden="true" className="versao0807-fixed-icon" /><span>Sim, quero aprender!</span>
+      <Monitor aria-hidden="true" className="versao0807-fixed-icon" /><span>Quero começar agora!</span>
     </Button>
   </div>
 );
