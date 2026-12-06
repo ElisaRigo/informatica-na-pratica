@@ -127,10 +127,6 @@ const Hero = () => {
             <span className="versao0807-reassurance">Mesmo que você nunca tenha ligado um na vida.</span>
           </h1>
 
-          <p className="versao0807-invitation mx-auto max-w-3xl mb-5 text-lg md:text-2xl leading-relaxed">
-            Perca o <strong className="font-black">MEDO</strong> e aprenda passo a passo, no seu ritmo, sem depender de <strong className="font-black">NINGUÉM</strong>!
-          </p>
-
           {/* Video */}
           <div className="relative left-1/2 -translate-x-1/2 w-screen max-w-none overflow-hidden mb-5">
             {!isPlaying ? (
@@ -163,6 +159,11 @@ const Hero = () => {
                 ></a>
               </div>
             )}
+            <div className="versao0807-video-banner px-5 py-4 md:px-8 md:py-5">
+              <p className="mx-auto max-w-3xl text-lg md:text-2xl font-bold leading-snug">
+                Perca o <strong className="font-black">MEDO</strong> e aprenda passo a passo, no seu ritmo, sem depender de <strong className="font-black">NINGUÉM</strong>!
+              </p>
+            </div>
           </div>
 
           <p className="text-base md:text-xl text-slate-700 max-w-3xl mx-auto mb-3">
