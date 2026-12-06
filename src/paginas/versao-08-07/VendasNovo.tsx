@@ -166,10 +166,6 @@ const Hero = () => {
             </div>
           </div>
 
-          <p className="text-base md:text-xl text-slate-700 max-w-3xl mx-auto mb-3">
-            Em poucas aulas, você já estará criando documentos, planilhas, enviando e-mails e muito mais!
-          </p>
-
           <CTA>Sim, quero aprender!</CTA>
 
           <div className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 mt-4 text-xs md:text-sm text-slate-600">
@@ -256,9 +252,6 @@ const AulaDemonstrativa = () => {
           <h2 className="text-2xl md:text-4xl font-black text-slate-900 leading-tight">
             Veja como você vai aprender, <span className="text-blue-600">clique por clique</span>
           </h2>
-          <p className="text-slate-600 text-base md:text-lg mt-3 max-w-2xl mx-auto">
-            Assista agora uma aula e veja o computador deixar de ser um mistério. Sem cadastro, sem complicação.
-          </p>
         </div>
 
         <div className="relative max-w-4xl mx-auto rounded-2xl overflow-hidden shadow-2xl shadow-blue-900/10 border-2 border-green-200">
@@ -303,7 +296,7 @@ const AulaDemonstrativa = () => {
 
         <p className="text-center text-slate-600 text-sm md:text-base mt-3 mb-8 md:mb-10 leading-relaxed flex items-start justify-center gap-2 max-w-2xl mx-auto">
           <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-1" />
-          Sem termos difíceis. Sem pressa. A professora explica cada clique como se você estivesse do lado dela.
+          Em poucas aulas, você já estará criando documentos, planilhas, enviando e-mails e muito mais!
         </p>
 
         <div className="text-center mb-3 md:mb-4">
