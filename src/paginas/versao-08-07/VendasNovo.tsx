@@ -1134,7 +1134,7 @@ const StickyMobile = () => (
       onClick={openCheckout}
       className="versao0807-fixed-cta cta-pulse cta-shine relative flex w-full h-auto items-center justify-center gap-1.5 overflow-hidden font-extrabold rounded-xl active:brightness-95"
     >
-      <Monitor aria-hidden="true" className="versao0807-fixed-icon" /><span>Quero começar agora!</span>
+      <Monitor aria-hidden="true" className="versao0807-fixed-icon" /><span>Sim, quero aprender!</span>
     </Button>
   </div>
 );
