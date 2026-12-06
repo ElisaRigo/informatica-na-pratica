@@ -301,7 +301,7 @@ const AulaDemonstrativa = () => {
 
         <div className="text-center mb-3 md:mb-4">
           <h3 className="text-2xl md:text-4xl font-black text-slate-900 leading-tight">
-            Aprenda passo a passo - <span className="versao0807-instructor-accent">Com calma e paciência!</span>
+            Você vai prender passo a passo - <span className="versao0807-instructor-accent">Com calma e paciência!</span>
           </h3>
         </div>
 
