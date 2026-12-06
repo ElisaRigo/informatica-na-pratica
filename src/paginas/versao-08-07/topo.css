@@ -20,6 +20,23 @@
   --cta-text: 0 0% 100%;
   --float-surface: 222 47% 11%;
   --float-accent: 156 72% 67%;
+  --value-surface: 213 100% 97%;
+  --value-text: 229 47% 15%;
+  --value-muted: 220 18% 38%;
+  --value-blue: 216 98% 44%;
+  --value-feature-surface: 216 60% 94%;
+  --value-offer-surface: 48 100% 89%;
+  --value-offer-line: 43 90% 55%;
+  --value-discount: 4 92% 43%;
+  --value-discount-text: 51 100% 50%;
+  --value-price: 126 100% 25%;
+  --value-price-surface: 125 55% 91%;
+  --value-bonus: 4 86% 43%;
+  --value-guarantee: 137 70% 27%;
+  --value-guarantee-surface: 120 55% 96%;
+  --value-guarantee-line: 126 45% 65%;
+  --value-action: 132 100% 29%;
+  --value-action-deep: 132 100% 22%;
 }
 .versao0807-header { background: hsl(var(--top-surface)); color: hsl(var(--top-text)); border-bottom: 1px solid hsl(var(--top-line)); padding: 6px 12px; text-align: center; }
 .versao0807-logo { display: inline-block; padding: 8px; border: 1px solid hsl(var(--top-line)); border-radius: 7px; box-shadow: 0 0 24px hsl(var(--top-glow) / .5); margin-bottom: 6px; }
@@ -97,4 +114,58 @@
 @media (min-width: 1280px) {
   .versao0807-brand { font-size: 96px; }
   .versao0807-tagline { font-size: 46px; }
+}
+
+/* Home value presentation, scoped so historical and sibling pages stay unchanged. */
+.versao0807-value { background: hsl(var(--value-surface)); color: hsl(var(--value-text)); padding: 12px 0 16px; text-align: center; }
+.versao0807-value-inner { width: min(calc(100% - 32px), 576px); margin: 0 auto; }
+.versao0807-value-offer { background: hsl(var(--value-offer-surface)); border: 1.5px solid hsl(var(--value-offer-line)); border-radius: 18px; padding: 6px 10px 8px; box-shadow: 0 2px 5px hsl(var(--value-offer-line) / .12); }
+.versao0807-value-offer-title { display: flex; align-items: center; justify-content: center; gap: 6px; color: hsl(var(--value-text)); font-size: clamp(11px, 3.55vw, 20px); font-weight: 900; line-height: 1.2; white-space: nowrap; }
+.versao0807-value-offer-title > span { font-size: 1.35em; line-height: 1; }
+.versao0807-value-discount-row { display: flex; align-items: center; justify-content: center; gap: 12px; margin-top: 4px; }
+.versao0807-value-discount { display: inline-block; background: hsl(var(--value-discount)); color: hsl(var(--value-discount-text)); border-radius: 12px; padding: 1px 18px 3px; font-size: clamp(29px, 8vw, 46px); font-weight: 900; line-height: 1; letter-spacing: -.04em; box-shadow: 0 3px 5px hsl(var(--value-discount) / .2); }
+.versao0807-value-rays { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; width: 22px; transform: rotate(-8deg); }
+.versao0807-value-rays i { display: block; width: 17px; height: 4px; border-radius: 999px; background: hsl(var(--value-offer-line)); }
+.versao0807-value-rays i:first-child { width: 13px; transform: rotate(-28deg); }
+.versao0807-value-rays i:last-child { width: 13px; transform: rotate(28deg); }
+.versao0807-value-rays-right { transform: scaleX(-1) rotate(-8deg); }
+.versao0807-value-title { margin-top: 8px; color: hsl(var(--value-text)); font-size: clamp(20px, 5.2vw, 30px); font-weight: 900; line-height: 1.15; letter-spacing: -.035em; }
+.versao0807-value-title span { color: hsl(var(--value-blue)); }
+.versao0807-value-features { display: flex; align-items: center; justify-content: center; gap: clamp(5px, 1.5vw, 10px); width: max-content; max-width: 100%; margin: 7px auto 0; padding: 5px 10px; border-radius: 999px; background: hsl(var(--value-feature-surface)); color: hsl(var(--value-text)); font-size: clamp(8px, 2.6vw, 14px); font-weight: 700; line-height: 1; white-space: nowrap; }
+.versao0807-value-features > span { display: inline-flex; align-items: center; gap: 4px; }
+.versao0807-value-features > i { width: 1px; height: 15px; background: hsl(var(--value-muted) / .65); }
+.versao0807-value-feature-icon { width: 1.45em; height: 1.45em; color: hsl(var(--value-blue)); stroke-width: 2.2; }
+.versao0807-value-play-icon { border: 1.5px solid currentColor; border-radius: 3px; padding: 2px; }
+.versao0807-value-divider { width: 84px; height: 4px; margin: 7px auto 8px; border-radius: 999px; background: hsl(var(--value-blue)); }
+.versao0807-value-anchor { color: hsl(var(--value-muted)); font-size: clamp(14px, 4vw, 20px); font-weight: 600; line-height: 1.2; }
+.versao0807-value-anchor span { color: hsl(var(--value-muted)); font-weight: 800; text-decoration: line-through; text-decoration-color: hsl(var(--value-discount)); text-decoration-thickness: 2px; }
+.versao0807-value-price { margin: 3px 0 6px; line-height: 1; }
+.versao0807-value-price span { display: inline-block; padding: 0 18px 3px; border-radius: 999px; background: hsl(var(--value-price-surface)); color: hsl(var(--value-price)); font-size: clamp(39px, 10.5vw, 60px); font-weight: 900; line-height: 1; letter-spacing: -.045em; }
+.versao0807-value-bonus { display: flex; align-items: center; justify-content: center; gap: 4px; width: max-content; max-width: 100%; margin: 0 auto 5px; padding: 3px 12px; border: 1px solid hsl(var(--value-offer-line)); border-radius: 999px; background: hsl(var(--value-offer-surface)); color: hsl(var(--value-text)); font-size: clamp(10px, 3.1vw, 17px); font-weight: 800; line-height: 1.15; white-space: nowrap; }
+.versao0807-value-bonus > span { font-size: 1.65em; line-height: 1; }
+.versao0807-value-bonus strong { color: hsl(var(--value-bonus)); font-weight: 900; }
+.versao0807-value-installments { display: flex; align-items: center; justify-content: center; gap: 5px; color: hsl(var(--value-muted)); font-size: clamp(12px, 3.4vw, 18px); line-height: 1.2; }
+.versao0807-value-installments svg { width: 1.25em; height: 1.25em; color: hsl(var(--value-text)); stroke-width: 2; }
+.versao0807-value-installments strong { color: hsl(var(--value-text)); font-size: 1.12em; font-weight: 900; }
+.versao0807-value-security { display: flex; align-items: center; justify-content: center; gap: clamp(8px, 2.5vw, 16px); margin-top: 7px; color: hsl(var(--value-muted)); font-size: clamp(9px, 2.85vw, 15px); font-weight: 500; line-height: 1; white-space: nowrap; }
+.versao0807-value-security > span { display: inline-flex; align-items: center; gap: 5px; }
+.versao0807-value-security svg { width: 1.35em; height: 1.35em; color: hsl(var(--value-text)); stroke-width: 1.8; }
+.versao0807-value-security > i { width: 1px; height: 18px; background: hsl(var(--value-muted) / .6); }
+.versao0807-top .versao0807-value-cta { margin-top: 13px; min-height: 44px; padding: 8px 14px; border-radius: 13px; background: linear-gradient(to bottom, hsl(var(--value-action)), hsl(var(--value-action-deep))); color: hsl(var(--cta-text)); font-size: clamp(16px, 4.8vw, 27px); font-weight: 900; line-height: 1.1; box-shadow: 0 5px 0 hsl(var(--value-action-deep)), 0 8px 12px hsl(var(--value-action-deep) / .2); }
+.versao0807-top .versao0807-value-cta:hover { background: linear-gradient(to bottom, hsl(var(--value-action)), hsl(var(--value-action-deep))); filter: brightness(1.06); }
+.versao0807-top .versao0807-value-cta .versao0807-cta-icon { width: 1.25em; height: 1.25em; stroke-width: 2; }
+.versao0807-value-guarantee { display: flex; align-items: center; gap: 12px; margin-top: 15px; padding: 10px 14px; border: 1px solid hsl(var(--value-guarantee-line)); border-radius: 13px; background: hsl(var(--value-guarantee-surface)); text-align: left; }
+.versao0807-value-guarantee-icon { width: 42px; height: 42px; flex-shrink: 0; color: hsl(var(--value-guarantee)); stroke-width: 1.8; }
+.versao0807-value-guarantee > i { width: 1px; height: 48px; flex-shrink: 0; background: hsl(var(--value-guarantee-line)); }
+.versao0807-value-guarantee-title { color: hsl(var(--value-guarantee)); font-size: clamp(9px, 2.7vw, 15px); font-weight: 900; line-height: 1.2; white-space: nowrap; }
+.versao0807-value-guarantee-copy { margin-top: 2px; color: hsl(var(--value-muted)); font-size: clamp(10px, 3vw, 16px); line-height: 1.25; }
+.versao0807-value-guarantee-copy strong { color: hsl(var(--value-blue)); font-weight: 900; }
+.versao0807-value-guarantee-copy span { display: block; color: hsl(var(--value-guarantee)); font-weight: 900; white-space: nowrap; }
+@media (min-width: 768px) {
+  .versao0807-value { padding: 18px 0 22px; }
+  .versao0807-value-offer { padding: 8px 14px 10px; }
+  .versao0807-value-title { margin-top: 10px; }
+  .versao0807-value-features { margin-top: 9px; padding: 6px 14px; }
+  .versao0807-value-divider { margin: 9px auto 10px; }
+  .versao0807-value-guarantee { padding: 12px 18px; }
 }

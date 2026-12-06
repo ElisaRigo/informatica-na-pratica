@@ -31,6 +31,8 @@ import {
   ThumbsUp,
   Heart,
   Headphones,
+  CreditCard,
+  Zap,
 } from "lucide-react";
 import logoBlue from "@/versoes/v0607/assets/logo-blue.png";
 import elisaTeaching from "@/versoes/v0607/assets/elisa-teaching.jpg";
@@ -62,14 +64,15 @@ import { QuizIdentificacao } from "@/versoes/v0607/components/aprender/QuizIdent
 const openCheckout = () => openHotmartCheckout();
 
 // ───────────────────────── CTA Button ─────────────────────────
-const CTA = ({ children = "Começar o curso", icon: Icon = Monitor }: any) => (
+const CTA = ({ children = "Começar o curso", icon: Icon = Monitor, trailingIcon: TrailingIcon, className = "" }: any) => (
   <Button
     data-home-checkout-trigger
     onClick={openCheckout}
-    className="versao0807-cta w-full h-auto whitespace-normal font-extrabold rounded-xl active:scale-[.99]"
+    className={`versao0807-cta w-full h-auto whitespace-normal font-extrabold rounded-xl active:scale-[.99] ${className}`}
   >
     <Icon aria-hidden="true" className="versao0807-cta-icon" />
     <span>{children}</span>
+    {TrailingIcon ? <TrailingIcon aria-hidden="true" className="versao0807-cta-icon" /> : null}
   </Button>
 );
 
@@ -363,45 +366,56 @@ const AulaDemonstrativa = () => {
 // ───────────────────────── Mini Value Section (acima do Instructor) ─────────────────────────
 const MiniValueSection = () => {
   return (
-    <section id="primeiro-valor" className="py-4 md:py-6 bg-blue-50">
-      <div className="container mx-auto px-4 max-w-xl text-center">
-        <div className="mb-4 rounded-2xl border-2 border-amber-300 bg-gradient-to-r from-amber-100 via-yellow-50 to-amber-100 px-3 py-2.5 shadow-sm">
-          <p className="flex flex-wrap items-center justify-center gap-x-2 gap-y-1 leading-none">
-            <span className="text-slate-800 font-black text-base md:text-xl">🔥 Condição especial por tempo Limitado</span>
-            <span className="hidden md:inline text-amber-500 font-black text-base md:text-xl">•</span>
-            <span className="rounded-xl bg-amber-400 px-2.5 py-1 text-slate-900 font-black text-2xl md:text-4xl leading-none">
-              40% OFF
-            </span>
+    <section id="primeiro-valor" className="versao0807-value">
+      <div className="versao0807-value-inner">
+        <div className="versao0807-value-offer">
+          <p className="versao0807-value-offer-title">
+            <span aria-hidden="true">🔥</span> Condição Especial por Tempo Limitado!
           </p>
+          <div className="versao0807-value-discount-row">
+            <span className="versao0807-value-rays" aria-hidden="true"><i /><i /><i /></span>
+            <span className="versao0807-value-discount">40% OFF</span>
+            <span className="versao0807-value-rays versao0807-value-rays-right" aria-hidden="true"><i /><i /><i /></span>
+          </div>
         </div>
-        <h2 className="text-slate-900 font-black text-xl md:text-2xl leading-tight">Curso Completo de Informática</h2>
-        <p className="text-slate-500 text-sm md:text-base mt-1">+90 videoaulas • Suporte Direto • Acesso vitalício</p>
-        <div className="w-16 h-1 bg-blue-500 rounded-full mx-auto mt-3 mb-5" />
-        <p className="text-slate-500 text-sm md:text-base">
-          de <span className="line-through text-slate-400">R$ 497,00</span> por apenas
-        </p>
-        <p className="text-green-600 font-black text-4xl md:text-5xl leading-tight mt-1">R$ 297,00</p>
-        <p className="text-amber-600 font-bold text-sm md:text-base mt-2 flex items-center justify-center gap-1.5">
-          <span>🎁</span> Hoje você leva 4 bônus exclusivos
-        </p>
-        <p className="text-slate-600 text-base md:text-lg mt-1">
-          ou <span className="font-semibold text-slate-800">12x de R$ 30,72</span> no cartão
-        </p>
-        <p className="inline-flex items-center justify-center gap-1.5 text-slate-500 text-xs md:text-sm mt-2">
-          <ShieldCheck className="w-3.5 h-3.5" /> Pagamento 100% seguro · Acesso imediato
-        </p>
-        <div className="mt-5">
-          <CTA>Quero acessar as aulas!</CTA>
+
+        <h2 className="versao0807-value-title">Curso Completo de <span>Informática</span></h2>
+
+        <div className="versao0807-value-features" aria-label="+90 videoaulas, Suporte Direto e Acesso Vitalício">
+          <span><Play aria-hidden="true" className="versao0807-value-feature-icon versao0807-value-play-icon" /> +90 videoaulas</span>
+          <i aria-hidden="true" />
+          <span><Headphones aria-hidden="true" className="versao0807-value-feature-icon" /> Suporte Direto</span>
+          <i aria-hidden="true" />
+          <span><InfinityIcon aria-hidden="true" className="versao0807-value-feature-icon" /> Acesso Vitalício</span>
         </div>
-        <div className="mt-5 rounded-xl border-2 border-green-200 bg-green-50 px-5 py-4 text-center shadow-sm">
-          <p className="flex flex-row items-center justify-center gap-1.5 text-green-700 font-black text-sm md:text-lg">
-            <ShieldCheck className="w-5 h-5" />{" "}
-            <span className="whitespace-nowrap">GARANTIA INCONDICIONAL DE 7 DIAS</span>
-          </p>
-          <p className="text-slate-700 text-sm md:text-base mt-1.5 leading-snug">
-            <span className="text-blue-600 font-bold">RISCO ZERO!</span> Se não gostar, devolvemos{" "}
-            <span className="text-green-700 font-bold whitespace-nowrap">100% do seu dinheiro.</span>
-          </p>
+
+        <div className="versao0807-value-divider" />
+        <p className="versao0807-value-anchor">de <span>R$ 497,00</span> por apenas</p>
+        <p className="versao0807-value-price"><span>R$ 297,00</span></p>
+        <p className="versao0807-value-bonus">
+          <span aria-hidden="true">🎁</span> Hoje você leva <strong>4 Bônus Exclusivos</strong>
+        </p>
+        <p className="versao0807-value-installments">
+          <CreditCard aria-hidden="true" /> ou <strong>12x de R$ 30,72</strong> no cartão
+        </p>
+        <p className="versao0807-value-security">
+          <span><Lock aria-hidden="true" /> Pagamento 100% seguro</span>
+          <i aria-hidden="true" />
+          <span><Zap aria-hidden="true" /> Acesso imediato</span>
+        </p>
+
+        <CTA className="versao0807-value-cta" trailingIcon={ArrowRight}>Quero acessar as aulas!</CTA>
+
+        <div className="versao0807-value-guarantee">
+          <ShieldCheck aria-hidden="true" className="versao0807-value-guarantee-icon" />
+          <i aria-hidden="true" />
+          <div>
+            <p className="versao0807-value-guarantee-title">GARANTIA INCONDICIONAL DE 7 DIAS</p>
+            <p className="versao0807-value-guarantee-copy">
+              <strong>RISCO ZERO!</strong> Se não gostar, devolvemos
+              <span>100% do seu dinheiro.</span>
+            </p>
+          </div>
         </div>
       </div>
     </section>
