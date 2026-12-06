@@ -7,6 +7,9 @@
   --top-sky: 199 89% 48%;
   --top-glow: 190 95% 70%;
   --top-tint: 214 95% 93%;
+  --banner-fill: 43 96% 52%;
+  --banner-deep: 33 96% 44%;
+  --banner-text: 24 72% 11%;
   --instructor-surface: 210 40% 98%;
   --instructor-label: 224 82% 48%;
   --instructor-stars: 45 93% 58%;
@@ -31,7 +34,8 @@
 .versao0807-computer { margin-top: 4px; font-size: 54px; line-height: 1; white-space: nowrap; }
 .versao0807-reassurance { margin-top: 4px; font-size: 26px; line-height: 1.25; }
 .versao0807-invitation { color: hsl(var(--top-muted)); }
-.versao0807-video-banner { background: hsl(var(--top-blue)); color: hsl(var(--top-surface)); text-align: center; }
+.versao0807-video-banner { background: linear-gradient(to bottom, hsl(var(--banner-fill)), hsl(var(--banner-deep))); color: hsl(var(--banner-text)); text-align: center; box-shadow: inset 0 -1px 0 hsl(var(--banner-text) / .18); }
+.versao0807-video-banner strong { color: hsl(var(--banner-text)); }
 .versao0807-top .versao0807-instructor { background: hsl(var(--instructor-surface)); color: hsl(var(--top-text)); }
 .versao0807-top .versao0807-instructor-body { color: hsl(var(--top-muted)); }
 .versao0807-top .versao0807-instructor-muted { color: hsl(var(--instructor-muted)); }
