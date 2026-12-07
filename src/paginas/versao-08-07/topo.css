@@ -149,11 +149,11 @@
 .versao0807-top .versao0807-value-cta { margin-top: 13px; min-height: 44px; padding: 8px 14px; border-radius: 13px; background: linear-gradient(to bottom, hsl(var(--value-action)), hsl(var(--value-action-deep))); color: hsl(var(--cta-text)); font-size: clamp(16px, 4.8vw, 27px); font-weight: 900; line-height: 1.1; box-shadow: 0 5px 0 hsl(var(--value-action-deep)), 0 8px 12px hsl(var(--value-action-deep) / .2); }
 .versao0807-top .versao0807-value-cta:hover { background: linear-gradient(to bottom, hsl(var(--value-action)), hsl(var(--value-action-deep))); filter: brightness(1.06); }
 .versao0807-top .versao0807-value-cta .versao0807-cta-icon { width: 1.25em; height: 1.25em; stroke-width: 2; }
-.versao0807-value-guarantee { display: flex; align-items: center; gap: 12px; margin-top: 15px; padding: 10px 14px; border: 1px solid hsl(var(--value-guarantee-line)); border-radius: 13px; background: hsl(var(--value-guarantee-surface)); text-align: left; }
+.versao0807-value-guarantee { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; margin-top: 15px; padding: 12px 14px; border: 1px solid hsl(var(--value-guarantee-line)); border-radius: 13px; background: hsl(var(--value-guarantee-surface)); text-align: center; }
 .versao0807-value-guarantee-icon { width: 42px; height: 42px; flex-shrink: 0; color: hsl(var(--value-guarantee)); stroke-width: 1.8; }
-.versao0807-value-guarantee > i { width: 1px; height: 48px; flex-shrink: 0; background: hsl(var(--value-guarantee-line)); }
+.versao0807-value-guarantee > i { display: none; }
 .versao0807-value-guarantee-title { color: hsl(var(--value-guarantee)); font-size: clamp(9px, 2.7vw, 15px); font-weight: 900; line-height: 1.2; white-space: nowrap; }
-.versao0807-value-guarantee-copy { margin-top: 2px; color: hsl(var(--value-muted)); font-size: clamp(10px, 3vw, 16px); line-height: 1.25; }
+.versao0807-value-guarantee-copy { margin-top: 2px; color: hsl(var(--value-muted)); font-size: clamp(10px, 3vw, 16px); line-height: 1.25; text-align: center; }
 .versao0807-value-guarantee-copy strong { color: hsl(var(--value-blue)); font-weight: 900; }
 .versao0807-value-guarantee-copy span { display: block; color: hsl(var(--value-guarantee)); font-weight: 900; white-space: nowrap; }
 @media (min-width: 768px) {
