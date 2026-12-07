@@ -422,9 +422,11 @@ const MiniValueSection = () => {
           <ShieldCheck aria-hidden="true" className="versao0807-value-guarantee-icon" />
           <i aria-hidden="true" />
           <div>
-            <p className="versao0807-value-guarantee-title">GARANTIA INCONDICIONAL DE 7 DIAS</p>
+            <p className="versao0807-value-guarantee-title">
+              GARANTIA INCONDICIONAL DE&nbsp;7&nbsp;DIAS
+            </p>
             <p className="versao0807-value-guarantee-copy">
-              <strong>RISCO ZERO!</strong> Se não gostar, devolvemos
+              <strong>RISCO ZERO!</strong> Se&nbsp;não&nbsp;gostar,&nbsp;devolvemos
               <span>100% do seu dinheiro.</span>
             </p>
           </div>
