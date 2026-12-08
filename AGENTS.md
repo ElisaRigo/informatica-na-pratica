@@ -19,7 +19,7 @@
 
 - Keep `/versao-07-07` on its own copied presentation from the v0607 archive, not the repurposed `/versao-06-07` route, so historical restoration does not change existing pages.
 - Keep `/versao-28-10` on its own copied presentation from the home snapshot at the end of October 28, 2026, so edits to the restoration never change the home or other archive routes.
-- Keep `/versao-08-07` and its `/08-07` alias on their own copied presentation, with local scoped header/headline styling; this module also serves `/`, so edits to it change the home but never sibling archive routes.
+- Keep `/versao-08-07` and `/08-07` on the copied page module that also serves `/`; pass the opt-in `artHero` variant only to `/08-07`, so its recreated art fold never changes the default home or historical presentation.
 - Keep the home-derived instructor presentation in `/08-07` locally copied and styled within its page scope, so future edits never affect the home.
 - Keep home-derived floating purchase and WhatsApp controls locally copied in `/08-07`, preserving tracking helpers and scoped styling so later edits remain isolated.
 - Keep `/versao-17-07` on its own copied presentation and supporting presentation components from the July archive (no saves between July 6 and July 26), so edits never alter the home or sibling archives.

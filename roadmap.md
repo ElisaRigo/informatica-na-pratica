@@ -81,3 +81,9 @@
 - [x] Mostrar cabeçalho, título e capa antes do carregamento da aplicação, somente na home.
 - [x] Priorizar a capa e adiar o Clarity, mantendo o visual e a rolagem na troca.
 - [x] Conferir abertura com carregamento atrasado, rolagem, vídeo e páginas históricas.
+
+
+# Primeira dobra da arte em /08-07
+- [x] Recriar cabeçalho, títulos, foto, chamadas e botão da arte somente em /08-07.
+- [x] Manter a home e /versao-08-07 no visual atual e preservar vídeo e checkout.
+- [x] Conferir fidelidade e enquadramento em telas pequenas e grandes.

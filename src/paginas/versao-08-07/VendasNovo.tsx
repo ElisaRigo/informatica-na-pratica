@@ -1,5 +1,6 @@
 import { useEffect, useLayoutEffect, useState, useRef } from "react";
 import "./topo.css";
+import ArtHero from "./ArtHero";
 import { finishInitialHome } from "./initial-home-handoff";
 import { Button } from "@/components/ui/button";
 import {
@@ -1200,15 +1201,14 @@ const WhatsFloat = () => {
 
 
 // ───────────────────────── Page ─────────────────────────
-const VendasNovo = () => {
+const VendasNovo = ({ artHero = false }: { artHero?: boolean }) => {
   useLayoutEffect(finishInitialHome, []);
   useEffect(() => {
     document.title = "Aprenda Informática do Zero • Curso Online com Garantia";
   }, []);
   return (
     <div className="versao0807-top min-h-screen bg-white text-slate-900 pb-20 md:pb-0">
-      <Header />
-      <Hero />
+      {artHero ? <ArtHero /> : <><Header /><Hero /></>}
       <AulaDemonstrativa />
       <MiniValueSection />
       <Instructor />
