@@ -115,3 +115,6 @@
 # Segunda seção de valor da home
 - [x] Recriar a oferta da arte com professora, benefícios, preço e botão, somente na home.
 - [x] Conferir em telas pequenas e grandes, abertura da Hotmart e isolamento das páginas históricas.
+
+# Teste rápido fora da home
+- [x] Esconder a sessão do teste rápido somente na página inicial, mantendo-a em /08-07 e /versao-08-07.

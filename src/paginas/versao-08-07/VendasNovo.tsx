@@ -1305,7 +1305,7 @@ const VendasNovo = ({ artHero = false, imageHero = false, homeSections = false }
       {homeSections ? <AulaDemonstrativa /> : <AulaDemonstrativaOriginal />}
       {homeSections ? <HomeValueArt /> : <MiniValueSection />}
       {homeSections ? <HomeInstructorArt /> : <Instructor />}
-      <QuizIdentificacao />
+      {homeSections ? null : <QuizIdentificacao />}
       {homeSections ? <DepoimentosArte /> : <SocialProof />}
       {homeSections ? <HomeHowItWorksArt /> : <Method />}
       {homeSections ? <HomeContentArt /> : <Modules />}
