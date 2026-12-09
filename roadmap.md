@@ -87,3 +87,7 @@
 - [x] Recriar cabeçalho, títulos, foto, chamadas e botão da arte somente em /08-07.
 - [x] Manter a home e /versao-08-07 no visual atual e preservar vídeo e checkout.
 - [x] Conferir fidelidade e enquadramento em telas pequenas e grandes.
+
+# Home independente
+- [x] Manter as novas seções de aulas e depoimentos somente na home; /08-07 e /versao-08-07 voltam às versões anteriores.
+- [x] Conferir na tela quais seções aparecem em cada rota.
