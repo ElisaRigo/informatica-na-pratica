@@ -1,4 +1,4 @@
-import { GraduationCap, Heart, Laptop, Target, Users } from "lucide-react";
+import { GraduationCap, Heart, Laptop, Target } from "lucide-react";
 import "./home-instructor.css";
 
 const Sparks = ({ flip = false }: { flip?: boolean }) => (
@@ -22,11 +22,6 @@ const credentials = [
     lines: ["de experiência"],
   },
   {
-    icon: Users,
-    title: "+15.000",
-    lines: ["alunos"],
-  },
-  {
     icon: Target,
     title: "Método simples",
     lines: ["e passo a passo"],
@@ -34,7 +29,7 @@ const credentials = [
   {
     icon: Heart,
     title: "Ensino com",
-    lines: ["paciência e no", "seu ritmo"],
+    lines: ["paciência e no seu ritmo"],
   },
 ];
 
@@ -75,20 +70,21 @@ const HomeInstructorArt = () => (
             <mark>15 mil alunos</mark> a perderem o medo do computador e a ganhar confiança.
           </p>
 
-          <div className="home-instructor__credentials" aria-label="Experiência e forma de ensinar da professora">
-            {credentials.map(({ icon: Icon, title, lines }) => (
-              <div className="home-instructor__credential" key={title}>
-                <Icon aria-hidden="true" />
-                <p>
-                  <strong>{title}</strong>
-                  {lines.map((line) => (
-                    <span key={line}>{line}</span>
-                  ))}
-                </p>
-              </div>
-            ))}
-          </div>
         </div>
+      </div>
+
+      <div className="home-instructor__credentials" aria-label="Experiência e forma de ensinar da professora">
+        {credentials.map(({ icon: Icon, title, lines }) => (
+          <div className="home-instructor__credential" key={title}>
+            <Icon aria-hidden="true" />
+            <p>
+              <strong>{title}</strong>
+              {lines.map((line) => (
+                <span key={line}>{line}</span>
+              ))}
+            </p>
+          </div>
+        ))}
       </div>
 
       <blockquote className="home-instructor__quote">
