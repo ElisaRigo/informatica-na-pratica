@@ -31,12 +31,10 @@ export default function HomeBonusesArt() {
         <ol className="home-bonuses__grid">
           {bonuses.map((bonus, index) => (
             <li className="home-bonuses__card" key={bonus.image}>
-              <div className="home-bonuses__copy">
-                <span className="home-bonuses__number">Bônus 0{index + 1}</span>
-                <h3>{bonus.title}</h3>
-                <p>{bonus.description}</p>
-              </div>
-              <div className="home-bonuses__illustration"><Sparks flip /><img src={bonus.image} alt="" loading="lazy" /></div>
+              <div className="home-bonuses__illustration"><img src={bonus.image} alt="" loading="lazy" /></div>
+              <span className="home-bonuses__number">Bônus 0{index + 1}</span>
+              <h3>{bonus.title}</h3>
+              <p>{bonus.description}</p>
             </li>
           ))}
         </ol>
