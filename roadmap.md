@@ -126,3 +126,7 @@
 # Primeiro vídeo da home no próprio lugar
 - [x] Substituir a abertura em janela sobre a página pelo vídeo abaixo da copy principal, sem cobrir o título.
 - [x] Conferir clique antecipado, abertura do player no celular e no computador, compra e isolamento das páginas históricas.
+
+# Restaurar a capa ao rolar
+- [x] Encerrar o primeiro vídeo e restaurar sua capa quando o player sair totalmente da tela, somente na home.
+- [x] Conferir rolagem parcial, saída da tela, retorno à capa e novo clique no celular e no computador.

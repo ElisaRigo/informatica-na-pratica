@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { openHotmartCheckout } from "@/versoes/v0607/lib/checkoutTracking";
 
 export const HOME_ART_SRC = "/images/home-arte-parte-1.jpg";
@@ -6,6 +6,19 @@ export const HOME_ART_SRC = "/images/home-arte-parte-1.jpg";
 /** The owner's finished art as the home's first fold; only the play and the buy areas are interactive. */
 const ImageHero = () => {
   const [isPlaying, setIsPlaying] = useState(false);
+  const playerRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (!isPlaying || !playerRef.current) return;
+
+    // Remove the iframe as soon as the entire player leaves the viewport,
+    // stopping playback and restoring the original cover for the return scroll.
+    const observer = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) setIsPlaying(false);
+    }, { threshold: 0 });
+    observer.observe(playerRef.current);
+    return () => observer.disconnect();
+  }, [isPlaying]);
 
   return (
     <section className="home-art-hero" aria-label="Curso de Informática — Aprenda a usar o Computador">
@@ -14,7 +27,7 @@ const ImageHero = () => {
         {isPlaying ? (
           <div className="home-art-playback">
             <img src="/images/home-arte-video-copy.jpg" alt="Aprenda a usar o computador, mesmo que você nunca tenha ligado um na vida" width={1039} height={370} loading="eager" />
-            <div className="home-art-inline-video" data-home-video-player>
+            <div ref={playerRef} className="home-art-inline-video" data-home-video-player>
               <iframe
                 src="https://www.youtube-nocookie.com/embed/0kFjFZX5c9I?rel=0&modestbranding=1&controls=1&playsinline=1&iv_load_policy=3&fs=1&autoplay=1"
                 title="Recado da Professora Elisa"
