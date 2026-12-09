@@ -135,3 +135,7 @@
 - [x] Remover o fecho das aulas com a frase repetida e o botão de compra.
 - [x] Remover o quadro azul do notebook e seus quatro benefícios na seção de conteúdo.
 - [x] Conferir no celular e no computador, preservando as duas aulas e os seis módulos.
+
+# Perguntas e contato da professora na home
+- [x] Recriar as duas seções da arte somente na home, com perguntas expansíveis e WhatsApp.
+- [x] Conferir leitura, abertura das respostas, contato e isolamento das páginas históricas no celular e no computador.
