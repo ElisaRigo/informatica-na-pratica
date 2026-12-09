@@ -111,3 +111,7 @@
 # Seção de bônus da home
 - [x] Recriar os quatro cartões e a faixa de R$ 164,00 da arte, com uma coluna no celular e duas no computador, só na home.
 - [x] Conferir leitura, imagens, enquadramento e isolamento das páginas históricas.
+
+# Segunda seção de valor da home
+- [x] Recriar a oferta da arte com professora, benefícios, preço e botão, somente na home.
+- [x] Conferir em telas pequenas e grandes, abertura da Hotmart e isolamento das páginas históricas.

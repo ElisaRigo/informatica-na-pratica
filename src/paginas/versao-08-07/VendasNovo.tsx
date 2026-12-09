@@ -9,6 +9,7 @@ import HomeInstructorArt from "./HomeInstructorArt";
 import HomeHowItWorksArt from "./HomeHowItWorksArt";
 import HomeContentArt from "./HomeContentArt";
 import HomeBonusesArt from "./HomeBonusesArt";
+import HomeSecondValueArt from "./HomeSecondValueArt";
 import { finishInitialHome } from "./initial-home-handoff";
 import { Button } from "@/components/ui/button";
 import {
@@ -1312,7 +1313,7 @@ const VendasNovo = ({ artHero = false, imageHero = false, homeSections = false }
         </div>
       </section>}
       <Certificate />
-      <Pricing />
+      {homeSections ? <HomeSecondValueArt /> : <Pricing />}
       <GuaranteeBlock />
       <SuporteProfessora />
       <FAQ />
