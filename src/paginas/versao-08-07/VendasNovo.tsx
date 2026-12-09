@@ -8,6 +8,7 @@ import HomeValueArt from "./HomeValueArt";
 import HomeInstructorArt from "./HomeInstructorArt";
 import HomeHowItWorksArt from "./HomeHowItWorksArt";
 import HomeContentArt from "./HomeContentArt";
+import HomeBonusesArt from "./HomeBonusesArt";
 import { finishInitialHome } from "./initial-home-handoff";
 import { Button } from "@/components/ui/button";
 import {
@@ -1305,11 +1306,11 @@ const VendasNovo = ({ artHero = false, imageHero = false, homeSections = false }
       {homeSections ? <DepoimentosArte /> : <SocialProof />}
       {homeSections ? <HomeHowItWorksArt /> : <Method />}
       {homeSections ? <HomeContentArt /> : <Modules />}
-      <section className="py-4 md:py-6 bg-slate-50">
+      {homeSections ? <HomeBonusesArt /> : <section className="py-4 md:py-6 bg-slate-50">
         <div className="container mx-auto px-4">
           <HeroBonuses variant="light" />
         </div>
-      </section>
+      </section>}
       <Certificate />
       <Pricing />
       <GuaranteeBlock />

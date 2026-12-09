@@ -107,3 +107,7 @@
 # Seção de conteúdo da home
 - [x] Recriar a arte com seis módulos, duas colunas no celular, três no computador e faixa azul de benefícios, só na home.
 - [x] Conferir leitura, imagens, enquadramento e isolamento das páginas históricas.
+
+# Seção de bônus da home
+- [x] Recriar os quatro cartões e a faixa de R$ 164,00 da arte, com uma coluna no celular e duas no computador, só na home.
+- [x] Conferir leitura, imagens, enquadramento e isolamento das páginas históricas.
