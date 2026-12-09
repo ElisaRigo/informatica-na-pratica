@@ -71,3 +71,6 @@
   .home-second-value__cta { font-size: 5.4vw; gap: 8px; min-height: 61px; }
   .home-second-value__cta svg { width: 7vw; height: 7vw; }
 }.home-second-value .home-second-value__photo { inset: auto -4% 0 auto; width: 50%; height: auto; max-height: 96%; object-fit: contain; object-position: bottom right; filter: drop-shadow(0 6px 14px #00133a66); }
+.home-second-value__shell--image { max-width: 460px; padding-bottom: 16px; background: linear-gradient(#0a57c4, #0b47a8); }
+.home-second-value__art { display: block; width: 100%; height: auto; }
+.home-second-value__shell--image .home-second-value__cta { margin-top: 4px; font-size: clamp(20px, 6vw, 25px); white-space: nowrap; }
