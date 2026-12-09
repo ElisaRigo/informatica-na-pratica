@@ -118,3 +118,7 @@
 
 # Teste rápido fora da home
 - [x] Esconder a sessão do teste rápido somente na página inicial, mantendo-a em /08-07 e /versao-08-07.
+
+# Mover "Viu como você também consegue aprender?"
+- [x] Tirar esse bloco da seção de depoimentos e colocá-lo antes da primeira seção de valor, somente na home.
+- [x] Conferir ordem das seções no celular e no computador e o isolamento de /08-07.

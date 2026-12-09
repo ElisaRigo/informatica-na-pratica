@@ -12,6 +12,7 @@ import HomeBonusesArt from "./HomeBonusesArt";
 import HomeSecondValueArt from "./HomeSecondValueArt";
 import HomeGuaranteeArt from "./HomeGuaranteeArt";
 import HomeCertificateArt from "./HomeCertificateArt";
+import HomeProofArt from "./HomeProofArt";
 import { finishInitialHome } from "./initial-home-handoff";
 import { Button } from "@/components/ui/button";
 import {
@@ -1303,6 +1304,7 @@ const VendasNovo = ({ artHero = false, imageHero = false, homeSections = false }
     <div className="versao0807-top min-h-screen bg-white text-slate-900 pb-20 md:pb-0">
       {imageHero ? <ImageHero /> : artHero ? <ArtHero /> : <><Header /><Hero /></>}
       {homeSections ? <AulaDemonstrativa /> : <AulaDemonstrativaOriginal />}
+      {homeSections ? <HomeProofArt /> : null}
       {homeSections ? <HomeValueArt /> : <MiniValueSection />}
       {homeSections ? <HomeInstructorArt /> : <Instructor />}
       {homeSections ? null : <QuizIdentificacao />}
