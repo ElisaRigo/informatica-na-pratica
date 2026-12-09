@@ -250,124 +250,81 @@ const Identification = () => {
 };
 
 // ───────────────────────── Aula Demonstrativa (após o Quiz) ─────────────────────────
-const AulaDemonstrativa = () => {
-  const [isPlaying, setIsPlaying] = useState(false);
-  const [isFreeClassPlaying, setIsFreeClassPlaying] = useState(false);
+const AulaVideo = ({ thumb, alt, id, title }: { thumb: string; alt: string; id: string; title: string }) => {
+  const [playing, setPlaying] = useState(false);
   return (
-    <section className="py-6 md:py-8 bg-white border-t border-slate-200">
-      <div className="container mx-auto px-4 max-w-4xl">
-        <div className="text-center mb-5 md:mb-6">
-          <span className="inline-flex items-center gap-2 bg-green-100 text-green-700 text-xs md:text-sm font-bold px-3 py-1.5 rounded-full mb-3">
-            <PlayCircle className="w-4 h-4" /> AULA JÁ LIBERADA
-          </span>
-          <h2 className="text-2xl md:text-4xl font-black text-slate-900 leading-tight">
-            Veja como você vai aprender, <span className="text-blue-600">clique por clique</span>
+    <div className="relative rounded-2xl overflow-hidden shadow-xl shadow-blue-900/20 border-2 border-blue-100 bg-slate-900">
+      {!playing ? (
+        <button type="button" aria-label={`Assistir: ${title}`} className="block w-full aspect-video group" onClick={() => setPlaying(true)}>
+          <img src={thumb} alt={alt} width={1672} height={941} className="w-full h-full object-cover transition-transform group-hover:scale-[1.02]" loading="lazy" />
+        </button>
+      ) : (
+        <div className="aspect-video">
+          <iframe
+            src={`https://www.youtube-nocookie.com/embed/${id}?rel=0&controls=1&modestbranding=1&playsinline=1&iv_load_policy=3&fs=1&autoplay=1`}
+            title={title}
+            className="w-full h-full"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerPolicy="strict-origin-when-cross-origin"
+            allowFullScreen
+          />
+        </div>
+      )}
+    </div>
+  );
+};
+
+const Sparks = ({ flip = false }: { flip?: boolean }) => (
+  <svg viewBox="0 0 24 24" className={`w-5 h-5 md:w-7 md:h-7 shrink-0 ${flip ? "-scale-x-100" : ""}`} aria-hidden="true">
+    <g stroke="#FACC15" strokeWidth="2.6" strokeLinecap="round">
+      <line x1="20" y1="4" x2="14" y2="9" /><line x1="22" y1="13" x2="15" y2="13" /><line x1="20" y1="22" x2="14" y2="17" />
+    </g>
+  </svg>
+);
+
+const AulaDemonstrativa = () => {
+  return (
+    <section className="py-8 md:py-12 bg-gradient-to-b from-blue-50 to-white border-t border-slate-200">
+      <div className="container mx-auto px-4 max-w-3xl">
+        <div className="text-center mb-6 md:mb-8">
+          <div className="flex items-center justify-center gap-2 mb-3">
+            <Sparks flip />
+            <span className="inline-flex items-center gap-2 bg-[#0B2A6B] text-white text-xs md:text-sm font-black tracking-wide px-4 py-1.5 rounded-full border-2 border-yellow-400">
+              <PlayCircle className="w-4 h-4 text-yellow-400" /> AULAS DEMONSTRATIVAS GRATUITAS
+            </span>
+            <Sparks />
+          </div>
+          <h2 className="text-[min(6.6vw,40px)] font-black text-[#0B2A6B] leading-tight">
+            Veja na prática como você{" "}
+            <span className="relative inline-block text-blue-600">
+              vai aprender!
+              <svg viewBox="0 0 200 12" preserveAspectRatio="none" className="absolute left-0 -bottom-2 w-full h-3" aria-hidden="true">
+                <path d="M3 9 Q100 1 197 7" stroke="#FACC15" strokeWidth="5" fill="none" strokeLinecap="round" />
+              </svg>
+            </span>
           </h2>
-          <p className="text-slate-600 text-base md:text-lg mt-3 max-w-2xl mx-auto">
-            Assista agora uma aula e veja o computador deixar de ser um mistério. Sem cadastro, sem complicação.
+          <p className="text-slate-700 text-base md:text-lg mt-4 max-w-xl mx-auto leading-snug">
+            Assista a 2 aulas demonstrativas e descubra como é simples e possível aprender informática, mesmo começando do zero.
           </p>
         </div>
 
-        <div className="relative max-w-4xl mx-auto rounded-2xl overflow-hidden shadow-2xl shadow-blue-900/10 border-2 border-green-200">
-          {!isFreeClassPlaying ? (
-            <div className="relative aspect-video cursor-pointer group" onClick={() => setIsFreeClassPlaying(true)}>
-              <img
-                src={freeClassThumb}
-                alt="Primeira aula do curso"
-                className="w-full h-full object-cover"
-                loading="lazy"
-              />
-              <div className="absolute inset-0 flex items-center justify-center">
-                <div className="w-14 h-14 md:w-16 md:h-16 rounded-full bg-white/20 backdrop-blur-sm flex items-center justify-center shadow-2xl group-hover:scale-110 transition-transform -translate-x-6">
-                  <PlayCircle className="w-10 h-10 md:w-12 md:h-12 text-blue-600" strokeWidth={1.5} />
-                </div>
-              </div>
-              <div className="absolute top-3 right-3 md:top-4 md:right-4 bg-green-600 text-white text-xs md:text-sm font-bold px-3 py-1.5 rounded-lg">
-                Conheça — clique para assistir
-              </div>
-            </div>
-          ) : (
-            <div className="aspect-video relative">
-              <iframe
-                src="https://www.youtube-nocookie.com/embed/-sdVG1OtDks?rel=0&controls=1&modestbranding=1&playsinline=1&iv_load_policy=3&fs=1&autoplay=1"
-                title="Primeira aula do curso"
-                className="w-full h-full"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                referrerPolicy="strict-origin-when-cross-origin"
-                allowFullScreen
-              />
-              <a
-                href="https://www.youtube.com/watch?v=-sdVG1OtDks"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="absolute bottom-2 right-2 bg-black/60 hover:bg-black/80 text-white text-[10px] md:text-xs px-2 py-1 rounded"
-              >
-                Ver no YouTube
-              </a>
-            </div>
-          )}
+        <div className="space-y-6 md:space-y-8">
+          <AulaVideo thumb="/images/capa-aula-1-sem-medo.jpg" alt="Tem medo de mexer no computador? Veja como é fácil aprender!" id="-sdVG1OtDks" title="Primeira aula do curso" />
+          <AulaVideo thumb="/images/capa-aula-2-cada-clique.jpg" alt="Eu te ensino cada clique! Com calma, paciência e no seu ritmo." id="_0OPLnEiMHk" title="Aula completa do curso" />
         </div>
 
-        <p className="text-center text-slate-600 text-sm md:text-base mt-3 mb-8 md:mb-10 leading-relaxed flex items-start justify-center gap-2 max-w-2xl mx-auto">
-          <CheckCircle2 className="w-4 h-4 text-green-600 shrink-0 mt-1" />
-          Sem termos difíceis. Sem pressa. A professora explica cada clique como se você estivesse do lado dela.
-        </p>
-
-        <div className="text-center mb-3 md:mb-4">
-          <h3 className="text-2xl md:text-4xl font-black text-slate-900 leading-tight">
-            Aprender Informática - <span className="versao0807-instructor-accent">Pode mudar sua vida!</span>
-          </h3>
-        </div>
-
-        <div className="relative max-w-3xl mx-auto rounded-2xl overflow-hidden shadow-xl shadow-blue-900/10 border border-slate-200">
-          {!isPlaying ? (
-            <div className="relative aspect-video cursor-pointer group" onClick={() => setIsPlaying(true)}>
-              <img
-                src={aulaGratisThumb}
-                alt="Aula completa do curso"
-                className="w-full h-full object-cover"
-                loading="lazy"
-              />
-              <div className="absolute inset-0 flex items-center justify-center">
-                <div className="w-14 h-14 md:w-16 md:h-16 rounded-full bg-white flex items-center justify-center shadow-2xl group-hover:scale-110 transition-transform -translate-x-6 md:-translate-x-[88px]">
-                  <PlayCircle className="w-10 h-10 md:w-12 md:h-12 text-blue-600" strokeWidth={1.5} />
-                </div>
-              </div>
-              <div className="absolute bottom-3 left-3 md:bottom-4 md:left-4 bg-slate-900/60 text-white text-xs md:text-sm font-bold px-3 py-1.5 rounded-lg">
-                Veja uma aula inteira de verdade
-              </div>
-            </div>
-          ) : (
-            <div className="aspect-video relative">
-              <iframe
-                src="https://www.youtube-nocookie.com/embed/_0OPLnEiMHk?rel=0&controls=1&modestbranding=1&playsinline=1&iv_load_policy=3&fs=1&autoplay=1"
-                title="Aula completa do curso"
-                className="w-full h-full"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                referrerPolicy="strict-origin-when-cross-origin"
-                allowFullScreen
-              />
-              <a
-                href="https://www.youtube.com/watch?v=_0OPLnEiMHk"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="absolute bottom-2 right-2 bg-black/60 hover:bg-black/80 text-white text-[10px] md:text-xs px-2 py-1 rounded"
-              >
-                Ver no YouTube
-              </a>
-            </div>
-          )}
-        </div>
-
-        <div className="text-center space-y-4 mt-8 md:mt-10">
-          <p className="text-slate-700 text-base md:text-lg max-w-2xl mx-auto leading-relaxed">
-            Essa é a mesma didática que já fez <strong className="text-slate-900">+15.000 pessoas</strong> saírem do
-            zero e usarem o computador com confiança.
-          </p>
-          <CTA icon={BookOpen}>Aprender do zero!</CTA>
-          <p className="text-xs md:text-sm text-slate-500 flex items-center justify-center gap-2">
-            <Lock className="w-4 h-4 text-green-600" /> Pagamento seguro · 7 dias de garantia
-          </p>
+        <div className="text-center mt-8 md:mt-10 space-y-4">
+          <div className="flex items-center justify-center gap-2">
+            <Sparks flip />
+            <p className="relative text-[min(5vw,26px)] font-black text-[#0B2A6B] leading-tight">
+              Viu como você também consegue aprender?
+              <svg viewBox="0 0 200 8" preserveAspectRatio="none" className="absolute left-1/4 -bottom-2 w-1/2 h-2" aria-hidden="true">
+                <path d="M3 5 Q100 1 197 4" stroke="#FACC15" strokeWidth="4" fill="none" strokeLinecap="round" />
+              </svg>
+            </p>
+            <Sparks />
+          </div>
+          <CTA>Sim, quero aprender informática!</CTA>
         </div>
       </div>
     </section>
