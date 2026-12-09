@@ -15,16 +15,16 @@ const AudioBubble = () => {
   const bars = [4, 8, 12, 7, 14, 10, 5, 11, 15, 8, 6, 12, 9, 13, 5, 8, 11, 6];
   return (
     <button type="button" onClick={toggle} aria-label={playing ? "Pausar áudio do Vanderlei" : "Ouvir áudio do Vanderlei"}
-      className="flex items-center gap-1.5 bg-white rounded-2xl shadow-md border border-slate-200 px-1.5 py-1 w-full">
-      <span className="w-6 h-6 rounded-full bg-[#1677ff] text-white grid place-items-center shrink-0">
-        {playing ? <Pause className="w-3.5 h-3.5" fill="currentColor" /> : <Play className="w-3.5 h-3.5 ml-0.5" fill="currentColor" />}
+      className="flex items-center gap-2 bg-white rounded-2xl shadow-md border border-slate-200 px-2 py-2 w-full min-h-11">
+      <span className="w-8 h-8 rounded-full bg-[#1677ff] text-white grid place-items-center shrink-0">
+        {playing ? <Pause className="w-4 h-4" fill="currentColor" /> : <Play className="w-4 h-4 ml-0.5" fill="currentColor" />}
       </span>
       <span className="flex items-center gap-[2px] flex-1 h-5 overflow-hidden">
         {bars.map((h, i) => (
           <span key={i} className={`w-[2px] rounded-full ${i / bars.length < p ? "bg-[#1677ff]" : "bg-sky-300"}`} style={{ height: h }} />
         ))}
       </span>
-      <span className="text-[10px] text-slate-500 shrink-0">{t}</span>
+      <span className="text-xs text-slate-500 shrink-0">{t}</span>
       <audio ref={ref} src="/audio/vanderlei.ogg" preload="none"
         onPlay={() => setPlaying(true)} onPause={() => setPlaying(false)}
         onEnded={() => { setPlaying(false); setP(0); }}
@@ -46,25 +46,21 @@ export const DepoimentosArte = () => (
           <h2 className="font-hero text-[#1677ff] leading-[1.15] text-[min(8vw,52px)]">conta como foi</h2>
           <svg viewBox="0 0 200 10" className="w-48 mx-auto" aria-hidden><path d="M5 6 Q100 0 195 6" stroke="#ffc400" strokeWidth="4" fill="none" strokeLinecap="round" /></svg>
         </div>
-        <div className="grid grid-cols-3 gap-2 px-3 mt-4">
-          <div className="bg-white rounded-2xl shadow-md border border-slate-100 p-1.5 flex flex-col">
-            <div className="flex gap-1 flex-1">
-              <img src="/images/depo-aluna-1.jpg" alt="Aluna do curso" loading="lazy" className="w-1/2 object-cover object-cover rounded-xl" />
-              <div className="w-1/2 bg-[#e7f8dc] rounded-xl p-1 text-[min(1.9vw,11px)] leading-[1.2] text-slate-700">
+        <div className="grid grid-cols-2 gap-3 px-3 mt-4 max-w-3xl mx-auto">
+          <div className="bg-white rounded-2xl shadow-md border border-slate-100 p-2 flex flex-col">
+            <div className="flex flex-col gap-2 flex-1">
+              <img src="/images/depo-aluna-1.jpg" alt="Aluna do curso" loading="lazy" className="w-full aspect-[4/3] object-cover rounded-xl" />
+              <div className="bg-[#e7f8dc] rounded-xl p-2 text-sm md:text-base leading-snug text-slate-700">
                 Prof, estou amando o curso! Aprendo no meu ritmo e hoje já faço minhas planilhas sozinha!
               </div>
             </div>
             <div className="flex justify-center mt-1.5"><Stars size="text-[min(3vw,16px)]" /></div>
           </div>
-          <div className="bg-white rounded-2xl shadow-md border border-slate-100 p-1.5 flex flex-col">
+          <div className="bg-white rounded-2xl shadow-md border border-slate-100 p-2 flex flex-col">
             <div className="relative flex-1">
               <img src="/images/depo-vanderlei.jpg" alt="Vanderlei, aluno do curso" loading="lazy" className="w-full h-full min-h-[120px] object-cover rounded-xl" />
               <div className="absolute inset-x-1 bottom-1"><AudioBubble /></div>
             </div>
-            <div className="flex justify-center mt-1.5"><Stars size="text-[min(3vw,16px)]" /></div>
-          </div>
-          <div className="bg-white rounded-2xl shadow-md border border-slate-100 p-1.5 flex flex-col">
-            <img src="/images/depo-aluna-2.jpg" alt="Aluna com sua planilha no computador" loading="lazy" className="w-full aspect-[4/3] object-cover rounded-xl flex-1" />
             <div className="flex justify-center mt-1.5"><Stars size="text-[min(3vw,16px)]" /></div>
           </div>
         </div>
