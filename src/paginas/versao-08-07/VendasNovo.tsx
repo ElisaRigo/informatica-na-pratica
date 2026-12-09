@@ -4,6 +4,7 @@ import "./home-art.css";
 import "./topo.css";
 import ArtHero from "./ArtHero";
 import { DepoimentosArte } from "./DepoimentosArte";
+import HomeValueArt from "./HomeValueArt";
 import { finishInitialHome } from "./initial-home-handoff";
 import { Button } from "@/components/ui/button";
 import {
@@ -1295,7 +1296,7 @@ const VendasNovo = ({ artHero = false, imageHero = false, homeSections = false }
     <div className="versao0807-top min-h-screen bg-white text-slate-900 pb-20 md:pb-0">
       {imageHero ? <ImageHero /> : artHero ? <ArtHero /> : <><Header /><Hero /></>}
       {homeSections ? <AulaDemonstrativa /> : <AulaDemonstrativaOriginal />}
-      <MiniValueSection />
+      {homeSections ? <HomeValueArt /> : <MiniValueSection />}
       <Instructor />
       <QuizIdentificacao />
       {homeSections ? <DepoimentosArte /> : <SocialProof />}
