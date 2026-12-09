@@ -130,3 +130,8 @@
 # Restaurar a capa ao rolar
 - [x] Encerrar o primeiro vídeo e restaurar sua capa quando o player sair totalmente da tela, somente na home.
 - [x] Conferir rolagem parcial, saída da tela, retorno à capa e novo clique no celular e no computador.
+
+# Retirar os dois blocos indicados na home
+- [x] Remover o fecho das aulas com a frase repetida e o botão de compra.
+- [x] Remover o quadro azul do notebook e seus quatro benefícios na seção de conteúdo.
+- [x] Conferir no celular e no computador, preservando as duas aulas e os seis módulos.

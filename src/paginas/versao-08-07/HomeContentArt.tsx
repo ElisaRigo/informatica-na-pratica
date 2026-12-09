@@ -1,4 +1,4 @@
-import { Check, Layers } from "lucide-react";
+import { Layers } from "lucide-react";
 import "./home-content.css";
 
 const modules = [
@@ -48,16 +48,6 @@ export default function HomeContentArt() {
           ))}
         </ol>
 
-        <div className="home-content__benefits">
-          <img src="/images/home-conteudo-notebook.png" alt="Notebook exibindo a área de trabalho do Windows" width="219" height="131" loading="lazy" />
-          <ul>
-            <li><Check aria-hidden="true" /><span>Mais de <strong>90 videoaulas</strong></span></li>
-            <li><Check aria-hidden="true" /><span>Atividades <strong>práticas</strong></span></li>
-            <li><Check aria-hidden="true" /><span>Apostila em <strong>PDF</strong></span></li>
-            <li><Check aria-hidden="true" /><span>Certificado de <strong>120 horas</strong></span></li>
-          </ul>
-          <Sparks flip />
-        </div>
       </div>
     </section>
   );

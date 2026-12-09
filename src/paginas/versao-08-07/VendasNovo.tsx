@@ -323,19 +323,6 @@ const AulaDemonstrativa = () => {
           <AulaVideo thumb="/images/capa-aula-2-cada-clique.jpg" alt="Eu te ensino cada clique! Com calma, paciência e no seu ritmo." id="_0OPLnEiMHk" title="Aula completa do curso" />
         </div>
 
-        <div className="text-center mt-8 md:mt-10 space-y-4">
-          <div className="flex items-center justify-center gap-2">
-            <Sparks flip />
-            <p className="relative text-[min(5vw,26px)] font-black text-[#0B2A6B] leading-tight">
-              Viu como você também consegue aprender?
-              <svg viewBox="0 0 200 8" preserveAspectRatio="none" className="absolute left-1/4 -bottom-2 w-1/2 h-2" aria-hidden="true">
-                <path d="M3 5 Q100 1 197 4" stroke="#FACC15" strokeWidth="4" fill="none" strokeLinecap="round" />
-              </svg>
-            </p>
-            <Sparks />
-          </div>
-          <CTA>Sim, quero aprender!</CTA>
-        </div>
       </div>
     </section>
   );
