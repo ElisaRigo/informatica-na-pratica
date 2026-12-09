@@ -46,7 +46,7 @@ export const HomeProofArt = () => (
         <div className="px-3 mt-5">
           <button type="button" onClick={() => openHotmartCheckout()} data-home-checkout-trigger
             className="w-full rounded-full bg-gradient-to-b from-[#2fd36a] to-[#13a54a] border-2 border-[#7ef0a6] text-white font-black text-[min(4.1vw,24px)] whitespace-nowrap py-4 px-4 flex items-center justify-center gap-2 shadow-[0_8px_24px_-6px_rgba(19,165,74,0.7)] hover:brightness-105 transition">
-            <Monitor className="w-6 h-6 shrink-0" /> Quero aprender informática agora! <ArrowRight className="w-6 h-6 shrink-0" />
+            <Monitor className="w-6 h-6 shrink-0" /> Também quero aprender <ArrowRight className="w-6 h-6 shrink-0" />
           </button>
         </div>
       </div>
