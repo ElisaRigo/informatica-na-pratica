@@ -122,3 +122,7 @@
 # Mover "Viu como você também consegue aprender?"
 - [x] Tirar esse bloco da seção de depoimentos e colocá-lo antes da primeira seção de valor, somente na home.
 - [x] Conferir ordem das seções no celular e no computador e o isolamento de /08-07.
+
+# Primeiro vídeo da home no próprio lugar
+- [x] Substituir a abertura em janela sobre a página pelo vídeo abaixo da copy principal, sem cobrir o título.
+- [x] Conferir clique antecipado, abertura do player no celular e no computador, compra e isolamento das páginas históricas.
