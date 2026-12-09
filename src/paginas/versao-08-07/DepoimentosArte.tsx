@@ -15,7 +15,7 @@ const Sparks = ({ side, color }: { side: "l" | "r"; color: string }) => (
 );
 
 const cards = [
-  { n: "Maria Aparecida", img: "/images/depo-av-maria.jpg", t: "Eu tinha muito medo mas as aulas são com calma,s e simples" },
+  { n: "Maria Aparecida", img: "/images/depo-av-maria.jpg", t: "Eu tinha muito medo do computador e achava que não ia conseguir. As aulas são simples, explicadas com calma, e hoje já uso o computador sozinha!" },
   { n: "Carlos Eduardo", img: "/images/depo-av-carlos.jpg", t: "O curso é excelente! Aprendi do zero, no meu ritmo, e agora já faço meus documentos, planilhas e até envio e-mails com segurança." },
   { n: "Rosemeire Silva", img: "/images/depo-av-rose.jpg", t: "O que mais gostei foi a paciência e a didática da professora. Eu sempre travava, mas com esse curso finalmente consegui aprender!" },
 ];
@@ -80,7 +80,7 @@ export const DepoimentosArte = () => (
           <Users className="w-9 h-9 text-white shrink-0" fill="currentColor" />
           <span className="w-px self-stretch bg-white/40" />
           <p className="text-white font-black italic leading-tight text-[min(4.6vw,24px)]">
-            Alunos que venceram o medo 
+            Alunos que <span className="bg-[#ffd21f] text-[#0b1f4d] px-1.5 rounded-md not-italic">venceram o medo</span> e aprenderam no seu ritmo
           </p>
         </div>
         <div className="grid grid-cols-3 gap-2 px-3 mt-4">
