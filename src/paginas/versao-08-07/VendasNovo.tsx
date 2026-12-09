@@ -5,6 +5,7 @@ import "./topo.css";
 import ArtHero from "./ArtHero";
 import { DepoimentosArte } from "./DepoimentosArte";
 import HomeValueArt from "./HomeValueArt";
+import HomeInstructorArt from "./HomeInstructorArt";
 import { finishInitialHome } from "./initial-home-handoff";
 import { Button } from "@/components/ui/button";
 import {
@@ -1297,7 +1298,7 @@ const VendasNovo = ({ artHero = false, imageHero = false, homeSections = false }
       {imageHero ? <ImageHero /> : artHero ? <ArtHero /> : <><Header /><Hero /></>}
       {homeSections ? <AulaDemonstrativa /> : <AulaDemonstrativaOriginal />}
       {homeSections ? <HomeValueArt /> : <MiniValueSection />}
-      <Instructor />
+      {homeSections ? <HomeInstructorArt /> : <Instructor />}
       <QuizIdentificacao />
       {homeSections ? <DepoimentosArte /> : <SocialProof />}
       <Method />

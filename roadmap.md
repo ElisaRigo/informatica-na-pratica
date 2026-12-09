@@ -95,3 +95,7 @@
 # Primeira seção de valor da home
 - [x] Recriar a arte enviada com título, benefícios, garantia, preço, botão e selos de confiança somente na home.
 - [x] Conferir fidelidade no celular e no computador, funcionamento da compra e isolamento das páginas históricas.
+
+# Seção da professora na home
+- [x] Recriar a arte enviada com foto, selo, apresentação, credenciais e citação somente na home.
+- [x] Conferir fidelidade no celular e no computador e o isolamento das páginas históricas.
