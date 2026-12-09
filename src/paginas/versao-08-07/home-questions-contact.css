@@ -19,7 +19,7 @@
 .home-help__question--open .home-help__chevron { transform:rotate(180deg); }
 .home-help__answer { font-size:15px; line-height:1.5; padding:10px 16px 16px; }
 .home-help__support-strip { display:flex; flex-wrap:wrap; align-items:center; justify-content:center; gap:14px; margin-top:20px; padding:18px 14px; border-radius:18px; background:#e2efff; }
-.home-help__support-strip > svg { color:var(--help-blue); width:40px; height:40px; flex-shrink:0; }
+.home-help__support-avatar { width:64px; height:64px; border-radius:50%; object-fit:cover; flex-shrink:0; }
 .home-help__support-strip > div { flex:1; border-left:1px solid #8bbaff; padding-left:14px; }
 .home-help__support-strip h3 { color:#0038bd; font-weight:900; font-style:italic; font-size:18px; line-height:1.15; margin:0 0 4px; }
 .home-help__support-strip p { font-size:14px; line-height:1.35; margin:0; }

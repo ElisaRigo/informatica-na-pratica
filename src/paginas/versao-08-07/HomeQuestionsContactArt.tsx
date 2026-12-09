@@ -1,12 +1,10 @@
 import { useState } from "react";
-import { Award, ChevronDown, CreditCard, Headset, MessageCircleQuestion, MessagesSquare, Monitor, PlayCircle, RotateCcw, Users, Wifi } from "lucide-react";
-import photo from "./home-contato-professora.asset.json";
+import { Award, ChevronDown, CreditCard, Headset, MessageCircleQuestion, Monitor, PlayCircle, RotateCcw, Wifi } from "lucide-react";
 import "./home-questions-contact.css";
 
 const questions = [
   { icon: Monitor, q: "O curso é realmente para iniciantes?", a: "Sim! O curso foi desenvolvido especialmente para quem está começando do zero ou tem pouca experiência com o computador. Eu explico tudo passo a passo, com uma linguagem simples e prática." },
   { icon: PlayCircle, q: "Por quanto tempo terei acesso?", a: "O acesso é vitalício. Você pode estudar no seu ritmo e rever as aulas sempre que precisar." },
-  { icon: Users, q: "Preciso instalar algum programa no meu computador?", a: "Para praticar algumas aulas, você vai usar os programas ensinados no curso. A professora orienta você passo a passo, sem complicação." },
   { icon: CreditCard, q: "Quais são as formas de pagamento?", a: "Você pode consultar as formas de pagamento disponíveis na página de compra da Hotmart e escolher a melhor para você." },
   { icon: Wifi, q: "Como eu acesso o curso após a compra?", a: "Após a aprovação do pagamento, você recebe no seu e-mail os dados para entrar na área do aluno e começar as aulas." },
   { icon: Award, q: "O curso tem certificado?", a: "Sim! O curso tem certificado digital de conclusão, para você incluir no seu currículo e no LinkedIn." },
@@ -39,16 +37,7 @@ const HomeQuestionsContactArt = ({ whatsLink, onWhatsClick }: Props) => {
           })}
         </div>)}
       </div>
-      <div className="home-help__support-strip"><Headset aria-hidden="true" /><div><h3>Ainda tem alguma dúvida?</h3><p>Fale diretamente comigo pelo WhatsApp.<br />Será um prazer te ajudar!</p></div><a className="home-help__button" href={whatsLink} onClick={onWhatsClick} target="_blank" rel="noopener noreferrer"><WhatsIcon />Falar com a Professora</a></div>
-    </section>
-
-    <section className="home-help__contact" aria-labelledby="home-help-contact-title">
-      <img src={photo.url} width="139" height="222" alt="Professora Elisa sorrindo à mesa com seu notebook" loading="lazy" className="home-help__photo" />
-      <div className="home-help__contact-copy">
-        <div className="home-help__contact-heading"><Sparks /><h2 id="home-help-contact-title"><MessagesSquare aria-hidden="true" />Fale com a professora</h2><Sparks flip /></div>
-        <div className="home-help__human-card"><span className="home-help__whats-badge"><WhatsIcon /></span><p>Tire suas dúvidas e receba <mark>suporte humano</mark> pelo WhatsApp.</p></div>
-        <a className="home-help__button home-help__button--contact" href={whatsLink} onClick={onWhatsClick} target="_blank" rel="noopener noreferrer"><WhatsIcon /><span>Falar com a professora<br />pelo WhatsApp</span></a>
-      </div>
+      <div className="home-help__support-strip"><img className="home-help__support-avatar" src="/images/prof-elisa-avatar.jpg" alt="Professora Elisa" width="64" height="64" loading="lazy" /><div><h3>Ainda tem alguma dúvida?</h3><p>Fale diretamente comigo pelo WhatsApp.<br />Será um prazer te ajudar!</p></div><a className="home-help__button" href={whatsLink} onClick={onWhatsClick} target="_blank" rel="noopener noreferrer"><WhatsIcon />Falar com a Professora</a></div>
     </section>
   </div>;
 };
