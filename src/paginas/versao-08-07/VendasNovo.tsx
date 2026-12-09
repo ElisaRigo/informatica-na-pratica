@@ -10,6 +10,7 @@ import HomeHowItWorksArt from "./HomeHowItWorksArt";
 import HomeContentArt from "./HomeContentArt";
 import HomeBonusesArt from "./HomeBonusesArt";
 import HomeSecondValueArt from "./HomeSecondValueArt";
+import HomeGuaranteeArt from "./HomeGuaranteeArt";
 import { finishInitialHome } from "./initial-home-handoff";
 import { Button } from "@/components/ui/button";
 import {
@@ -1314,7 +1315,7 @@ const VendasNovo = ({ artHero = false, imageHero = false, homeSections = false }
       </section>}
       <Certificate />
       {homeSections ? <HomeSecondValueArt /> : <Pricing />}
-      <GuaranteeBlock />
+      {homeSections ? <HomeGuaranteeArt /> : <GuaranteeBlock />}
       <SuporteProfessora />
       <FAQ />
       <FinalCTA />
