@@ -325,7 +325,7 @@ const AulaDemonstrativa = () => {
             </p>
             <Sparks />
           </div>
-          <CTA>Sim, quero aprender informática!</CTA>
+          <CTA>Sim, quero aprender!</CTA>
         </div>
       </div>
     </section>
