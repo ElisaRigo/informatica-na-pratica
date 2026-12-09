@@ -3,6 +3,7 @@ import ImageHero from "./ImageHero";
 import "./home-art.css";
 import "./topo.css";
 import ArtHero from "./ArtHero";
+import { DepoimentosArte } from "./DepoimentosArte";
 import { finishInitialHome } from "./initial-home-handoff";
 import { Button } from "@/components/ui/button";
 import {
@@ -1172,7 +1173,7 @@ const VendasNovo = ({ artHero = false, imageHero = false }: { artHero?: boolean;
       <MiniValueSection />
       <Instructor />
       <QuizIdentificacao />
-      <SocialProof />
+      <DepoimentosArte />
       <Method />
       <Modules />
       <section className="py-4 md:py-6 bg-slate-50">
