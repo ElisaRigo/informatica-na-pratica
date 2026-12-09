@@ -70,4 +70,4 @@
   .home-second-value__price-row > svg { width: 5.5vw; height: 10vw; }
   .home-second-value__cta { font-size: 5.4vw; gap: 8px; min-height: 61px; }
   .home-second-value__cta svg { width: 7vw; height: 7vw; }
-}
+}.home-second-value .home-second-value__photo { inset: auto -4% 0 auto; width: 50%; height: auto; max-height: 96%; object-fit: contain; object-position: bottom right; filter: drop-shadow(0 6px 14px #00133a66); }

@@ -1,6 +1,6 @@
 import { Award, Gift, GraduationCap, Infinity, MessageCircle, Monitor, ShieldCheck } from "lucide-react";
 import { openHotmartCheckout } from "@/versoes/v0607/lib/checkoutTracking";
-import professora from "./home-second-value-professora-limpa.asset.json";
+import professora from "./home-second-value-elisa-foto.asset.json";
 import "./home-second-value.css";
 
 const benefits = [
@@ -21,7 +21,7 @@ const HomeSecondValueArt = () => (
   <section id="oferta" className="home-second-value" aria-labelledby="home-second-value-title">
     <div className="home-second-value__shell">
       <div className="home-second-value__top">
-        <img className="home-second-value__photo" src={professora.url} alt="Professora Elisa sorrindo ao lado do computador" loading="lazy" />
+        <img className="home-second-value__photo" src={professora.url} alt="Professora Elisa com o notebook nas mãos" loading="lazy" />
         <div className="home-second-value__copy">
           <div className="home-second-value__brand">
             <div className="home-second-value__logo" aria-hidden="true"><Monitor /><GraduationCap /></div>
