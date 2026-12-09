@@ -6,6 +6,7 @@ import ArtHero from "./ArtHero";
 import { DepoimentosArte } from "./DepoimentosArte";
 import HomeValueArt from "./HomeValueArt";
 import HomeInstructorArt from "./HomeInstructorArt";
+import HomeHowItWorksArt from "./HomeHowItWorksArt";
 import { finishInitialHome } from "./initial-home-handoff";
 import { Button } from "@/components/ui/button";
 import {
@@ -1301,7 +1302,7 @@ const VendasNovo = ({ artHero = false, imageHero = false, homeSections = false }
       {homeSections ? <HomeInstructorArt /> : <Instructor />}
       <QuizIdentificacao />
       {homeSections ? <DepoimentosArte /> : <SocialProof />}
-      <Method />
+      {homeSections ? <HomeHowItWorksArt /> : <Method />}
       <Modules />
       <section className="py-4 md:py-6 bg-slate-50">
         <div className="container mx-auto px-4">

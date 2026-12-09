@@ -99,3 +99,7 @@
 # Seção da professora na home
 - [x] Recriar a arte enviada com foto, selo, apresentação, credenciais e citação somente na home.
 - [x] Conferir fidelidade no celular e no computador e o isolamento das páginas históricas.
+
+# Nova seção Como funciona na home
+- [x] Recriar a arte enviada com título, três passos, benefícios e botão de compra somente na home.
+- [x] Conferir fidelidade no celular e no computador, compra e isolamento das páginas históricas.
