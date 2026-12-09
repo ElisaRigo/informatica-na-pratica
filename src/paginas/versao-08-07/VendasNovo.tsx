@@ -11,6 +11,7 @@ import HomeContentArt from "./HomeContentArt";
 import HomeBonusesArt from "./HomeBonusesArt";
 import HomeSecondValueArt from "./HomeSecondValueArt";
 import HomeGuaranteeArt from "./HomeGuaranteeArt";
+import HomeCertificateArt from "./HomeCertificateArt";
 import { finishInitialHome } from "./initial-home-handoff";
 import { Button } from "@/components/ui/button";
 import {
@@ -1313,7 +1314,7 @@ const VendasNovo = ({ artHero = false, imageHero = false, homeSections = false }
           <HeroBonuses variant="light" />
         </div>
       </section>}
-      <Certificate />
+      {homeSections ? <HomeCertificateArt /> : <Certificate />}
       {homeSections ? <HomeSecondValueArt /> : <Pricing />}
       {homeSections ? <HomeGuaranteeArt /> : <GuaranteeBlock />}
       <SuporteProfessora />
