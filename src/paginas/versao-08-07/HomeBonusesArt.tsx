@@ -1,7 +1,7 @@
 import { Gift } from "lucide-react";
 import trabalho from "./home-bonus-trabalho.asset.json";
 import atalhos from "./home-bonus-atalhos.asset.json";
-import comandos from "./home-bonus-comandos.asset.json";
+import curriculo from "./home-bonus-curriculo.asset.json";
 import email from "./home-bonus-email.asset.json";
 import presente from "./home-bonus-presente.asset.json";
 import "./home-bonuses.css";
@@ -9,7 +9,7 @@ import "./home-bonuses.css";
 const bonuses = [
   { title: <>Mercado<br />de Trabalho</>, description: "Dicas práticas para usar a informática e aumentar suas chances de emprego.", image: trabalho.url },
   { title: <>Atalhos<br />Essenciais</>, description: "Aprenda os principais atalhos do Windows, Word e Excel para ganhar tempo e produtividade.", image: atalhos.url },
-  { title: <>Currículo<br />Profissional</>, description: "Monte um currículo que chama a atenção dos recrutadores na hora.", image: comandos.url },
+  { title: <>Currículo<br />Profissional</>, description: "Monte um currículo que chama a atenção dos recrutadores na hora.", image: curriculo.url },
   { title: <>E-mail<br />Profissional</>, description: "Aprenda a criar, usar e organizar seu e-mail de forma prática e segura.", image: email.url },
 ];
 

@@ -139,3 +139,6 @@
 # Perguntas e contato da professora na home
 - [x] Recriar as duas seções da arte somente na home, com perguntas expansíveis e WhatsApp.
 - [x] Conferir leitura, abertura das respostas, contato e isolamento das páginas históricas no celular e no computador.
+
+# Ícone do bônus de currículo
+- [x] Trocar a ilustração do bônus "Currículo Profissional" por uma que represente o currículo e combine com as outras.
