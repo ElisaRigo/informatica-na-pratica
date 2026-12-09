@@ -103,3 +103,7 @@
 # Nova seção Como funciona na home
 - [x] Recriar a arte enviada com título, três passos, benefícios e botão de compra somente na home.
 - [x] Conferir fidelidade no celular e no computador, compra e isolamento das páginas históricas.
+
+# Seção de conteúdo da home
+- [x] Recriar a arte com seis módulos, duas colunas no celular, três no computador e faixa azul de benefícios, só na home.
+- [x] Conferir leitura, imagens, enquadramento e isolamento das páginas históricas.
