@@ -9,7 +9,7 @@ import "./home-bonuses.css";
 const bonuses = [
   { title: <>Mercado<br />de Trabalho</>, description: "Dicas práticas para usar a informática e aumentar suas chances de emprego.", image: trabalho.url },
   { title: <>Atalhos<br />Essenciais</>, description: "Aprenda os principais atalhos do Windows, Word e Excel para ganhar tempo e produtividade.", image: atalhos.url },
-  { title: <>Curriculo<br />Profissional</>, description: "Um guia prático com os comandos mais úteis do computador, de forma simples e ilustrada.", image: comandos.url },
+  { title: <>Currículo<br />Profissional</>, description: "Monte um currículo que chama a atenção dos recrutadores na hora.", image: comandos.url },
   { title: <>E-mail<br />Profissional</>, description: "Aprenda a criar, usar e organizar seu e-mail de forma prática e segura.", image: email.url },
 ];
 
