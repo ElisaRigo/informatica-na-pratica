@@ -291,7 +291,7 @@ const AulaDemonstrativa = () => {
           <div className="flex items-center justify-center gap-2 mb-3">
             <Sparks flip />
             <span className="inline-flex items-center gap-2 bg-[#0B2A6B] text-white text-xs md:text-sm font-black tracking-wide px-4 py-1.5 rounded-full border-2 border-yellow-400">
-              <PlayCircle className="w-4 h-4 text-yellow-400" /> AULAS DEMONSTRATIVAS GRATUITAS
+              <PlayCircle className="w-4 h-4 text-yellow-400" /> AULAS DEMONSTRATIVAS
             </span>
             <Sparks />
           </div>
@@ -305,7 +305,7 @@ const AulaDemonstrativa = () => {
             </span>
           </h2>
           <p className="text-slate-700 text-base md:text-lg mt-4 max-w-xl mx-auto leading-snug">
-            Assista a 2 aulas demonstrativas e descubra como é simples e possível aprender informática, mesmo começando do zero.
+            Assista a 2 aulas e descubra como é simples e possível aprender informática, mesmo começando do zero.
           </p>
         </div>
 
