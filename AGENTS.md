@@ -24,3 +24,4 @@
 - Keep home-derived floating purchase and WhatsApp controls locally copied in `/08-07`, preserving tracking helpers and scoped styling so later edits remain isolated.
 - Keep `/versao-17-07` on its own copied presentation and supporting presentation components from the July archive (no saves between July 6 and July 26), so edits never alter the home or sibling archives.
 - Keep `/versao-17-06` on its own full snapshot under `src/versoes/v1706/` (last saved state before 17/06/2026, commit 52d9d8e6 of 15/06), with imports rewritten to the snapshot, so edits never change sibling archive routes.
+- Pass the opt-in `imageHero` variant (owner's finished art image with play/buy hotspots) only to `/`, and keep `initial-home.html` matching it, so `/versao-08-07` and `/08-07` keep their own first folds.

@@ -1,4 +1,6 @@
 import { useEffect, useLayoutEffect, useState, useRef } from "react";
+import ImageHero from "./ImageHero";
+import "./home-art.css";
 import "./topo.css";
 import ArtHero from "./ArtHero";
 import { finishInitialHome } from "./initial-home-handoff";
@@ -1201,14 +1203,14 @@ const WhatsFloat = () => {
 
 
 // ───────────────────────── Page ─────────────────────────
-const VendasNovo = ({ artHero = false }: { artHero?: boolean }) => {
+const VendasNovo = ({ artHero = false, imageHero = false }: { artHero?: boolean; imageHero?: boolean }) => {
   useLayoutEffect(finishInitialHome, []);
   useEffect(() => {
     document.title = "Aprenda Informática do Zero • Curso Online com Garantia";
   }, []);
   return (
     <div className="versao0807-top min-h-screen bg-white text-slate-900 pb-20 md:pb-0">
-      {artHero ? <ArtHero /> : <><Header /><Hero /></>}
+      {imageHero ? <ImageHero /> : artHero ? <ArtHero /> : <><Header /><Hero /></>}
       <AulaDemonstrativa />
       <MiniValueSection />
       <Instructor />
