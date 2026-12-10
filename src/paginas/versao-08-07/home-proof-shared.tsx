@@ -20,7 +20,7 @@ export const Mark = ({ children }: { children: ReactNode }) => (
 );
 
 export const depoCards = [
-  { n: "Maria Aparecida", img: "/images/depo-av-maria.jpg", t: "Eu tinha muito medo do computador e achava que não ia conseguir. As aulas são simples, explicadas com calma, e hoje já uso o computador sozinha!" },
-  { n: "Carlos Eduardo", img: "/images/depo-av-carlos.jpg", t: "O curso é excelente! Aprendi do zero, no meu ritmo, e agora já faço meus documentos, planilhas e até envio e-mails com segurança." },
-  { n: "Rosemeire Silva", img: "/images/depo-av-rose.jpg", t: "O que mais gostei foi a paciência e a didática da professora. Eu sempre travava, mas com esse curso finalmente consegui aprender!" },
+  { n: "Aline Souza", img: "/images/depo-av-aline.jpg", t: "Eu tinha muito medo do computador e achava que não ia conseguir. As aulas são simples, explicadas com calma, e hoje já uso o computador sozinha!" },
+  { n: "João Carlos", img: "/images/depo-av-joao.jpg", t: "O curso é excelente! Aprendi do zero, no meu ritmo, e agora já faço meus documentos, planilhas e até envio e-mails com segurança." },
+  { n: "Sandra Regina", img: "/images/depo-av-sandra.jpg", t: "O que mais gostei foi a paciência e a didática da professora. Eu sempre travava, mas com esse curso finalmente consegui aprender!" },
 ];
