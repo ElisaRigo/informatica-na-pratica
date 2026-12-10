@@ -26,8 +26,8 @@
 .home-instructor__badge-row {
   position: absolute;
   z-index: 2;
-  top: clamp(24px, 5.7vw, 38px);
-  left: 44.5%;
+  top: clamp(8px, 2.2vw, 20px);
+  left: 24%;
   right: 1%;
   display: flex;
   align-items: center;
@@ -39,15 +39,15 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  gap: clamp(5px, 1.5vw, 10px);
+  gap: clamp(6px, 1.7vw, 11px);
   min-width: 0;
-  padding: clamp(6px, 1.6vw, 10px) clamp(9px, 2.4vw, 16px);
+  padding: clamp(9px, 2.3vw, 14px) clamp(13px, 3.3vw, 20px);
   border: 2px solid hsl(204 100% 89%);
   border-radius: 999px;
   background: linear-gradient(180deg, hsl(217 100% 48%), hsl(220 100% 36%));
   box-shadow: 0 4px 8px hsl(218 90% 30% / .18), inset 0 1px 1px hsl(0 0% 100% / .35);
   color: var(--home-instructor-white);
-  font-size: clamp(14px, 3.85vw, 27px);
+  font-size: clamp(18px, 5.4vw, 34px);
   line-height: 1;
   font-weight: 800;
   letter-spacing: -.035em;
@@ -55,15 +55,15 @@
 }
 
 .home-instructor__badge svg {
-  width: clamp(20px, 5.2vw, 35px);
-  height: clamp(20px, 5.2vw, 35px);
+  width: clamp(25px, 6.8vw, 44px);
+  height: clamp(25px, 6.8vw, 44px);
   flex-shrink: 0;
   stroke-width: 1.8;
 }
 
 .home-instructor__sparks {
-  width: clamp(18px, 5.4vw, 35px);
-  height: clamp(23px, 6vw, 40px);
+  width: clamp(20px, 6vw, 40px);
+  height: clamp(26px, 7vw, 46px);
   flex-shrink: 0;
   color: var(--home-instructor-yellow);
 }
@@ -266,23 +266,23 @@
   }
 
   .home-instructor__badge-row {
-    left: 42%;
+    left: 20%;
     right: 0;
   }
 
   .home-instructor__badge {
-    gap: 3px;
-    padding-inline: 8px;
-    font-size: 13px;
+    gap: 4px;
+    padding-inline: 10px;
+    font-size: 16px;
   }
 
   .home-instructor__badge svg {
-    width: 19px;
-    height: 19px;
+    width: 22px;
+    height: 22px;
   }
 
   .home-instructor__sparks {
-    width: 15px;
+    width: 17px;
   }
 
   .home-instructor__content {
