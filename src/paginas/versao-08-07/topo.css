@@ -44,6 +44,17 @@
 .versao0807-top .versao0807-cta-icon { width: 24px; height: 24px; flex-shrink: 0; }
 .versao0807-top .versao0807-fixed-cta { background: linear-gradient(to bottom, hsl(var(--whatsapp)), hsl(var(--whatsapp-strong))); color: hsl(var(--cta-text)); font-size: 23px; line-height: 1.15; padding: 16px 4px; white-space: nowrap; box-shadow: 0 0 24px hsl(var(--whatsapp) / .55); border: 2px solid hsl(var(--float-accent) / .6); }
 .versao0807-top .versao0807-fixed-icon { width: 20px; height: 20px; flex-shrink: 0; }
+.versao0807-top .versao0807-sticky { padding: 0; }
+.versao0807-top .versao0807-sticky-timer { display: flex; align-items: center; justify-content: center; gap: 6px; width: max-content; max-width: calc(100% - 16px); margin: 0 auto 6px; padding: 5px 12px; border-radius: 999px; background: #ffd21f; color: #0b1f4d; font-weight: 800; font-size: clamp(12px, 3.4vw, 16px); line-height: 1.1; box-shadow: 0 0 18px rgba(255, 210, 31, .55); }
+.versao0807-top .versao0807-sticky-timer-icon { width: 1em; height: 1em; flex-shrink: 0; }
+.versao0807-top .versao0807-sticky-timer strong { font-weight: 900; font-variant-numeric: tabular-nums; }
+.versao0807-top .versao0807-fixed-cta { border-radius: 0; padding-bottom: calc(16px + env(safe-area-inset-bottom, 0px)); }
+/* Full-bleed bar: breathe with glow only, never scaling past the screen edges. */
+@keyframes cta-breathe-flat {
+  0%, 100% { box-shadow: 0 0 24px hsl(var(--whatsapp) / .55); }
+  45% { box-shadow: 0 0 34px hsl(var(--whatsapp) / .85); }
+}
+.versao0807-top .versao0807-sticky .versao0807-fixed-cta { animation-name: cta-breathe-flat; }
 @media (min-width: 360px) { .versao0807-top .versao0807-fixed-cta { font-size: 27px; } }
 @media (min-width: 390px) { .versao0807-top .versao0807-fixed-cta { font-size: 30px; } }
 .versao0807-top .versao0807-whats, .versao0807-top .versao0807-whats:hover { background: hsl(var(--float-surface) / .6); color: hsl(var(--cta-text)); border: 1px solid hsl(var(--cta-text) / .4); box-shadow: 0 8px 28px hsl(var(--float-surface) / .35); }

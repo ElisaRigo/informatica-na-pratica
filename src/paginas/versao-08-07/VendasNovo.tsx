@@ -1224,16 +1224,23 @@ const Footer = () => (
 );
 
 // ───────────────────────── Sticky Mobile CTA ─────────────────────────
-const StickyMobile = () => (
-  <div className="versao0807-sticky md:hidden fixed bottom-0 inset-x-0 z-30 px-2 pb-3 pt-2">
-    <Button
-      onClick={openCheckout}
-      className="versao0807-fixed-cta cta-pulse cta-shine relative flex w-full h-auto items-center justify-center gap-1.5 overflow-hidden font-extrabold rounded-xl active:brightness-95"
-    >
-      <Monitor aria-hidden="true" className="versao0807-fixed-icon" /><span>Quero começar agora!</span>
-    </Button>
-  </div>
-);
+const StickyMobile = () => {
+  const time = useCountdown();
+  return (
+    <div className="versao0807-sticky md:hidden fixed bottom-0 inset-x-0 z-30">
+      <div className="versao0807-sticky-timer" role="timer">
+        <Clock aria-hidden="true" className="versao0807-sticky-timer-icon" />
+        <span>A oferta especial termina em <strong>{time}</strong></span>
+      </div>
+      <Button
+        onClick={openCheckout}
+        className="versao0807-fixed-cta cta-pulse cta-shine relative flex w-full h-auto items-center justify-center gap-1.5 overflow-hidden font-extrabold rounded-none active:brightness-95"
+      >
+        <Monitor aria-hidden="true" className="versao0807-fixed-icon" /><span>Quero começar agora!</span>
+      </Button>
+    </div>
+  );
+};
 
 // ───────────────────────── WhatsApp extra ─────────────────────────
 const WHATS_LINK =
@@ -1266,7 +1273,7 @@ const WhatsFloat = () => {
     return () => window.removeEventListener("scroll", check);
   }, []);
   return (
-    <Button asChild variant="ghost" className={`versao0807-whats fixed right-3 bottom-[86px] md:bottom-6 z-40 h-auto flex items-center gap-2 rounded-full py-1.5 pl-1.5 pr-4 backdrop-blur-md transition-all duration-300 active:scale-95 ${show ? "opacity-100 translate-y-0" : "pointer-events-none opacity-0 translate-y-4"}`}>
+    <Button asChild variant="ghost" className={`versao0807-whats fixed right-3 bottom-[112px] md:bottom-6 z-40 h-auto flex items-center gap-2 rounded-full py-1.5 pl-1.5 pr-4 backdrop-blur-md transition-all duration-300 active:scale-95 ${show ? "opacity-100 translate-y-0" : "pointer-events-none opacity-0 translate-y-4"}`}>
       <a href={WHATS_LINK} target="_blank" rel="noopener noreferrer" onClick={() => { trackWhats(); (window as any).gtag?.("event", "whatsapp_click"); }} aria-label="Fale com a Profª Elisa no WhatsApp">
         <span className="relative shrink-0">
           <img src="/images/prof-elisa-avatar.jpg" alt="" className="versao0807-whats-avatar h-10 w-10 rounded-full object-cover" />
@@ -1291,7 +1298,7 @@ const VendasNovo = ({ artHero = false, imageHero = false, homeSections = false }
     document.title = "Aprenda Informática do Zero • Curso Online com Garantia";
   }, []);
   return (
-    <div className={`versao0807-top${homeSections ? " home-harmony" : ""} min-h-screen bg-white text-slate-900 pb-20 md:pb-0`}>
+    <div className={`versao0807-top${homeSections ? " home-harmony" : ""} min-h-screen bg-white text-slate-900 pb-28 md:pb-0`}>
       {imageHero ? <ImageHero /> : artHero ? <ArtHero /> : <><Header /><Hero /></>}
       {homeSections ? <AulaDemonstrativa /> : <AulaDemonstrativaOriginal />}
       {homeSections ? <HomeProofArt /> : null}
