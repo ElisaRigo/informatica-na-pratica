@@ -3,9 +3,9 @@ import { openHotmartCheckout } from "@/versoes/v0607/lib/checkoutTracking";
 import { Stars, Sparks, Mark, depoCards } from "./home-proof-shared";
 
 export const HomeProofArt = () => (
-  <section className="py-6 md:py-10" style={{ background: "linear-gradient(180deg,#eaf4ff 0%,#ffffff 55%,#eaf4ff 100%)" }}>
-    <div className="max-w-5xl mx-auto px-3">
-      <div className="rounded-[28px] overflow-hidden bg-gradient-to-b from-white to-sky-50 shadow-[0_10px_40px_-10px_rgba(22,119,255,0.35)] border border-sky-100 pb-5">
+  <section className="home-proof py-6 md:py-10" style={{ background: "linear-gradient(180deg,#eaf4ff 0%,#ffffff 55%,#eaf4ff 100%)" }}>
+    <div className="home-proof__wrap max-w-5xl mx-auto px-3">
+      <div className="home-proof__card rounded-[28px] overflow-hidden bg-gradient-to-b from-white to-sky-50 shadow-[0_10px_40px_-10px_rgba(22,119,255,0.35)] border border-sky-100 pb-5">
         <div className="text-center pt-6 px-3">
           <h2 className="font-hero text-[#0b1f4d] leading-[1.1] text-[min(6.6vw,46px)] whitespace-nowrap">Viu como você também</h2>
           <div className="flex items-center justify-center gap-1 mt-1">

@@ -2,8 +2,8 @@
 .home-harmony > section,
 .home-harmony > .home-help,
 .home-harmony > div > section {
-  padding-top: clamp(26px, 6vw, 48px) !important;
-  padding-bottom: clamp(26px, 6vw, 48px) !important;
+  padding-top: clamp(14px, 3.5vw, 28px) !important;
+  padding-bottom: clamp(14px, 3.5vw, 28px) !important;
   border: 0 !important;
 }
 .home-harmony > section:nth-of-type(odd):not(.home-art-hero):not(.home-second-value):not(.home-guarantee) { background: linear-gradient(180deg, #eef5ff, #ffffff) !important; }
@@ -16,3 +16,8 @@
   .home-harmony .home-aulas .home-aula { border-radius: 0; border-width: 0; box-shadow: none; }
   .home-harmony .home-guarantee__card { border-radius: 0; box-shadow: none; }
 }
+/* "Viu como você também consegue" edge-to-edge at every width: no framed card. */
+.home-harmony .home-proof__card { border-radius: 0; border-width: 0; box-shadow: none; background: transparent; }
+@media (max-width: 767px) { .home-harmony .home-proof__wrap { padding-inline: 0; } }
+/* FAQ wrapper holds one section: avoid doubled spacing. */
+.home-harmony > .home-help { padding-top: 0 !important; padding-bottom: 0 !important; }
