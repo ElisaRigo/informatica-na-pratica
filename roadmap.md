@@ -142,3 +142,8 @@
 
 # Ícone do bônus de currículo
 - [x] Trocar a ilustração do bônus "Currículo Profissional" por uma que represente o currículo e combine com as outras.
+
+
+# Botão fixo da home com cara de botão
+- [x] Trocar a barra de ponta a ponta por uma pílula com contorno amarelo, folga em volta e sem cronômetro.
+- [x] Conferir uma linha só, sem cortes, e a abertura do pagamento no celular e no computador.
