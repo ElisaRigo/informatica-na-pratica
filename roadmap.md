@@ -155,3 +155,8 @@
 # Letras e ícones dos botões da home
 - [x] Aumentar os textos e ícones dos botões, incluindo os botões das artes, sem mudar o texto ou as ações.
 - [x] Conferir todos os botões em telas pequenas e grandes, preservando o pulso e brilho do botão fixo.
+
+# Nova seção de transformação na home
+- [x] Recriar a arte com quatro conquistas, sem remover nenhuma seção existente.
+- [x] Inserir entre as aulas e "Viu como você também consegue aprender?", somente na home.
+- [x] Conferir leitura no celular e no computador, abertura do pagamento e isolamento das páginas históricas.
