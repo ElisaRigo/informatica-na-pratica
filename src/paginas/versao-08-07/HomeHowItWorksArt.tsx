@@ -94,7 +94,7 @@ const HomeHowItWorksArt = () => (
         data-home-checkout-trigger
       >
         <Monitor aria-hidden="true" />
-        <span>Quero começar agora</span>
+        <span>Quero começar agora!</span>
       </button>
     </div>
   </section>
