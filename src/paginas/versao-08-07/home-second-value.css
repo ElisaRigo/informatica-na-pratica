@@ -74,3 +74,8 @@
 .home-second-value__shell--image { max-width: 460px; padding-bottom: 16px; background: linear-gradient(#0a57c4, #0b47a8); }
 .home-second-value__art { display: block; width: 100%; height: auto; }
 .home-second-value__shell--image .home-second-value__cta { margin-top: 4px; font-size: clamp(20px, 6vw, 25px); white-space: nowrap; }
+
+/* Full art includes its own button: transparent click area over it. */
+.home-second-value__shell--image { position: relative; padding-bottom: 0; }
+.home-second-value__hotspot { position: absolute; left: 4.5%; width: 91%; top: 84.6%; height: 9.6%; border: 0; border-radius: 999px; background: transparent; cursor: pointer; }
+.home-second-value__hotspot:focus-visible { outline: 3px solid #ffd21f; outline-offset: 2px; }
