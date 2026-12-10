@@ -6,8 +6,8 @@
   padding-bottom: clamp(14px, 3.5vw, 28px) !important;
   border: 0 !important;
 }
-.home-harmony > section:nth-of-type(odd):not(.home-art-hero):not(.home-second-value):not(.home-guarantee) { background: linear-gradient(180deg, #eef5ff, #ffffff) !important; }
-.home-harmony > section:nth-of-type(even):not(.home-second-value):not(.home-guarantee) { background: linear-gradient(180deg, #ffffff, #eef5ff) !important; }
+.home-harmony > section:nth-of-type(odd):not(.home-art-hero):not(.home-second-value):not(.home-guarantee):not(.home-final) { background: linear-gradient(180deg, #eef5ff, #ffffff) !important; }
+.home-harmony > section:nth-of-type(even):not(.home-second-value):not(.home-guarantee):not(.home-final) { background: linear-gradient(180deg, #ffffff, #eef5ff) !important; }
 .home-harmony > .home-art-hero { padding: 0 !important; background: #eef4fb !important; }
 /* Lessons edge-to-edge on phones to use the full width. */
 @media (max-width: 767px) {

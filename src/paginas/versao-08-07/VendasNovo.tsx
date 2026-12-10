@@ -15,6 +15,7 @@ import HomeGuaranteeArt from "./HomeGuaranteeArt";
 import HomeCertificateArt from "./HomeCertificateArt";
 import HomeProofArt from "./HomeProofArt";
 import HomeQuestionsContactArt from "./HomeQuestionsContactArt";
+import HomeFinalArt from "./HomeFinalArt";
 import { finishInitialHome } from "./initial-home-handoff";
 import { Button } from "@/components/ui/button";
 import {
@@ -1309,7 +1310,7 @@ const VendasNovo = ({ artHero = false, imageHero = false, homeSections = false }
       {homeSections ? <HomeSecondValueArt /> : <Pricing />}
       {homeSections ? <HomeGuaranteeArt /> : <GuaranteeBlock />}
       {homeSections ? <HomeQuestionsContactArt whatsLink={WHATS_LINK} onWhatsClick={() => { trackWhats(); (window as any).gtag?.("event", "whatsapp_click"); }} /> : <><SuporteProfessora /><FAQ /></>}
-      <FinalCTA />
+      {homeSections ? <HomeFinalArt /> : <FinalCTA />}
       <Footer />
       <StickyMobile />
       <WhatsFloat />
