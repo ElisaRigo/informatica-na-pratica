@@ -1,0 +1,18 @@
+/* Home-only rhythm: one spacing scale and one soft blue/white palette so the art sections read as one page. */
+.home-harmony > section,
+.home-harmony > .home-help,
+.home-harmony > div > section {
+  padding-top: clamp(26px, 6vw, 48px) !important;
+  padding-bottom: clamp(26px, 6vw, 48px) !important;
+  border: 0 !important;
+}
+.home-harmony > section:nth-of-type(odd):not(.home-art-hero):not(.home-second-value):not(.home-guarantee) { background: linear-gradient(180deg, #eef5ff, #ffffff) !important; }
+.home-harmony > section:nth-of-type(even):not(.home-second-value):not(.home-guarantee) { background: linear-gradient(180deg, #ffffff, #eef5ff) !important; }
+.home-harmony > .home-art-hero { padding: 0 !important; background: #eef4fb !important; }
+/* Lessons edge-to-edge on phones to use the full width. */
+@media (max-width: 767px) {
+  .home-harmony .home-aulas .container { padding-inline: 0; }
+  .home-harmony .home-aulas .home-aulas__head { padding-inline: 16px; }
+  .home-harmony .home-aulas .home-aula { border-radius: 0; border-width: 0; box-shadow: none; }
+  .home-harmony .home-guarantee__card { border-radius: 0; box-shadow: none; }
+}

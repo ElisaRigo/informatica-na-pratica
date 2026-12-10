@@ -1,3 +1,4 @@
+import "./home-harmony.css";
 import { useEffect, useLayoutEffect, useState, useRef } from "react";
 import ImageHero from "./ImageHero";
 import "./home-art.css";
@@ -264,7 +265,7 @@ const Identification = () => {
 const AulaVideo = ({ thumb, alt, id, title }: { thumb: string; alt: string; id: string; title: string }) => {
   const [playing, setPlaying] = useState(false);
   return (
-    <div className="relative rounded-2xl overflow-hidden shadow-xl shadow-blue-900/20 border-2 border-blue-100 bg-slate-900">
+    <div className="home-aula relative rounded-2xl overflow-hidden shadow-xl shadow-blue-900/20 border-2 border-blue-100 bg-slate-900">
       {!playing ? (
         <button type="button" aria-label={`Assistir: ${title}`} className="block w-full aspect-video group" onClick={() => setPlaying(true)}>
           <img src={thumb} alt={alt} width={1672} height={941} className="w-full h-full object-cover transition-transform group-hover:scale-[1.02]" loading="lazy" />
@@ -295,9 +296,9 @@ const Sparks = ({ flip = false }: { flip?: boolean }) => (
 
 const AulaDemonstrativa = () => {
   return (
-    <section className="py-8 md:py-12 bg-gradient-to-b from-blue-50 to-white border-t border-slate-200">
+    <section className="home-aulas py-8 md:py-12 bg-gradient-to-b from-blue-50 to-white border-t border-slate-200">
       <div className="container mx-auto px-4 max-w-3xl">
-        <div className="text-center mb-6 md:mb-8">
+        <div className="home-aulas__head text-center mb-6 md:mb-8">
           <div className="flex items-center justify-center gap-2 mb-3">
             <Sparks flip />
             <span className="inline-flex items-center gap-2 bg-[#0B2A6B] text-white text-xs md:text-sm font-black tracking-wide px-4 py-1.5 rounded-full border-2 border-yellow-400">
@@ -1289,7 +1290,7 @@ const VendasNovo = ({ artHero = false, imageHero = false, homeSections = false }
     document.title = "Aprenda Informática do Zero • Curso Online com Garantia";
   }, []);
   return (
-    <div className="versao0807-top min-h-screen bg-white text-slate-900 pb-20 md:pb-0">
+    <div className={`versao0807-top${homeSections ? " home-harmony" : ""} min-h-screen bg-white text-slate-900 pb-20 md:pb-0`}>
       {imageHero ? <ImageHero /> : artHero ? <ArtHero /> : <><Header /><Hero /></>}
       {homeSections ? <AulaDemonstrativa /> : <AulaDemonstrativaOriginal />}
       {homeSections ? <HomeProofArt /> : null}
