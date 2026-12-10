@@ -147,3 +147,7 @@
 # Botão fixo da home com cara de botão
 - [x] Trocar a barra de ponta a ponta por uma pílula com contorno amarelo, folga em volta e sem cronômetro.
 - [x] Conferir uma linha só, sem cortes, e a abertura do pagamento no celular e no computador.
+
+# Botão fixo da home no desenho de referência
+- [x] Deixar o botão fixo como o da garantia: pílula verde em relevo 3D, com contorno verde-claro, base verde-escura, pulso e brilho atravessando.
+- [x] Aumentar o texto mantendo uma linha só e aproximar o WhatsApp, conferindo celular e computador e a abertura do pagamento.
