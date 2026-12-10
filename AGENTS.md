@@ -1,4 +1,5 @@
 # Project architecture
+- Keep enlarged home action labels and icons scoped to `.home-harmony`, with matching early and mounted image-CTA overlays, so archived pages and early clicks stay unchanged.
 - Select the home-only fixed checkout with `homeSections`, visible at all viewport widths without a countdown; scope its green 3D-pill look, pulse, shine and nearby WhatsApp positioning to `.home-harmony` so archive controls remain unchanged.
 - Inline the home-only early HTML and shared scoped top stylesheet through Vite; reveal React only when the home mounts and preserve scroll and early video clicks, so lazy loading never replaces the top with a blank screen.
 - Keep `/home-copia-2` and `/home-copia-3` on their own independent copied sales modules so future edits never change the current home or earlier backups.

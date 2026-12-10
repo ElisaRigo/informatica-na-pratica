@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { Monitor } from "lucide-react";
 import { openHotmartCheckout } from "@/versoes/v0607/lib/checkoutTracking";
 
 export const HOME_ART_SRC = "/images/home-arte-parte-1.jpg";
@@ -49,7 +50,7 @@ const ImageHero = () => {
 <img src="/images/home-arte-parte-4.jpg" alt="Mais de 15.000 alunos, avaliação 4,9 de 5" width={1039} height={120} loading="eager" />
         <div className="home-art-part">
           <img src="/images/home-arte-parte-5.jpg" alt="" width={1039} height={142} loading="eager" />
-          <button type="button" data-home-checkout-trigger className="home-art-cta" aria-label="Sim, quero aprender!" onClick={() => openHotmartCheckout()} />
+          <button type="button" data-home-checkout-trigger className="home-art-cta" aria-label="Sim, quero aprender!" onClick={() => openHotmartCheckout()}><Monitor aria-hidden="true" /><span>Sim, quero aprender!</span></button>
         </div>
       </div>
     </section>

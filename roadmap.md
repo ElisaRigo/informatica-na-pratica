@@ -151,3 +151,7 @@
 # Botão fixo da home no desenho de referência
 - [x] Deixar o botão fixo como o da garantia: pílula verde em relevo 3D, com contorno verde-claro, base verde-escura, pulso e brilho atravessando.
 - [x] Aumentar o texto mantendo uma linha só e aproximar o WhatsApp, conferindo celular e computador e a abertura do pagamento.
+
+# Letras e ícones dos botões da home
+- [x] Aumentar os textos e ícones dos botões, incluindo os botões das artes, sem mudar o texto ou as ações.
+- [x] Conferir todos os botões em telas pequenas e grandes, preservando o pulso e brilho do botão fixo.

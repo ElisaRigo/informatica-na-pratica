@@ -79,3 +79,5 @@
 .home-second-value__shell--image { position: relative; padding-bottom: 0; }
 .home-second-value__hotspot { position: absolute; left: 4.5%; width: 91%; top: 84.6%; height: 9.6%; border: 0; border-radius: 999px; background: transparent; cursor: pointer; }
 .home-second-value__hotspot:focus-visible { outline: 3px solid #ffd21f; outline-offset: 2px; }
+.home-second-value__hotspot { display: flex; align-items: center; justify-content: center; gap: .3em; padding: 0 8px; background: linear-gradient(#19c90d, #008a0a 65%, #006b09); border: 2px solid #45e719; color: white; font-size: min(6.2vw, 34px); font-weight: 900; letter-spacing: -.035em; line-height: 1.15; text-shadow: 0 2px 2px #005b14; box-shadow: inset 0 2px 3px #ffffff77, 0 4px 0 #035e09; white-space: nowrap; }
+.home-second-value__hotspot svg { width: 1.15em; height: 1.15em; flex-shrink: 0; }

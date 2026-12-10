@@ -5,6 +5,8 @@
 .home-art-play, .home-art-cta { position: absolute; background: transparent; border: 0; padding: 0; cursor: pointer; -webkit-tap-highlight-color: transparent; }
 .home-art-play { left: 43%; top: 65.4%; width: 14.5%; height: 19%; border-radius: 9999px; }
 .home-art-cta { left: 3.5%; top: 6%; width: 93%; height: 88%; border-radius: 9999px; }
+.home-art-cta { display: flex; align-items: center; justify-content: center; gap: .3em; padding: 0 8px; background: linear-gradient(#19c90d, #008a0a 65%, #006b09); color: white; border: 2px solid #45e719; font-size: min(6.4vw, 36px); font-weight: 900; letter-spacing: -.035em; line-height: 1.1; text-shadow: 0 2px 2px #005b14; box-shadow: inset 0 2px 3px #ffffff77, 0 3px 0 #035e09; white-space: nowrap; }
+.home-art-cta svg { width: 1.15em; height: 1.15em; flex-shrink: 0; }
 .home-art-play:focus-visible, .home-art-cta:focus-visible { outline: 3px solid #1d4ed8; outline-offset: 2px; }
 .home-art-playback { display: flex; flex-direction: column; gap: clamp(10px, 2.5vw, 16px); line-height: normal; }
 .home-art-inline-video { position: relative; width: 100%; aspect-ratio: 16 / 9; overflow: hidden; border-radius: clamp(10px, 2.5vw, 16px); background: #020617; }
