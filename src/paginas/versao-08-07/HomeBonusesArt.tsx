@@ -40,7 +40,7 @@ export default function HomeBonusesArt() {
         </ol>
         <div className="home-bonuses__value">
           <img src={presente.url} alt="" loading="lazy" />
-          <div className="home-bonuses__price">+ 4 bônus no valor de<strong><s>R$ 164,00</s></strong></div>
+          <div className="home-bonuses__price">+ 4 bônus no valor de<strong><s>R$ 194,00</s></strong></div>
           <p>Hoje sem<br />custo adicional!</p>
         </div>
       </div>
