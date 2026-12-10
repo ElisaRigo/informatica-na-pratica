@@ -1313,8 +1313,8 @@ const VendasNovo = ({ artHero = false, imageHero = false, homeSections = false }
     <div className={`versao0807-top${homeSections ? " home-harmony" : ""} min-h-screen bg-white text-slate-900 pb-28 md:pb-0`}>
       {imageHero ? <ImageHero /> : artHero ? <ArtHero /> : <><Header /><Hero /></>}
       {homeSections ? <AulaDemonstrativa /> : <AulaDemonstrativaOriginal />}
-      {homeSections ? <HomeTransformationArt /> : null}
       {homeSections ? <HomeProofArt /> : null}
+      {homeSections ? <HomeTransformationArt /> : null}
       {homeSections ? <HomeValueArt /> : <MiniValueSection />}
       {homeSections ? <HomeInstructorArt /> : <Instructor />}
       {homeSections ? null : <QuizIdentificacao />}

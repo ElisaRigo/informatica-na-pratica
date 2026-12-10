@@ -160,3 +160,7 @@
 - [x] Recriar a arte com quatro conquistas, sem remover nenhuma seção existente.
 - [x] Inserir entre as aulas e "Viu como você também consegue aprender?", somente na home.
 - [x] Conferir leitura no celular e no computador, abertura do pagamento e isolamento das páginas históricas.
+
+# Seção de transformação só texto
+- [x] Trocar a seção com fotos das alunas por uma versão pequena, apenas texto.
+- [x] Posicionar antes da primeira sessão de valor, somente na home.
