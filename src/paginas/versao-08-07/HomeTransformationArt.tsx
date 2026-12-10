@@ -25,8 +25,8 @@ const HomeTransformationArt = () => (
       <div className="home-transformation__closing">
         <Rays side="left" />
         <p>
-          <span>Nunca é tarde para aprender.</span>{" "}
-          <span>Você também pode conquistar essa independência!</span>
+          <span>{"\n"}</span>{" "}
+          <span>{"\n"}</span>
         </p>
         <Rays side="right" />
       </div>
