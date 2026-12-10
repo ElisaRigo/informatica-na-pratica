@@ -1224,6 +1224,17 @@ const Footer = () => (
 );
 
 // ───────────────────────── Sticky Mobile CTA ─────────────────────────
+const HomeStickyCheckout = () => (
+  <div className="home-sticky-checkout fixed bottom-0 inset-x-0 z-30" data-testid="home-fixed-checkout">
+    <Button
+      onClick={openCheckout}
+      className="versao0807-fixed-cta cta-pulse cta-shine relative flex w-full h-auto items-center justify-center gap-1.5 overflow-hidden font-extrabold rounded-none active:brightness-95"
+    >
+      <Monitor aria-hidden="true" className="versao0807-fixed-icon" /><span>Quero começar agora!</span>
+    </Button>
+  </div>
+);
+
 const StickyMobile = () => {
   const time = useCountdown();
   return (
@@ -1319,7 +1330,7 @@ const VendasNovo = ({ artHero = false, imageHero = false, homeSections = false }
       {homeSections ? <HomeQuestionsContactArt whatsLink={WHATS_LINK} onWhatsClick={() => { trackWhats(); (window as any).gtag?.("event", "whatsapp_click"); }} /> : <><SuporteProfessora /><FAQ /></>}
       {homeSections ? <HomeFinalArt /> : <FinalCTA />}
       <Footer />
-      <StickyMobile />
+      {homeSections ? <HomeStickyCheckout /> : <StickyMobile />}
       <WhatsFloat />
     </div>
   );

@@ -55,6 +55,18 @@
   45% { box-shadow: 0 0 34px hsl(var(--whatsapp) / .85); }
 }
 .versao0807-top .versao0807-sticky .versao0807-fixed-cta { animation-name: cta-breathe-flat; }
+.home-harmony .home-sticky-checkout { padding: 0; margin: 0; }
+.home-harmony .home-sticky-checkout .versao0807-fixed-cta {
+  --home-fixed-outline: 48 100% 56%;
+  display: flex;
+  margin: 0;
+  border: 3px solid hsl(var(--home-fixed-outline));
+  border-radius: 14px 14px 0 0;
+  animation-name: cta-breathe-flat;
+}
+@media (min-width: 768px) {
+  .home-harmony .home-sticky-checkout { max-width: 640px; margin-inline: auto; }
+}
 @media (min-width: 360px) { .versao0807-top .versao0807-fixed-cta { font-size: 27px; } }
 @media (min-width: 390px) { .versao0807-top .versao0807-fixed-cta { font-size: 30px; } }
 .versao0807-top .versao0807-whats, .versao0807-top .versao0807-whats:hover { background: hsl(var(--float-surface) / .6); color: hsl(var(--cta-text)); border: 1px solid hsl(var(--cta-text) / .4); box-shadow: 0 8px 28px hsl(var(--float-surface) / .35); }

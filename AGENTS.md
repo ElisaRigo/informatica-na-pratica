@@ -1,4 +1,5 @@
 # Project architecture
+- Select the home-only fixed checkout with `homeSections`, visible at all viewport widths without a countdown; scope its bottom-flush yellow outline to `.home-harmony` so archive controls remain unchanged.
 - Inline the home-only early HTML and shared scoped top stylesheet through Vite; reveal React only when the home mounts and preserve scroll and early video clicks, so lazy loading never replaces the top with a blank screen.
 - Keep `/home-copia-2` and `/home-copia-3` on their own independent copied sales modules so future edits never change the current home or earlier backups.
 - Keep the programs row in /informa local to that page so copying its presentation never links edits to /icone-2 or /info.
