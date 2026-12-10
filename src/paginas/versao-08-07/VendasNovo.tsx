@@ -14,7 +14,6 @@ import HomeSecondValueArt from "./HomeSecondValueArt";
 import HomeGuaranteeArt from "./HomeGuaranteeArt";
 import HomeCertificateArt from "./HomeCertificateArt";
 import HomeProofArt from "./HomeProofArt";
-import HomeTransformationArt from "./HomeTransformationArt";
 import HomeQuestionsContactArt from "./HomeQuestionsContactArt";
 import HomeFinalArt from "./HomeFinalArt";
 import { finishInitialHome } from "./initial-home-handoff";
@@ -1314,7 +1313,6 @@ const VendasNovo = ({ artHero = false, imageHero = false, homeSections = false }
       {imageHero ? <ImageHero /> : artHero ? <ArtHero /> : <><Header /><Hero /></>}
       {homeSections ? <AulaDemonstrativa /> : <AulaDemonstrativaOriginal />}
       {homeSections ? <HomeProofArt /> : null}
-      {homeSections ? <HomeTransformationArt /> : null}
       {homeSections ? <HomeValueArt /> : <MiniValueSection />}
       {homeSections ? <HomeInstructorArt /> : <Instructor />}
       {homeSections ? null : <QuizIdentificacao />}
