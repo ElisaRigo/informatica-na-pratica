@@ -24,7 +24,8 @@ const ImageHero = () => {
     <section className="home-art-hero" aria-label="Curso de Informática — Aprenda a usar o Computador">
       <div className="home-art-frame">
         <img src={HOME_ART_SRC} alt="Curso de Informática — 100% online, do zero, simples e fácil" width={1039} height={335} loading="eager" fetchPriority="high" />
-        {isPlaying ? (
+        <div className="home-art-joined">
+{isPlaying ? (
           <div className="home-art-playback">
             <img src="/images/home-arte-video-copy.jpg" alt="Aprenda a usar o computador, mesmo que você nunca tenha ligado um na vida" width={1039} height={370} loading="eager" />
             <div ref={playerRef} className="home-art-inline-video" data-home-video-player>
@@ -43,8 +44,9 @@ const ImageHero = () => {
             <button type="button" data-home-video-trigger className="home-art-play" aria-label="Assistir ao primeiro vídeo" onClick={() => setIsPlaying(true)} />
           </div>
         )}
-        <img src="/images/home-arte-parte-3.jpg" alt="Perca o medo do computador e aprenda sem depender de mais ninguém" width={1039} height={122} loading="eager" />
-        <img src="/images/home-arte-parte-4.jpg" alt="Mais de 15.000 alunos, avaliação 4,9 de 5" width={1039} height={120} loading="eager" />
+                <img src="/images/home-arte-parte-3.jpg" alt="Perca o medo do computador e aprenda sem depender de mais ninguém" width={1039} height={122} loading="eager" />
+</div>
+<img src="/images/home-arte-parte-4.jpg" alt="Mais de 15.000 alunos, avaliação 4,9 de 5" width={1039} height={120} loading="eager" />
         <div className="home-art-part">
           <img src="/images/home-arte-parte-5.jpg" alt="" width={1039} height={142} loading="eager" />
           <button type="button" data-home-checkout-trigger className="home-art-cta" aria-label="Sim, quero aprender!" onClick={() => openHotmartCheckout()} />

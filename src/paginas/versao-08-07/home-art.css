@@ -11,3 +11,7 @@
 .home-art-inline-video iframe { display: block; width: 100%; height: 100%; border: 0; }
 #initial-home.home-art-hero { display: none; }
 html[data-initial-home] #initial-home.home-art-hero { display: block; }
+.home-art-joined { display: flex; flex-direction: column; gap: 0; }
+.home-art-joined .home-art-playback { gap: 0; }
+.home-art-frame { gap: clamp(8px, 2.5vw, 14px); padding: 0 0 16px; }
+@media (min-width: 600px) { .home-art-frame { padding-top: 16px; } }
