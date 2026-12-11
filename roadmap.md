@@ -1,3 +1,7 @@
+# Cópia da home atual
+- [x] Copiar a home inteira para /home-copia-4 em módulo próprio, com nomes de estilo próprios.
+- [x] Conferir celular e computador: mesma tela, vídeo do play, botão fixo e sem corte lateral.
+
 # Nova página de confiança
 - [x] Deixar vídeo da /home-anterior-2 de ponta a ponta no celular, usar selo pulsante sem play central e botão fixo grande como a home.
 - [x] Verificar vídeo, selo, botão e abertura do pagamento em telas pequenas e grandes.

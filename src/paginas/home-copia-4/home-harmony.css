@@ -1,0 +1,73 @@
+/* Home-only rhythm: one spacing scale and one soft blue/white palette so the art sections read as one page. */
+.hc4-harmony > section,
+.hc4-harmony > .hc4-help,
+.hc4-harmony > div > section {
+  padding-top: clamp(14px, 3.5vw, 28px) !important;
+  padding-bottom: clamp(14px, 3.5vw, 28px) !important;
+  border: 0 !important;
+}
+.hc4-harmony > section:nth-of-type(odd):not(.hc4-art-hero):not(.hc4-second-value):not(.hc4-guarantee):not(.hc4-final) { background: linear-gradient(180deg, #eef5ff, #ffffff) !important; }
+.hc4-harmony > section:nth-of-type(even):not(.hc4-second-value):not(.hc4-guarantee):not(.hc4-final) { background: linear-gradient(180deg, #ffffff, #eef5ff) !important; }
+.hc4-harmony > .hc4-art-hero { padding: 0 !important; background: #eef4fb !important; }
+/* Lessons edge-to-edge on phones to use the full width. */
+@media (max-width: 767px) {
+  .hc4-harmony .hc4-aulas .container { padding-inline: 0; }
+  .hc4-harmony .hc4-aulas .home-aulas__head { padding-inline: 16px; }
+  .hc4-harmony .hc4-aulas .hc4-aula { border-radius: 0; border-width: 0; box-shadow: none; }
+  .hc4-harmony .home-guarantee__card { border-radius: 0; box-shadow: none; }
+}
+/* "Viu como você também consegue" edge-to-edge at every width: no framed card. */
+.hc4-harmony .home-proof__card { border-radius: 0; border-width: 0; box-shadow: none; background: transparent; }
+@media (max-width: 767px) { .hc4-harmony .home-proof__wrap { padding-inline: 0; } }
+/* FAQ wrapper holds one section: avoid doubled spacing. */
+.hc4-harmony > .hc4-help { padding-top: 0 !important; padding-bottom: 0 !important; }
+/* Larger action labels, scoped to the live home rather than historical pages. */
+.hc4-harmony .home-proof__card [data-home-checkout-trigger] {
+  max-width: 560px;
+  margin-inline: auto;
+  font-size: min(5.5vw, 30px);
+  letter-spacing: -.035em;
+  gap: 6px;
+  padding-inline: 10px;
+  line-height: 1.15;
+}
+.hc4-harmony .home-proof__card [data-home-checkout-trigger] svg {
+  width: 1.2em; height: 1.2em; flex-shrink: 0;
+}
+.hc4-harmony .home-value__cta {
+  font-size: clamp(24px, 7vw, 36px);
+  line-height: 1.05;
+  grid-template-columns: 1.3em minmax(0, 1fr) 1.1em;
+}
+.hc4-harmony .home-how__cta {
+  font-size: min(6.3vw, 34px);
+  padding-inline: 10px;
+  gap: 8px;
+  line-height: 1.15;
+}
+.hc4-harmony .home-how__cta svg { width: 1.2em; height: 1.2em; }
+.hc4-harmony .home-guarantee__cta {
+  font-size: min(6.3vw, 34px);
+  padding-inline: 8px;
+  line-height: 1.15;
+}
+.hc4-harmony .home-final__cta {
+  font-size: min(5.8vw, 34px);
+  padding-inline: 10px;
+  gap: 8px;
+  letter-spacing: -.035em;
+  line-height: 1.15;
+}
+.hc4-harmony .home-final__cta-icon { font-size: 1.15em; flex-shrink: 0; }
+.hc4-harmony .home-help__button {
+  font-size: min(5.8vw, 27px);
+  padding: 12px 10px;
+  gap: 8px;
+  letter-spacing: -.025em;
+}
+.hc4-harmony .home-help__button svg { width: 1.25em; height: 1.25em; flex-shrink: 0; }
+.hc4-harmony .hc4-cta { font-size: min(6.3vw, 34px); }
+.hc4-harmony .hc4-cta-icon { width: 1.2em; height: 1.2em; }
+.hc4-harmony .hc4-whats > span { font-size: 16px; line-height: 1.2; }
+.hc4-harmony .hc4-whats-caption { font-size: 13px; }
+.hc4-harmony .hc4-whats-icon { width: 14px; height: 14px; }
