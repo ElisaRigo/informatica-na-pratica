@@ -163,3 +163,7 @@
 # Página histórica de 05/07
 - [x] Restaurar a última versão salva em 05/07/2026 em /versao-05-07 sem alterar a home.
 - [x] Conferir imagens, vídeos, compra e apresentação no celular e computador.
+
+# Original de 06/07 em /06
+- [x] Extrair a última versão salva de 06/07 em página independente sem alterar textos originais ou páginas existentes.
+- [x] Conferir imagens, vídeos, perguntas e compra no celular e computador.

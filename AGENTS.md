@@ -33,3 +33,5 @@
 - Keep `/home-copia-4` on its own full copy of the home module under `src/paginas/home-copia-4/`, with every style class renamed to the `hc4-` prefix and its own page file, so edits to the copy never change `/` or any sibling page.
 
 - Keep `/versao-05-07` on the isolated end-of-day July 5 snapshot (commit 6ead7fe5), with local presentation dependencies and root-scoped historical styles; reuse only byte-identical archived media so other routes never change.
+
+- Keep `/06` on the isolated end-of-day July 6 snapshot (commit 13893ff6), including local presentation dependencies and root-scoped historical styles; preserve original display content so later restored-page edits cannot affect this archive.
