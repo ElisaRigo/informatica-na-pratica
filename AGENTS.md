@@ -34,4 +34,5 @@
 
 - Keep `/versao-05-07` on the isolated end-of-day July 5 snapshot (commit 6ead7fe5), with local presentation dependencies and root-scoped historical styles; reuse only byte-identical archived media so other routes never change.
 
-- Keep `/06` on the isolated end-of-day July 6 snapshot (commit 13893ff6), including local presentation dependencies and root-scoped historical styles; preserve original display content so later restored-page edits cannot affect this archive.
+- Keep `/06` on its own July 6 snapshot module (commit 13893ff6) with local dependencies and root-scoped styles; requested edits stay local so sibling archives never change.
+- Fit `/06` purchase labels to the actual button width with ResizeObserver, accounting for icons and loaded fonts, so larger text stays on one line without changing purchase actions.
