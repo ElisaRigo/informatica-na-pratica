@@ -14,10 +14,8 @@ export default defineConfig(({ mode }) => ({
     {
       name: "initial-home-html",
       transformIndexHtml(html: string) {
-        const pagePath = path.resolve(__dirname, "src/paginas/versao-08-07");
-        const css = readFileSync(path.join(pagePath, "topo.css"), "utf8") +
-          readFileSync(path.join(pagePath, "initial-home.css"), "utf8") +
-          readFileSync(path.join(pagePath, "home-art.css"), "utf8");
+        const pagePath = path.resolve(__dirname, "src/paginas/versao-06-07");
+        const css = readFileSync(path.join(pagePath, "initial-home.css"), "utf8");
         return html
           .replace("<!-- initial-home-styles -->", `<style>${css}</style>`)
           .replace("<!-- initial-home-content -->", readFileSync(path.join(pagePath, "initial-home.html"), "utf8"));

@@ -1,5 +1,6 @@
 import "./historical.css";
-import { useEffect, useState, useRef } from "react";
+import { useEffect, useLayoutEffect, useState, useRef } from "react";
+import { finishInitialHome } from "./initial-home-handoff";
 import {
   ShieldCheck,
   Lock,
@@ -1069,6 +1070,7 @@ const StickyMobile = () => (
 
 // ───────────────────────── Page ─────────────────────────
 const VendasNovo = () => {
+  useLayoutEffect(finishInitialHome, []);
   useEffect(() => {
     document.title = "Aprenda Informática do Zero • Curso Online com Garantia";
   }, []);
