@@ -1,5 +1,8 @@
 import { ButtonHTMLAttributes, useLayoutEffect, useRef } from "react";
 
+// Largest letter size a purchase button may use; longer labels shrink to fit.
+const MAX_FONT = 28;
+
 // Fit the actual label to its button, including icons and side spacing.
 export const LargeCTA = (props: ButtonHTMLAttributes<HTMLButtonElement>) => {
   const ref = useRef<HTMLButtonElement>(null);
@@ -16,15 +19,15 @@ export const LargeCTA = (props: ButtonHTMLAttributes<HTMLButtonElement>) => {
         - occupied - (parseFloat(style.columnGap) || 0) * siblings.length - 2;
       const measurement = document.createElement("span");
       measurement.textContent = label.textContent;
-      measurement.style.cssText = "position:absolute;visibility:hidden;white-space:nowrap;font-size:36px;";
+      measurement.style.cssText = `position:absolute;visibility:hidden;white-space:nowrap;font-size:${MAX_FONT}px;`;
       measurement.style.fontFamily = style.fontFamily;
       measurement.style.fontWeight = style.fontWeight;
-      measurement.style.letterSpacing = `${(parseFloat(style.letterSpacing) || 0) * 36 / parseFloat(style.fontSize)}px`;
+      measurement.style.letterSpacing = `${(parseFloat(style.letterSpacing) || 0) * MAX_FONT / parseFloat(style.fontSize)}px`;
       document.body.appendChild(measurement);
       const width = measurement.getBoundingClientRect().width;
       measurement.remove();
       if (width > 0 && available > 0) {
-        button.style.fontSize = `${Math.min(36, Math.floor(36 * available / width * 10) / 10)}px`;
+        button.style.fontSize = `${Math.min(MAX_FONT, Math.floor(MAX_FONT * available / width * 10) / 10)}px`;
       }
     };
     const observer = new ResizeObserver(fit);
