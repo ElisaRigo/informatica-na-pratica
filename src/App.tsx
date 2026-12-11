@@ -5,6 +5,7 @@ import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 import { lazy, Suspense } from "react";
 const Aprender = lazy(() => import("./pages/Aprender"));
+const Versao0507 = lazy(() => import("./paginas/versao-05-07/VendasNovo"));
 const Versao0707 = lazy(() => import("./pages/Versao0707"));
 const Versao0807 = lazy(() => import("./pages/Versao0807"));
 const Versao1707 = lazy(() => import("./paginas/versao-17-07/VendasNovo"));
@@ -92,6 +93,7 @@ const App = () => (
             <Route path="/icone-2" element={<Icone2 />} />
             <Route path="/aprender" element={<HomeBackup />} />
             <Route path="/versao-06-07" element={<Aprender />} />
+            <Route path="/versao-05-07" element={<Versao0507 />} />
             <Route path="/versao-07-07" element={<Versao0707 />} />
             <Route path="/versao-08-07" element={<Versao0807 />} />
             <Route path="/08-07" element={<Versao0807 artHero />} />

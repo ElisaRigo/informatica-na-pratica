@@ -159,3 +159,7 @@
 # Letras e ícones dos botões da home
 - [x] Aumentar os textos e ícones dos botões, incluindo os botões das artes, sem mudar o texto ou as ações.
 - [x] Conferir todos os botões em telas pequenas e grandes, preservando o pulso e brilho do botão fixo.
+
+# Página histórica de 05/07
+- [x] Restaurar a última versão salva em 05/07/2026 em /versao-05-07 sem alterar a home.
+- [x] Conferir imagens, vídeos, compra e apresentação no celular e computador.
