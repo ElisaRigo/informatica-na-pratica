@@ -287,37 +287,10 @@ const AulaVideo = ({ thumb, alt, id, title }: { thumb: string; alt: string; id: 
   );
 };
 
-const Sparks = ({ flip = false }: { flip?: boolean }) => (
-  <svg viewBox="0 0 24 24" className={`w-5 h-5 md:w-7 md:h-7 shrink-0 ${flip ? "-scale-x-100" : ""}`} aria-hidden="true">
-    <g stroke="#FACC15" strokeWidth="2.6" strokeLinecap="round">
-      <line x1="20" y1="4" x2="14" y2="9" /><line x1="22" y1="13" x2="15" y2="13" /><line x1="20" y1="22" x2="14" y2="17" />
-    </g>
-  </svg>
-);
-
 const AulaDemonstrativa = () => {
   return (
     <section className="hc5-aulas py-8 md:py-12 bg-gradient-to-b from-blue-50 to-white border-t border-slate-200">
       <div className="container mx-auto px-4 max-w-3xl">
-        <div className="home-aulas__head text-center mb-6 md:mb-8">
-          <div className="flex items-center justify-center gap-2 mb-3">
-            <Sparks flip />
-            <span className="inline-flex items-center gap-2 bg-[#0B2A6B] text-white text-xs md:text-sm font-black tracking-wide px-4 py-1.5 rounded-full border-2 border-yellow-400">
-              <PlayCircle className="w-4 h-4 text-yellow-400" /> ASSISTA E CONHEÇA
-            </span>
-            <Sparks />
-          </div>
-          <h2 className="text-[min(6.6vw,40px)] font-black text-[#0B2A6B] leading-tight">
-            Veja na prática como você{" "}
-            <span className="relative inline-block text-blue-600">
-              vai aprender!
-              <svg viewBox="0 0 200 12" preserveAspectRatio="none" className="absolute left-0 -bottom-2 w-full h-3" aria-hidden="true">
-                <path d="M3 9 Q100 1 197 7" stroke="#FACC15" strokeWidth="5" fill="none" strokeLinecap="round" />
-              </svg>
-            </span>
-          </h2>
-        </div>
-
         <div className="space-y-6 md:space-y-8">
           <AulaVideo thumb="/images/capa-aula-1-sem-medo.jpg" alt="Tem medo de mexer no computador? Veja como é fácil aprender!" id="-sdVG1OtDks" title="Primeira aula do curso" />
           <AulaVideo thumb="/images/capa-aula-2-cada-clique.jpg" alt="Eu te ensino cada clique! Com calma, paciência e no seu ritmo." id="_0OPLnEiMHk" title="Aula completa do curso" />
