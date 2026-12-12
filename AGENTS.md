@@ -37,4 +37,4 @@
 - Keep `/06` on its own July 6 snapshot module (commit 13893ff6) with local dependencies and root-scoped styles; requested edits stay local so sibling archives never change.
 - Fit `/06` purchase labels to the actual button width with ResizeObserver, accounting for icons and loaded fonts, so larger text stays on one line without changing purchase actions.
 
-- The home `/` renders the `/06` module (`src/paginas/versao-06-07/`); the previous art home lives at `/home-arte`. Its instant first paint is a screenshot (`public/images/home06-instante-*.jpg`) inlined via Vite from that folder's `initial-home.html`; retake the screenshots whenever the /06 first screen changes.
+- The home `/` renders the `/06` module (`src/paginas/versao-06-07/`); the previous art home lives at `/computador`. Its instant first paint is a screenshot (`public/images/home06-instante-*.jpg`) inlined via Vite from that folder's `initial-home.html`; retake the screenshots whenever the /06 first screen changes.
