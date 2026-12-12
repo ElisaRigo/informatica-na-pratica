@@ -45,7 +45,6 @@ const HomeAtual = lazy(() => import("./pages/HomeAtual"));
 const HomeCopia2 = lazy(() => import("./pages/HomeCopia2"));
 const HomeCopia3 = lazy(() => import("./pages/HomeCopia3"));
 const HomeCopia4 = lazy(() => import("./pages/HomeCopia4"));
-const HomeCopia5 = lazy(() => import("./pages/HomeCopia5"));
 const ProfElisa = lazy(() => import("./pages/ProfElisa"));
 const InformaCopia = lazy(() => import("./pages/InformaCopia"));
 const Informa2 = lazy(() => import("./pages/Informa2"));
@@ -64,14 +63,13 @@ const App = () => (
       <BrowserRouter>
         <Suspense fallback={<div className="min-h-screen flex items-center justify-center">Carregando...</div>}>
           <Routes>
-            <Route path="/" element={<HomeCopia5 />} />
-            <Route path="/computador" element={<Versao0807 imageHero homeSections />} />
+            <Route path="/" element={<Original0607 />} />
+            <Route path="/home-arte" element={<Versao0807 imageHero homeSections />} />
             <Route path="/home-anterior" element={<HomeAtual />} />
             <Route path="/home-copia" element={<Versao2109 />} />
             <Route path="/home-copia-2" element={<HomeCopia2 />} />
             <Route path="/home-copia-3" element={<HomeCopia3 />} />
             <Route path="/home-copia-4" element={<HomeCopia4 />} />
-            <Route path="/home-copia-5" element={<HomeCopia5 />} />
             <Route path="/prof-elisa" element={<ProfElisa />} />
             <Route path="/informa-copia" element={<InformaCopia />} />
             <Route path="/curso" element={<Curso />} />
