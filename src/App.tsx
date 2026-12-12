@@ -64,7 +64,7 @@ const App = () => (
       <BrowserRouter>
         <Suspense fallback={<div className="min-h-screen flex items-center justify-center">Carregando...</div>}>
           <Routes>
-            <Route path="/" element={<Original0607 />} />
+            <Route path="/" element={<HomeCopia5 />} />
             <Route path="/computador" element={<Versao0807 imageHero homeSections />} />
             <Route path="/home-anterior" element={<HomeAtual />} />
             <Route path="/home-copia" element={<Versao2109 />} />

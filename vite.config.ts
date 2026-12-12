@@ -14,7 +14,7 @@ export default defineConfig(({ mode }) => ({
     {
       name: "initial-home-html",
       transformIndexHtml(html: string) {
-        const pagePath = path.resolve(__dirname, "src/paginas/versao-06-07");
+        const pagePath = path.resolve(__dirname, "src/paginas/home-copia-5");
         const css = readFileSync(path.join(pagePath, "initial-home.css"), "utf8");
         return html
           .replace("<!-- initial-home-styles -->", `<style>${css}</style>`)

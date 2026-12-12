@@ -1,6 +1,6 @@
 import VendasNovo from "@/paginas/home-copia-5/VendasNovo";
 
-/** Independent copy of the home: edits here never touch /home-copia-4 or the live home. */
+/** Home and its /home-copia-5 address share this independent sales module. */
 const HomeCopia5 = () => <VendasNovo copia3Top homeSections />;
 
 export default HomeCopia5;
