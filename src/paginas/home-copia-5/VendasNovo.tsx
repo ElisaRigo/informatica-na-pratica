@@ -6,7 +6,6 @@ import "./home-art.css";
 import "./topo.css";
 import ArtHero from "./ArtHero";
 import { DepoimentosArte } from "./DepoimentosArte";
-import HomeValueArt from "./HomeValueArt";
 import HomeInstructorArt from "./HomeInstructorArt";
 import HomeHowItWorksArt from "./HomeHowItWorksArt";
 import HomeContentArt from "./HomeContentArt";
@@ -1314,7 +1313,7 @@ const VendasNovo = ({ artHero = false, imageHero = false, homeSections = false, 
       {copia3Top ? <HomeCopia3Top /> : imageHero ? <ImageHero /> : artHero ? <ArtHero /> : <><Header /><Hero /></>}
       {homeSections ? <AulaDemonstrativa /> : <AulaDemonstrativaOriginal />}
       {homeSections ? <HomeProofArt /> : null}
-      {homeSections ? <HomeValueArt /> : <MiniValueSection />}
+      {homeSections ? <HomeSecondValueArt /> : <MiniValueSection />}
       {homeSections ? <HomeInstructorArt /> : <Instructor />}
       {homeSections ? null : <QuizIdentificacao />}
       {homeSections ? <DepoimentosArte /> : <SocialProof />}
@@ -1326,7 +1325,7 @@ const VendasNovo = ({ artHero = false, imageHero = false, homeSections = false, 
         </div>
       </section>}
       {homeSections ? <HomeCertificateArt /> : <Certificate />}
-      {homeSections ? <HomeSecondValueArt /> : <Pricing />}
+      {homeSections ? null : <Pricing />}
       {homeSections ? <HomeGuaranteeArt /> : <GuaranteeBlock />}
       {homeSections ? <HomeQuestionsContactArt whatsLink={WHATS_LINK} onWhatsClick={() => { trackWhats(); (window as any).gtag?.("event", "whatsapp_click"); }} /> : <><SuporteProfessora /><FAQ /></>}
       {homeSections ? <HomeFinalArt /> : <FinalCTA />}
