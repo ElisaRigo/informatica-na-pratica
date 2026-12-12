@@ -1,6 +1,7 @@
 import "./home-harmony.css";
 import { useEffect, useLayoutEffect, useState, useRef } from "react";
 import ImageHero from "./ImageHero";
+import HomeCopia3Top from "./HomeCopia3Top";
 import "./home-art.css";
 import "./topo.css";
 import ArtHero from "./ArtHero";
@@ -1303,14 +1304,14 @@ const WhatsFloat = () => {
 
 
 // ───────────────────────── Page ─────────────────────────
-const VendasNovo = ({ artHero = false, imageHero = false, homeSections = false }: { artHero?: boolean; imageHero?: boolean; homeSections?: boolean }) => {
+const VendasNovo = ({ artHero = false, imageHero = false, homeSections = false, copia3Top = false }: { artHero?: boolean; imageHero?: boolean; homeSections?: boolean; copia3Top?: boolean }) => {
   useLayoutEffect(finishInitialHome, []);
   useEffect(() => {
     document.title = "Aprenda Informática do Zero • Curso Online com Garantia";
   }, []);
   return (
     <div className={`hc5-top${homeSections ? " hc5-harmony" : ""} min-h-screen bg-white text-slate-900 pb-28 md:pb-0`}>
-      {imageHero ? <ImageHero /> : artHero ? <ArtHero /> : <><Header /><Hero /></>}
+      {copia3Top ? <HomeCopia3Top /> : imageHero ? <ImageHero /> : artHero ? <ArtHero /> : <><Header /><Hero /></>}
       {homeSections ? <AulaDemonstrativa /> : <AulaDemonstrativaOriginal />}
       {homeSections ? <HomeProofArt /> : null}
       {homeSections ? <HomeValueArt /> : <MiniValueSection />}
