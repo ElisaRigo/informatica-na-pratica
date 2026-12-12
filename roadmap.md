@@ -167,3 +167,7 @@
 # Original de 06/07 em /06
 - [x] Extrair a última versão salva de 06/07 em página independente sem alterar textos originais ou páginas existentes.
 - [x] Conferir imagens, vídeos, perguntas e compra no celular e computador.
+
+# Cópia da /home-copia-4
+- [x] Copiar a /home-copia-4 inteira para /home-copia-5 em módulo próprio, com nomes de estilo próprios.
+- [x] Conferir celular e computador: mesma tela, vídeo do play, botão fixo e abertura do pagamento.

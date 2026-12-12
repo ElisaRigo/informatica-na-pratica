@@ -1,0 +1,274 @@
+.hc5-how {
+  --hc5-how-navy: hsl(219 72% 15%);
+  --hc5-how-blue: hsl(211 91% 47%);
+  --hc5-how-blue-dark: hsl(216 91% 39%);
+  --hc5-how-blue-soft: hsl(207 100% 94%);
+  --hc5-how-divider: hsl(208 65% 79%);
+  --hc5-how-yellow: hsl(51 100% 50%);
+  --hc5-how-white: hsl(0 0% 100%);
+  --hc5-how-green-light: hsl(128 83% 45%);
+  --hc5-how-green: hsl(128 100% 31%);
+  --hc5-how-green-dark: hsl(128 100% 21%);
+  --hc5-how-background: linear-gradient(180deg, hsl(203 100% 98%), hsl(205 100% 95%) 58%, hsl(204 100% 97%));
+  --hc5-how-card-shadow: 0 7px 15px hsl(213 74% 31% / .12), inset 0 0 0 1px hsl(207 70% 90%);
+  --hc5-how-pill-shadow: 0 5px 0 hsl(216 91% 33% / .28), 0 8px 14px hsl(211 91% 36% / .18);
+  --hc5-how-cta-gradient: linear-gradient(180deg, var(--hc5-how-green-light), var(--hc5-how-green) 72%, var(--hc5-how-green-dark));
+  --hc5-how-cta-shadow: 0 5px 0 var(--hc5-how-green-dark), 0 9px 18px hsl(128 100% 24% / .24), inset 0 2px 2px hsl(0 0% 100% / .42);
+  --hc5-how-gap: clamp(14px, 4vw, 24px);
+  padding: 12px 8px 20px;
+  background: var(--hc5-how-white);
+}
+
+.home-how__shell {
+  width: min(100%, 760px);
+  margin: 0 auto;
+  padding: 16px 10px 22px;
+  border: 1px solid hsl(204 77% 90%);
+  border-radius: 18px;
+  background: var(--hc5-how-background);
+}
+
+.home-how__header {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.home-how__title {
+  margin: 0;
+  color: var(--hc5-how-navy);
+  font-weight: 900;
+  letter-spacing: -.045em;
+}
+
+.home-how__title-top {
+  display: block;
+  font-size: clamp(25px, 6.4vw, 38px);
+  line-height: 1.12;
+  white-space: nowrap;
+}
+
+.home-how__title-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  margin-top: 3px;
+}
+
+.home-how__title-pill {
+  display: inline-block;
+  padding: 1px 14px 5px;
+  border-radius: 999px;
+  background: var(--hc5-how-blue);
+  box-shadow: var(--hc5-how-pill-shadow);
+  color: var(--hc5-how-white);
+  font-size: clamp(21px, 6.2vw, 36px);
+  font-style: italic;
+  line-height: 1.05;
+  white-space: nowrap;
+  transform: rotate(-1deg);
+}
+
+.home-how__sparks {
+  width: clamp(23px, 6vw, 34px);
+  height: clamp(23px, 6vw, 34px);
+  flex-shrink: 0;
+  color: var(--hc5-how-yellow);
+}
+
+.home-how__sparks--flip {
+  transform: scaleX(-1);
+}
+
+.home-how__sparks path {
+  stroke-width: 3;
+}
+
+.home-how__underline {
+  display: block;
+  width: min(47%, 250px);
+  height: 14px;
+  margin: 0 auto;
+  color: var(--hc5-how-yellow);
+}
+
+.home-how__underline path {
+  stroke-width: 4;
+}
+
+.home-how__steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--hc5-how-gap);
+  margin: 0;
+  padding: 0 6px;
+  list-style: none;
+}
+
+.home-how__step {
+  position: relative;
+  display: flex;
+  min-width: 0;
+  min-height: clamp(132px, 35vw, 210px);
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 31px 6px 13px;
+  border-radius: 16px;
+  background: var(--hc5-how-white);
+  box-shadow: var(--hc5-how-card-shadow);
+  text-align: center;
+}
+
+.home-how__number {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  display: flex;
+  width: clamp(30px, 7vw, 40px);
+  height: clamp(30px, 7vw, 40px);
+  align-items: center;
+  justify-content: center;
+  border: 2px solid var(--hc5-how-blue-soft);
+  border-radius: 50%;
+  background: var(--hc5-how-blue);
+  box-shadow: 0 3px 7px hsl(211 91% 35% / .25);
+  color: var(--hc5-how-white);
+  font-size: clamp(19px, 4.8vw, 27px);
+  font-weight: 900;
+  line-height: 1;
+  transform: translate(-50%, -50%);
+}
+
+.home-how__illustration {
+  display: block;
+  width: clamp(66px, 20vw, 112px);
+  height: clamp(49px, 14vw, 78px);
+  object-fit: contain;
+}
+
+.home-how__step-title {
+  margin: auto 0 0;
+  color: var(--hc5-how-navy);
+  font-size: clamp(13px, 3.7vw, 21px);
+  font-weight: 900;
+  letter-spacing: -.025em;
+  line-height: 1.08;
+}
+
+.home-how__arrow {
+  position: absolute;
+  z-index: 2;
+  top: 47%;
+  right: calc(-1 * var(--hc5-how-gap));
+  width: clamp(15px, 3.7vw, 23px);
+  height: clamp(15px, 3.7vw, 23px);
+  color: var(--hc5-how-blue);
+  stroke-width: 3.5;
+  transform: translateX(50%);
+}
+
+.home-how__benefits {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: 20px;
+  padding: 0 5px;
+}
+
+.home-how__benefit {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  padding: 0 4px;
+  color: var(--hc5-how-navy);
+  font-size: clamp(12px, 3.4vw, 18px);
+  font-weight: 900;
+  letter-spacing: -.025em;
+  line-height: 1.08;
+  text-align: center;
+}
+
+.home-how__benefit + .home-how__benefit {
+  border-left: 1px solid var(--hc5-how-divider);
+}
+
+.home-how__benefit-icon {
+  display: flex;
+  width: clamp(43px, 11vw, 60px);
+  height: clamp(39px, 10vw, 54px);
+  align-items: center;
+  justify-content: center;
+  border-radius: 13px;
+  background: var(--hc5-how-blue-soft);
+  color: var(--hc5-how-blue);
+}
+
+.home-how__benefit-icon svg {
+  width: 65%;
+  height: 65%;
+  stroke-width: 2.7;
+}
+
+.home-how__benefit:first-child .home-how__benefit-icon svg {
+  fill: currentColor;
+  stroke-width: 1.5;
+}
+
+.home-how__cta {
+  display: flex;
+  width: min(100%, 560px);
+  min-height: clamp(56px, 14.5vw, 72px);
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin: 18px auto 0;
+  padding: 8px 16px;
+  border: 2px solid var(--hc5-how-green-light);
+  border-radius: 24px;
+  background: var(--hc5-how-cta-gradient);
+  box-shadow: var(--hc5-how-cta-shadow);
+  color: var(--hc5-how-white);
+  font-size: clamp(18px, 5.2vw, 29px);
+  font-weight: 900;
+  letter-spacing: -.025em;
+  line-height: 1.05;
+  text-shadow: 0 2px 1px hsl(128 100% 16% / .42);
+  white-space: nowrap;
+  cursor: pointer;
+  transition: filter .2s, transform .2s;
+}
+
+.home-how__cta svg {
+  width: clamp(25px, 6.4vw, 36px);
+  height: clamp(25px, 6.4vw, 36px);
+  flex-shrink: 0;
+  stroke-width: 2.4;
+}
+
+.home-how__cta:hover {
+  filter: brightness(1.06);
+}
+
+.home-how__cta:active {
+  transform: translateY(2px);
+}
+
+.home-how__cta:focus-visible {
+  outline: 3px solid var(--hc5-how-blue);
+  outline-offset: 4px;
+}
+
+@media (max-width: 359px) {
+  .hc5-how { padding-inline: 5px; }
+  .home-how__shell { padding-inline: 6px; }
+  .home-how__steps { padding-inline: 4px; }
+  .home-how__step { padding-inline: 3px; }
+  .home-how__title-pill { padding-inline: 10px; }
+  .home-how__cta { gap: 6px; padding-inline: 9px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-how__cta { transition: none; }
+}

@@ -31,6 +31,7 @@
 - Keep the home FAQ and its integrated teacher-contact strip in a locally scoped module selected by `homeSections`, using the floating WhatsApp avatar and receiving the existing WhatsApp URL and tracking callback, so historical pages and contact reporting stay unchanged.
 - Pass the opt-in `homeSections` variant only to `/` so the home's redesigned lesson, first-value, instructor, testimonial, how-it-works, course-content, bonuses, second-value, certificate and guarantee sections, the removal of the quick-test section, and the "Viu como você também consegue aprender?" block that now sits between the lesson section and the first value section (extracted from the testimonials module), never change `/08-07` or `/versao-08-07`, which keep their own copied sections; each home art section uses its own scoped stylesheet.
 - Keep `/home-copia-4` on its own full copy of the home module under `src/paginas/home-copia-4/`, with every style class renamed to the `hc4-` prefix and its own page file, so edits to the copy never change `/` or any sibling page.
+- Keep `/home-copia-5` on its own full copy of the home module under `src/paginas/home-copia-5/`, with every style class renamed to the `hc5-` prefix and its own page file, so edits to the copy never change `/`, `/home-copia-4` or any sibling page.
 
 - Keep `/versao-05-07` on the isolated end-of-day July 5 snapshot (commit 6ead7fe5), with local presentation dependencies and root-scoped historical styles; reuse only byte-identical archived media so other routes never change.
 
