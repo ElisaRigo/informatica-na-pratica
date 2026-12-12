@@ -316,9 +316,6 @@ const AulaDemonstrativa = () => {
               </svg>
             </span>
           </h2>
-          <p className="text-slate-700 text-base md:text-lg mt-4 max-w-xl mx-auto leading-snug">
-            Em poucas aulas, você vai criar documentos e planilhas, organizar arquivos, enviar e-mails e muito mais...
-          </p>
         </div>
 
         <div className="space-y-6 md:space-y-8">
