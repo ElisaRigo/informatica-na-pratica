@@ -15,6 +15,7 @@ export default {
     extend: {
       fontFamily: {
         sans: ['Montserrat', 'system-ui', 'sans-serif'],
+        hero: ['"Arial Black"', '"Archivo Black"', '"Arial Bold"', 'Gadget', 'sans-serif'],
       },
       colors: {
         border: "hsl(var(--border))",
@@ -48,6 +49,13 @@ export default {
           DEFAULT: "hsl(var(--success))",
           foreground: "hsl(var(--success-foreground))",
         },
+        whatsapp: {
+          DEFAULT: "hsl(var(--whatsapp))",
+          hover: "hsl(var(--whatsapp-hover))",
+          strong: "hsl(var(--whatsapp-strong))",
+          "strong-hover": "hsl(var(--whatsapp-strong-hover))",
+          foreground: "hsl(var(--whatsapp-foreground))",
+        },
         warning: {
           DEFAULT: "hsl(var(--warning))",
           foreground: "hsl(var(--warning-foreground))",
@@ -60,6 +68,10 @@ export default {
           DEFAULT: "hsl(var(--card))",
           foreground: "hsl(var(--card-foreground))",
         },
+      },
+      boxShadow: {
+        challenge: "0 28px 80px -28px hsl(var(--primary) / 0.55)",
+        "challenge-sm": "0 10px 30px -12px hsl(var(--primary) / 0.5)",
       },
       borderRadius: {
         lg: "var(--radius)",

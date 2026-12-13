@@ -1,5 +1,4 @@
 import { Shield, Award, Users, Infinity, Headphones, BookOpen, Monitor } from "lucide-react";
-import { ValueCTA } from "./ValueCTA";
 
 const valueItems = [
   { icon: Monitor, label: "+90 Videoaulas" },
@@ -10,7 +9,7 @@ const valueItems = [
   { icon: Users, label: "+ 15.000 Alunos" },
 ];
 
-export const HeroPricing = ({ enlargedCTA = false }: { enlargedCTA?: boolean }) => {
+export const HeroPricing = () => {
 
   return (
     <div className="max-w-xl mx-auto mb-4 md:mb-6">
@@ -25,7 +24,7 @@ export const HeroPricing = ({ enlargedCTA = false }: { enlargedCTA?: boolean }) 
         {/* Urgency banner */}
         <div className="bg-gradient-to-r from-destructive to-destructive/80 py-4 px-4">
           <p className="text-white font-black text-center text-lg md:text-2xl tracking-wide animate-pulse">
-            🔥 ÚLTIMAS VAGAS COM 40% OFF!
+            🔥 CONDIÇÃO ESPECIAL POR TEMPO LIMITADO - 40% OFF!
           </p>
         </div>
 
@@ -75,7 +74,13 @@ export const HeroPricing = ({ enlargedCTA = false }: { enlargedCTA?: boolean }) 
           </div>
 
           {/* CTA */}
-          <ValueCTA enlarged={enlargedCTA} />
+          <button
+            onClick={() => (window as any).openCheckout?.()}
+            className="group relative w-full inline-flex items-center justify-center gap-2 bg-gradient-to-r from-success to-accent text-white font-black text-base md:text-xl px-6 py-4 md:py-5 rounded-xl shadow-2xl shadow-success/40 hover:shadow-success/60 hover:scale-[1.02] transition-all duration-300 overflow-hidden"
+          >
+            <span className="absolute inset-0 bg-gradient-to-r from-white/0 via-white/20 to-white/0 translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-700" />
+            <span className="relative">🎯 QUERO COMEÇAR AGORA!</span>
+          </button>
 
           {/* Guarantee */}
           <div className="mt-4 p-3 bg-success/10 border border-success/30 rounded-xl">

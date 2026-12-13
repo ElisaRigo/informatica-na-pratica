@@ -1,0 +1,5 @@
+/* Inlined by Vite: instant picture of the home's first screen while the app loads. */
+#initial-home { display: none; }
+html[data-initial-home] #initial-home { display: block; background: #fff; min-height: 100vh; }
+html[data-initial-home] #root { display: none; }
+#initial-home img { display: block; width: 100%; max-width: 1280px; height: auto; margin: 0 auto; content-visibility: visible; }

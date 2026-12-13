@@ -101,7 +101,7 @@ export const PricingV2 = () => {
                     onClick={() => (window as any).openCheckout?.()}
                     className="w-full bg-gradient-to-r from-accent to-success text-white font-black text-xl py-5 rounded-2xl shadow-2xl shadow-accent/40 hover:shadow-accent/60 hover:scale-[1.02] transition-all mb-4"
                   >
-                    🖥️ Quero garantir minha vaga!
+                    QUERO GARANTIR MINHA VAGA
                   </button>
 
                   <div className="flex items-center justify-center gap-2 text-sm text-muted-foreground mb-6">

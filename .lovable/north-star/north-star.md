@@ -2,8 +2,8 @@
 
 # Estrela-guia
 
-Iniciantes que tinham medo do computador aprendem a usá-lo com confiança
+Adultos que começam do zero aprendem a usar o computador com confiança e sozinhos.
 
 ## Métrica
 
-Pessoas que concluem a compra do curso a cada semana
+Pessoas que concluem a compra do curso no checkout a cada semana
