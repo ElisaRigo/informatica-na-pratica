@@ -1,4 +1,7 @@
 import { WhatsAppButton } from "@/components/WhatsAppButton";
+import { useRef } from "react";
+import { ValueCTA } from "@/components/aprender/ValueCTA";
+import { useFixedValueCTA } from "@/components/aprender/useFixedValueCTA";
 
 // Componentes independentes da página /aprender
 import { HeroV2 } from "@/components/aprender/HeroV2";
@@ -21,6 +24,8 @@ import { FooterV2 } from "@/components/aprender/FooterV2";
 import { DisclaimerSection } from "@/components/aprender/DisclaimerSection";
 
 const Aprender = () => {
+  const testimonialsRef = useRef<HTMLDivElement>(null);
+  const showFixedCTA = useFixedValueCTA(testimonialsRef);
   // Redirect all checkout buttons to Hotmart with tracking
   (window as any).openCheckout = () => {
     if ((window as any).gtag) {
@@ -39,9 +44,11 @@ const Aprender = () => {
   };
 
   return (
-    <div className="min-h-screen">
-      <HeroV2 />
-      <AudioTestimonialsV2 />
+    <div className="min-h-screen pb-28">
+      <HeroV2 enlargedPricingCTA />
+      <div ref={testimonialsRef} data-testid="first-testimonials">
+        <AudioTestimonialsV2 />
+      </div>
       <ProblemSection />
       <CertificateSection />
       <InstructorSection />
@@ -60,7 +67,14 @@ const Aprender = () => {
       <FinalCTA />
       <DisclaimerSection />
       <FooterV2 />
-      <WhatsAppButton />
+      {showFixedCTA && (
+        <div data-testid="fixed-value-cta" className="fixed bottom-0 inset-x-0 z-50 bg-slate-900/90 backdrop-blur-xl border-t border-white/10 px-2 pt-2 pb-[max(12px,env(safe-area-inset-bottom))]">
+          <div className="max-w-xl mx-auto">
+            <ValueCTA enlarged />
+          </div>
+        </div>
+      )}
+      <WhatsAppButton raised={showFixedCTA} />
     </div>
   );
 };

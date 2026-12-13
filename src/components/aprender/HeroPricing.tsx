@@ -1,4 +1,5 @@
 import { Shield, Award, Users, Infinity, Headphones, BookOpen, Monitor } from "lucide-react";
+import { ValueCTA } from "./ValueCTA";
 
 const valueItems = [
   { icon: Monitor, label: "+90 Videoaulas" },
@@ -9,7 +10,7 @@ const valueItems = [
   { icon: Users, label: "+ 15.000 Alunos" },
 ];
 
-export const HeroPricing = () => {
+export const HeroPricing = ({ enlargedCTA = false }: { enlargedCTA?: boolean }) => {
 
   return (
     <div className="max-w-xl mx-auto mb-4 md:mb-6">
@@ -74,13 +75,7 @@ export const HeroPricing = () => {
           </div>
 
           {/* CTA */}
-          <button
-            onClick={() => (window as any).openCheckout?.()}
-            className="group relative w-full inline-flex items-center justify-center gap-2 bg-gradient-to-r from-success to-accent text-white font-black text-[min(5.5vw,22px)] md:text-[28px] leading-tight px-4 py-4 md:py-5 rounded-xl shadow-2xl shadow-success/40 hover:shadow-success/60 hover:scale-[1.02] transition-all duration-300 overflow-hidden"
-          >
-            <span className="absolute inset-0 bg-gradient-to-r from-white/0 via-white/20 to-white/0 translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-700" />
-            <span className="relative">🎯 Quero começar agora!</span>
-          </button>
+          <ValueCTA enlarged={enlargedCTA} />
 
           {/* Guarantee */}
           <div className="mt-4 p-3 bg-success/10 border border-success/30 rounded-xl">

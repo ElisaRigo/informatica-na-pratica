@@ -6,7 +6,7 @@ import freeClassThumb from "@/assets/aprenda-comigo-thumb.jpg";
 import { HeroPricing } from "./HeroPricing";
 import { TopFearBanner } from "./TopFearBanner";
 
-export const HeroV2 = () => {
+export const HeroV2 = ({ enlargedPricingCTA = false }: { enlargedPricingCTA?: boolean }) => {
   const [isPlaying, setIsPlaying] = useState(false);
   const [isFreeClassPlaying, setIsFreeClassPlaying] = useState(false);
   const [shouldLoadFreeClass, setShouldLoadFreeClass] = useState(false);
@@ -254,7 +254,7 @@ export const HeroV2 = () => {
         <div className="h-16 md:h-20"></div>
 
         {/* Preço na Hero */}
-        <HeroPricing />
+        <HeroPricing enlargedCTA={enlargedPricingCTA} />
 
 
       </div>
