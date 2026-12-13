@@ -79,7 +79,7 @@ export const HeroPricing = () => {
             className="group relative w-full inline-flex items-center justify-center gap-2 bg-gradient-to-r from-success to-accent text-white font-black text-base md:text-xl px-6 py-4 md:py-5 rounded-xl shadow-2xl shadow-success/40 hover:shadow-success/60 hover:scale-[1.02] transition-all duration-300 overflow-hidden"
           >
             <span className="absolute inset-0 bg-gradient-to-r from-white/0 via-white/20 to-white/0 translate-x-[-100%] group-hover:translate-x-[100%] transition-transform duration-700" />
-            <span className="relative">🎯 QUERO COMEÇAR AGORA!</span>
+            <span className="relative">🎯 Quero começar agora!</span>
           </button>
 
           {/* Guarantee */}
