@@ -290,7 +290,7 @@ export const CheckoutForm = () => {
               description: "Redirecionando para confirmação...",
             });
             setTimeout(() => {
-              window.location.href = '/obrigados';
+              window.location.href = '/obrigada';
             }, 1500);
           }
         } catch (error) {
@@ -424,7 +424,7 @@ export const CheckoutForm = () => {
         
         // Redirecionar para página de obrigado
         setTimeout(() => {
-          window.location.href = '/obrigados';
+          window.location.href = '/obrigada';
         }, 1500);
       } else {
         toast({

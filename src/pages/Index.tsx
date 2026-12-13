@@ -1,9 +1,7 @@
-import Versao2909 from "@/versoes/v2909/pages/Index";
+import Aprender from "./Aprender";
 
-const Index = () => (
-  <div className="min-h-screen">
-    <Versao2909 />
-  </div>
-);
+const Index = () => {
+  return <Aprender />;
+};
 
 export default Index;
