@@ -142,7 +142,7 @@ const Hero = () => {
           </h1>
 
           <p className="versao0807-invitation mx-auto max-w-3xl mb-5 text-lg md:text-2xl leading-relaxed">
-            Imagine usar o computador com confiança e transformar a sua rotina, sem depender de ninguém!
+            Confiança • Independência • Liberdade
           </p>
 
           {/* Video */}
@@ -185,7 +185,7 @@ const Hero = () => {
           </div>
 
           <p className="text-base md:text-xl text-slate-700 max-w-3xl mx-auto mb-3">
-            Em poucas aulas, você vai criar documentos e planilhas, organizar arquivos, enviar e-mails e muito mais...
+            Em poucas aulas, você vai criar documentos, planilhas e enviar e-mails com confiança, sem depender de ninguém!
           </p>
 
           <CTA>Sim, quero aprender!</CTA>
