@@ -470,7 +470,7 @@ const MiniValueSection = () => {
           <span>🎁</span> Hoje você leva 4 bônus exclusivos
         </p>
         <p className="text-slate-600 text-base md:text-lg mt-1">
-          ou <span className="font-semibold text-slate-800">12x de R$ 20,32</span> no cartão
+          ou <span className="font-semibold text-slate-800">12x de R$ 20,37</span> no cartão
         </p>
         <p className="inline-flex items-center justify-center gap-1.5 text-slate-500 text-xs md:text-sm mt-2">
           <ShieldCheck className="w-3.5 h-3.5" /> Pagamento 100% seguro · Acesso imediato
