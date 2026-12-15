@@ -1,5 +1,5 @@
 import { ShieldCheck } from "lucide-react";
-import { openHotmartCheckout } from "@/versoes/v0607/lib/checkoutTracking";
+import { openCheckout } from "./checkoutTracking";
 import selo from "./home-guarantee-selo.asset.json";
 import "./home-guarantee.css";
 
@@ -25,7 +25,7 @@ const HomeGuaranteeArt = () => (
           <div className="home-guarantee__pill"><ShieldCheck aria-hidden="true" /><span>Sem complicação. Sem risco.</span></div>
         </div>
       </div>
-      <button type="button" className="home-guarantee__cta" data-home-checkout-trigger onClick={() => openHotmartCheckout()}>
+      <button type="button" className="home-guarantee__cta" data-home-checkout-trigger onClick={() => openCheckout()}>
         Quero começar sem risco
       </button>
     </div>

@@ -1,5 +1,5 @@
 import { Monitor, TrendingUp, Star, ChevronRight, Lock, Zap, ShieldCheck } from "lucide-react";
-import { openHotmartCheckout } from "@/versoes/v0607/lib/checkoutTracking";
+import { openCheckout } from "./checkoutTracking";
 import "./home-final.css";
 
 const Rays = ({ side }: { side: "l" | "r" }) => (
@@ -29,7 +29,7 @@ const HomeFinalArt = () => (
           <li key={i}><Icon aria-hidden="true" /><span>{t}</span></li>
         ))}
       </ul>
-      <button type="button" className="home-final__cta" data-home-checkout-trigger onClick={() => openHotmartCheckout()}>
+      <button type="button" className="home-final__cta" data-home-checkout-trigger onClick={() => openCheckout()}>
         <span className="home-final__cta-icon"><ChevronRight aria-hidden="true" /></span>Sim, eu quero aprender!
       </button>
       <ul className="home-final__trust">

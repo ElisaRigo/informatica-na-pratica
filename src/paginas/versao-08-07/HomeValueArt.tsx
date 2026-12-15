@@ -1,5 +1,5 @@
 import { ArrowRight, CheckCircle2, Lock, Monitor, ShieldCheck, Zap } from "lucide-react";
-import { openHotmartCheckout } from "@/versoes/v0607/lib/checkoutTracking";
+import { openCheckout } from "./checkoutTracking";
 import "./home-value.css";
 
 const Sparks = ({ flip = false }: { flip?: boolean }) => (
@@ -80,7 +80,7 @@ const HomeValueArt = () => (
         <button
           type="button"
           className="home-value__cta"
-          onClick={() => openHotmartCheckout()}
+          onClick={() => openCheckout()}
           data-home-checkout-trigger
         >
           <Monitor className="home-value__cta-monitor" aria-hidden="true" />

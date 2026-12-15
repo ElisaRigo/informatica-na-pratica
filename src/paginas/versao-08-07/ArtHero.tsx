@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { ArrowRight, Play } from "lucide-react";
-import { openHotmartCheckout } from "@/versoes/v0607/lib/checkoutTracking";
+import { openCheckout } from "./checkoutTracking";
 import "./arte.css";
 
 const Rays = ({ className }: { className: string }) => (
@@ -85,7 +85,7 @@ const ArtHero = () => {
           aprenda sem depender de<br className="art-mobile-break" /> mais <strong>NINGUÉM!</strong>
         </p>
         <div className="art-cta-wrap">
-          <button type="button" className="art-cta" data-home-checkout-trigger onClick={() => openHotmartCheckout()}>
+          <button type="button" className="art-cta" data-home-checkout-trigger onClick={() => openCheckout()}>
             <span>Sim, quero aprender!</span>
             <ArrowRight aria-hidden="true" />
           </button>

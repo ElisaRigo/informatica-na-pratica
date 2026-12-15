@@ -1,5 +1,5 @@
 import { ChevronRight, Infinity as InfinityIcon, Monitor, Zap } from "lucide-react";
-import { openHotmartCheckout } from "@/versoes/v0607/lib/checkoutTracking";
+import { openCheckout } from "./checkoutTracking";
 import "./home-how-it-works.css";
 
 const Sparks = ({ flip = false }: { flip?: boolean }) => (
@@ -90,7 +90,7 @@ const HomeHowItWorksArt = () => (
       <button
         type="button"
         className="home-how__cta"
-        onClick={() => openHotmartCheckout()}
+        onClick={() => openCheckout()}
         data-home-checkout-trigger
       >
         <Monitor aria-hidden="true" />

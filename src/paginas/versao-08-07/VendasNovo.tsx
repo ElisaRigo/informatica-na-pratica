@@ -71,11 +71,9 @@ import fbAvatar6 from "@/versoes/v0607/assets/avatar-6.jpg";
 import fbAvatar7 from "@/versoes/v0607/assets/avatar-7.jpg";
 import fbAvatar8 from "@/versoes/v0607/assets/avatar-8.jpg";
 
-import { openHotmartCheckout } from "@/versoes/v0607/lib/checkoutTracking";
+import { openCheckout } from "./checkoutTracking";
 import { HeroBonuses } from "@/versoes/v0607/components/aprender/HeroBonuses";
 import { QuizIdentificacao } from "@/versoes/v0607/components/aprender/QuizIdentificacao";
-
-const openCheckout = () => openHotmartCheckout();
 
 // ───────────────────────── CTA Button ─────────────────────────
 const CTA = ({ children = "Começar o curso", icon: Icon = Monitor }: any) => (
