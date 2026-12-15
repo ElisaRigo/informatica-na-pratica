@@ -13,6 +13,7 @@ const Versao1707 = lazy(() => import("./paginas/versao-17-07/VendasNovo"));
 const Versao1706 = lazy(() => import("./versoes/v1706/pages/Index"));
 const Versao2810 = lazy(() => import("./paginas/versao-28-10/VendasNovo"));
 const Informatica = lazy(() => import("./pages/Informatica"));
+const HomeInformatica = lazy(() => import("./pages/HomeInformatica"));
 const InformaticaCopia = lazy(() => import("./pages/InformaticaCopia"));
 const Index = lazy(() => import("./pages/Index"));
 
@@ -63,7 +64,7 @@ const App = () => (
       <BrowserRouter>
         <Suspense fallback={<div className="min-h-screen flex items-center justify-center">Carregando...</div>}>
           <Routes>
-            <Route path="/" element={<Original0607 />} />
+            <Route path="/" element={<HomeInformatica />} />
             <Route path="/home-arte" element={<Versao0807 imageHero homeSections />} />
             <Route path="/home-anterior" element={<HomeAtual />} />
             <Route path="/home-copia" element={<Versao2109 />} />
