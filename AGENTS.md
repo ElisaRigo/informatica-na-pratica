@@ -2,9 +2,9 @@
 - Keep enlarged home action labels and icons scoped to `.home-harmony`, with matching early and mounted image-CTA overlays, so archived pages and early clicks stay unchanged.
 - Select the home-only fixed checkout with `homeSections`, visible at all viewport widths without a countdown; scope its green 3D-pill look, pulse, shine and nearby WhatsApp positioning to `.home-harmony` so archive controls remain unchanged.
 - Inline the home-only early HTML and shared scoped top stylesheet through Vite; reveal React only when the home mounts and preserve scroll and early video clicks, so lazy loading never replaces the top with a blank screen.
-- Keep `/home-copia-2` and `/home-copia-3` on their own independent copied sales modules so future edits never change the current home or earlier backups.
+- Keep `/home-copia-2` and `/agora` on their own independent copied sales modules so future edits never change the current home or earlier backups; `/home-copia-3` redirects to `/agora`.
 - Keep the programs row in /informa local to that page so copying its presentation never links edits to /icone-2 or /info.
-- The home `/` is the `/08-07` page module (`src/paginas/versao-08-07/`); the previous home lives at `/home-anterior`. Keep `/informa`, `/informatica`, and `/prof-elisa` on independent copied presentations from `/home-copia-3` (light theme), with distinct page-root stylesheet scopes, so future edits never alter sibling or historical pages.
+- The home `/` is the `/08-07` page module (`src/paginas/versao-08-07/`); the previous home lives at `/home-anterior`. Keep `/informa`, `/informatica`, and `/prof-elisa` on independent copied presentations from the `/agora` module (`src/paginas/home-copia-3/`, light theme), with distinct page-root stylesheet scopes, so future edits never alter sibling or historical pages.
 - Keep experimental sales pages in independently routed page modules so comparing a new funnel never changes existing or historical pages.
 - Keep the independence sales experience and its outcome selector in its own page folder, with theme tokens scoped to the page root, so interaction and design changes remain isolated.
 - Keep /informa3 in its own copied page modules and scope its stylesheet to its page root so future edits do not affect earlier copies.

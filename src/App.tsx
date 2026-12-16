@@ -68,7 +68,8 @@ const App = () => (
             <Route path="/home-anterior" element={<HomeAtual />} />
             <Route path="/home-copia" element={<Versao2109 />} />
             <Route path="/home-copia-2" element={<HomeCopia2 />} />
-            <Route path="/home-copia-3" element={<HomeCopia3 />} />
+            <Route path="/agora" element={<HomeCopia3 />} />
+            <Route path="/home-copia-3" element={<Navigate to="/agora" replace />} />
             <Route path="/home-copia-4" element={<HomeCopia4 />} />
             <Route path="/prof-elisa" element={<ProfElisa />} />
             <Route path="/informa-copia" element={<InformaCopia />} />
