@@ -37,6 +37,7 @@ import elisaTeaching from "@/versoes/homebackup/assets/elisa-teaching.jpg";
 import heroCover from "@/versoes/homebackup/assets/hero-video-cover-home.jpg";
 const homeVideoThumb = "/images/capa-primeiro-video-aprender.jpg";
 import certificado from "@/versoes/homebackup/assets/certificado-exemplo.png";
+import colecaoGuiasAsset from "@/assets/agora-colecao-guias-praticos.png.asset.json";
 const aulaGratisThumb = "/images/capa-segunda-aula.jpg";
 import freeClassThumb from "@/versoes/homebackup/assets/aprenda-comigo-thumb.jpg";
 import avatar1 from "@/versoes/homebackup/assets/testimonial-new-1.jpg";
@@ -387,6 +388,7 @@ const AulaDemonstrativa = () => {
     return () => { active = false; observer.disconnect(); };
   }, [warm]);
   return (
+    <>
     <section className="py-4 md:py-6 bg-white/5 border-t border-white/10">
       <div className="container mx-auto px-4 max-w-4xl">
         {warm ? (
@@ -465,11 +467,27 @@ const AulaDemonstrativa = () => {
           )}
         </div>
 
-        <p className="text-center text-slate-300 text-sm md:text-base mt-3 mb-8 md:mb-10 leading-relaxed flex items-start justify-center gap-2 max-w-2xl mx-auto">
+        <p className="text-center text-slate-300 text-sm md:text-base mt-3 mb-2 leading-relaxed flex items-start justify-center gap-2 max-w-2xl mx-auto">
           <CheckCircle2 className="w-4 h-4 text-green-400 shrink-0 mt-1" />
           {warm ? "Ensino cada clique, como se estivesse ao seu lado. Repita quantas vezes quiser." : "Sem termos difíceis. Sem pressa. A professora explica cada clique como se você estivesse do lado dela."}
         </p>
+      </div>
+    </section>
 
+    <section className="py-4 md:py-6 bg-transparent border-t border-white/10" aria-label="Bônus Exclusivo: Coleção de Guias Práticos e Visuais">
+      <div className="container mx-auto px-2 sm:px-4 max-w-2xl">
+        <img
+          src={colecaoGuiasAsset.url}
+          alt="Bônus Exclusivo do Curso: Coleção de Guias Práticos e Visuais — Material Digital com acesso online, passo a passo com imagens de Word, Excel, PowerPoint, E-mail e Internet, gratuito para alunos matriculados"
+          className="w-full h-auto block rounded-xl md:rounded-2xl shadow-lg"
+          loading="lazy"
+          decoding="async"
+        />
+      </div>
+    </section>
+
+    <section className="py-4 md:py-6 bg-white/5 border-t border-white/10">
+      <div className="container mx-auto px-4 max-w-4xl">
         <div className="text-center mb-3 md:mb-4">
           {warm ? (
             <>
@@ -544,6 +562,7 @@ const AulaDemonstrativa = () => {
         </div>
       </div>
     </section>
+    </>
   );
 };
 
