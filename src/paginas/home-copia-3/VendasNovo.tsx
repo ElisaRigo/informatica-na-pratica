@@ -267,9 +267,6 @@ const Hero = ({ videoThumb = homeVideoThumb, centerPlay = false, headline, hideP
                     aria-label="Assistir ao recado da professora"
                     className="group absolute inset-0 z-10 flex cursor-pointer items-center justify-center"
                   >
-                    <span className="flex h-14 w-14 animate-pulse items-center justify-center rounded-full bg-white shadow-2xl transition-transform group-hover:scale-110 md:h-16 md:w-16">
-                      <PlayCircle className="h-10 w-10 text-sky-500 md:h-12 md:w-12" strokeWidth={1.5} />
-                    </span>
                   </button>
                 ) : (
                   <Button

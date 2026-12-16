@@ -2,6 +2,7 @@ import { LeadCaptureDialog } from "@/components/LeadCaptureDialog";
 import { useLeadCaptureDialog } from "@/hooks/useLeadCaptureDialog";
 import VendasNovo from "@/paginas/home-copia-3/VendasNovo";
 import headerLogo from "@/assets/logo-blue.png";
+import videoCover from "@/assets/home-copia-3-primeiro-video.png.asset.json";
 
 const HomeCopia3 = () => {
   const { isOpen, closeDialog } = useLeadCaptureDialog();
@@ -10,7 +11,7 @@ const HomeCopia3 = () => {
       <VendasNovo
         headerLogo={headerLogo}
         showCourseSeals
-        videoThumb="/images/capa-primeiro-video-icone2.jpg"
+        videoThumb={videoCover.url}
         centerPlay
         instructorPhoto="/images/prof-elisa.jpg"
         instructorFirst
