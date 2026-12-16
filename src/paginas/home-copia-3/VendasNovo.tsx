@@ -402,8 +402,8 @@ const AulaDemonstrativa = () => {
           </p>
           <div className="mt-5 flex flex-wrap justify-center gap-2">
             {[
-              { Icon: Clock, t: "Do zero - Sem pressa" },
-              { Icon: HeartHandshake, t: "Explicação simples - Passo a passo" },
+              { Icon: Clock, t: "Sem pressa" },
+              { Icon: HeartHandshake, t: "Explicação simples" },
             ].map(({ Icon, t }) => (
               <span key={t} className="inline-flex items-center gap-1.5 rounded-full border border-sky-400/30 bg-sky-400/10 px-3 py-1.5 text-sm font-bold text-white">
                 <Icon className="h-4 w-4 text-sky-300" /> {t}
