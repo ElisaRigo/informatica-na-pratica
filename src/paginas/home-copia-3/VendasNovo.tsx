@@ -398,7 +398,7 @@ const AulaDemonstrativa = () => {
             Você também consegue <span className="text-sky-300">aprender </span>
           </h2>
           <p className="text-slate-200 text-lg md:text-xl mt-3 max-w-2xl mx-auto leading-relaxed">
-            Descubra como aprender é fácil quando alguém explica com calma.
+            🎥 Descubra como aprender é fácil quando alguém explica com calma.
           </p>
           <div className="mt-5 flex flex-wrap justify-center gap-2">
             {[
@@ -440,7 +440,7 @@ const AulaDemonstrativa = () => {
                 </div>
               </div>
               <div className="absolute top-3 right-3 md:top-4 md:right-4 bg-green-600 text-white text-xs md:text-sm font-bold px-3 py-1.5 rounded-lg">
-                {warm ? "Toque para assistir" : "Conheça — clique para assistir"}
+                {warm ? "🎥 ASSISTA" : "Conheça — clique para assistir"}
               </div>
             </div>
           ) : (
@@ -480,7 +480,7 @@ const AulaDemonstrativa = () => {
                 Você aprende <span className="text-green-300">Fazendo junto!</span>
               </h2>
               <p className="text-slate-200 text-lg md:text-xl mt-3 max-w-2xl mx-auto leading-relaxed">
-                Assista e sinta como vai ser o seu curso, do começo ao fim.
+                🎥 Assista e sinta como vai ser o seu curso, do começo ao fim.
               </p>
             </>
           ) : (
@@ -505,7 +505,7 @@ const AulaDemonstrativa = () => {
                 </div>
               </div>
               <div className="absolute bottom-3 left-3 md:bottom-4 md:left-4 bg-slate-900/60 text-white text-xs md:text-sm font-bold px-3 py-1.5 rounded-lg">
-                {warm ? "Aula 2 · Toque para assistir" : "Veja uma aula inteira de verdade"}
+                {warm ? " 🎥 ASSISTA" : "Veja uma aula inteira de verdade"}
               </div>
             </div>
           ) : (
