@@ -477,7 +477,7 @@ const AulaDemonstrativa = () => {
                 <Award className="w-4 h-4" /> Aula completa de verdade
               </span>
               <h2 ref={secondTitleRef} className="-mx-2 md:mx-0 font-black text-white leading-tight whitespace-nowrap text-3xl md:text-6xl">
-                Você <span className="text-green-300">também consegue!</span>
+                Você aprende <span className="text-green-300">Fazendo junto!</span>
               </h2>
               <p className="text-slate-200 text-lg md:text-xl mt-3 max-w-2xl mx-auto leading-relaxed">
                 Assista uma aula completa e sinta como vai ser o seu curso, do começo ao fim.
