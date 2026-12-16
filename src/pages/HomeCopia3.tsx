@@ -14,7 +14,6 @@ const HomeCopia3 = () => {
         videoThumb={videoCover.url}
         centerPlay
         instructorPhoto="/images/prof-elisa.jpg"
-        instructorFirst
         minimalCtas
         hideWhatsFloat
         hidePrograms

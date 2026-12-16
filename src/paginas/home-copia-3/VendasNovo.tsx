@@ -1650,7 +1650,7 @@ const WhatsAposAulas = ({ bg = "bg-transparent" }: { bg?: string }) => (
 
 
 // ───────────────────────── Page ─────────────────────────
-const VendasNovo = ({ videoThumb, centerPlay, instructorPhoto, instructorFirst, minimalCtas = false, hideWhatsFloat = false, headline, hidePrograms = false, headerLogo, showCourseSeals = false }: { videoThumb?: string; centerPlay?: boolean; instructorPhoto?: string; instructorFirst?: boolean; minimalCtas?: boolean; hideWhatsFloat?: boolean; headline?: ReactNode; hidePrograms?: boolean; headerLogo?: string; showCourseSeals?: boolean }) => {
+const VendasNovo = ({ videoThumb, centerPlay, instructorPhoto, minimalCtas = false, hideWhatsFloat = false, headline, hidePrograms = false, headerLogo, showCourseSeals = false }: { videoThumb?: string; centerPlay?: boolean; instructorPhoto?: string; minimalCtas?: boolean; hideWhatsFloat?: boolean; headline?: ReactNode; hidePrograms?: boolean; headerLogo?: string; showCourseSeals?: boolean }) => {
   useEffect(() => {
     document.title = "Aprenda Informática do Zero • Curso Online com Garantia";
   }, []);
@@ -1659,12 +1659,11 @@ const VendasNovo = ({ videoThumb, centerPlay, instructorPhoto, instructorFirst, 
     <div className="home-copia-3-light min-h-screen pb-20 md:pb-0">
       <Header light logo={headerLogo} />
       <Hero videoThumb={videoThumb} centerPlay={centerPlay} headline={headline} hidePrograms={hidePrograms} showCourseSeals={showCourseSeals} />
-      {instructorFirst && <Instructor photo={instructorPhoto} />}
       <AulaDemonstrativa />
       <ParaQuemSection />
       <MiniValueSection />
+      <Instructor photo={instructorPhoto} />
       <BonusBeneficios />
-      {!instructorFirst && <Instructor photo={instructorPhoto} />}
       <SocialProof />
       {!minimalCtas && <WhatsAposAulas bg="bg-white/5" />}
       <Method />
