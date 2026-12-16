@@ -395,15 +395,15 @@ const AulaDemonstrativa = () => {
             <HeartHandshake className="w-4 h-4" /> Aula de presente para você
           </span>
           <h2 ref={firstTitleRef} className="-mx-2 md:mx-0 font-black text-white leading-tight whitespace-nowrap text-3xl md:text-6xl">
-            É fácil <span className="text-sky-300">aprender comigo</span>
+            Você também consegue <span className="text-sky-300">aprender </span>
           </h2>
           <p className="text-slate-200 text-lg md:text-xl mt-3 max-w-2xl mx-auto leading-relaxed">
-            Dê o play e descubra que o computador não é difícil quando alguém explica com calma.
+            Assista à aula e descubra como aprender informática é fácil quando alguém explica com calma.
           </p>
           <div className="mt-5 flex flex-wrap justify-center gap-2">
             {[
-              { Icon: Clock, t: "Sem pressa" },
-              { Icon: HeartHandshake, t: "Explicação simples" },
+              { Icon: Clock, t: "Do zero - Sem pressa" },
+              { Icon: HeartHandshake, t: "Explicação simples - Passo a passo" },
             ].map(({ Icon, t }) => (
               <span key={t} className="inline-flex items-center gap-1.5 rounded-full border border-sky-400/30 bg-sky-400/10 px-3 py-1.5 text-sm font-bold text-white">
                 <Icon className="h-4 w-4 text-sky-300" /> {t}
