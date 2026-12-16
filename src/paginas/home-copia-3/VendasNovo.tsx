@@ -398,7 +398,7 @@ const AulaDemonstrativa = () => {
             Você também consegue <span className="text-sky-300">aprender </span>
           </h2>
           <p className="text-slate-200 text-lg md:text-xl mt-3 max-w-2xl mx-auto leading-relaxed">
-            Assista à aula e descubra como aprender informática é fácil quando alguém explica com calma.
+            Descubra como aprender é fácil quando alguém explica com calma.
           </p>
           <div className="mt-5 flex flex-wrap justify-center gap-2">
             {[
@@ -467,7 +467,7 @@ const AulaDemonstrativa = () => {
 
         <p className="text-center text-slate-300 text-sm md:text-base mt-3 mb-8 md:mb-10 leading-relaxed flex items-start justify-center gap-2 max-w-2xl mx-auto">
           <CheckCircle2 className="w-4 h-4 text-green-400 shrink-0 mt-1" />
-          {warm ? "Eu explico cada clique como se estivesse sentada do seu lado. Pode pausar e repetir quantas vezes quiser." : "Sem termos difíceis. Sem pressa. A professora explica cada clique como se você estivesse do lado dela."}
+          {warm ? "Ensino cada clique, como se estivesse ao seu lado. Repita quantas vezes quiser." : "Sem termos difíceis. Sem pressa. A professora explica cada clique como se você estivesse do lado dela."}
         </p>
 
         <div className="text-center mb-3 md:mb-4">
@@ -480,7 +480,7 @@ const AulaDemonstrativa = () => {
                 Você aprende <span className="text-green-300">Fazendo junto!</span>
               </h2>
               <p className="text-slate-200 text-lg md:text-xl mt-3 max-w-2xl mx-auto leading-relaxed">
-                Assista uma aula completa e sinta como vai ser o seu curso, do começo ao fim.
+                Assista e sinta como vai ser o seu curso, do começo ao fim.
               </p>
             </>
           ) : (
