@@ -1,4 +1,4 @@
-import { Users as PqUsers, ShieldCheck as PqShield, Briefcase as PqBriefcase, Clock as PqClock, PlayCircle as PqPlay, Infinity as PqInfinity, MessageCircle as PqChat, Award as PqAward, Gift as PqGift, Keyboard as PqKeys, FileText as PqFile, Mail as PqMail, TrendingUp as PqTrend } from "lucide-react";
+import { PlayCircle as PqPlay, Infinity as PqInfinity, MessageCircle as PqChat, Award as PqAward, Gift as PqGift, Keyboard as PqKeys, FileText as PqFile, Mail as PqMail, TrendingUp as PqTrend } from "lucide-react";
 import "./claro.css";
 import { useEffect, useState, useRef, createContext, useContext } from "react";
 import type { ReactNode } from "react";
@@ -59,6 +59,7 @@ import fbAvatar8 from "@/versoes/homebackup/assets/avatar-8.jpg";
 import { openHotmartCheckout } from "@/versoes/homebackup/lib/checkoutTracking";
 import { HeroBonuses } from "@/versoes/homebackup/components/aprender/HeroBonuses";
 import { Button } from "@/components/ui/button";
+import { LargeCTA } from "./LargeCTA";
 
 const openCheckout = () => openHotmartCheckout();
 
@@ -1201,89 +1202,46 @@ const BonusBeneficios = () => {
   );
 };
 
-const ParaQuemSection = () => {
-  const itens = [
-    { I: PqUsers, b: "Cansou de pedir ajuda", t: "para filhos, parentes ou colegas." },
-    { I: PqShield, b: "Tem medo de errar", t: "ou estragar o computador ao mexer." },
-    { I: PqBriefcase, b: "Precisa no trabalho", t: "ou nos estudos: Word, Excel e e-mails." },
-    { I: PqClock, b: "Quer aprender do zero", t: "no seu ritmo, com calma e paciência." },
-  ];
+const MiniValueSection = () => {
   return (
-    <section className="py-8 px-4">
-      <div className="max-w-3xl mx-auto">
-        <div className="text-center mb-5">
-          <span className="inline-block bg-blue-700 !text-white text-xs font-black px-3 py-1 rounded-full uppercase tracking-wide mb-2">Feito para você</span>
-          <h2 className="font-black text-slate-900 text-2xl md:text-4xl leading-tight">Este curso é para você se...</h2>
+    <section id="primeiro-valor" className="py-4 md:py-6 bg-blue-50">
+      <div className="container mx-auto px-4 max-w-xl text-center">
+        <h2 className="text-slate-900 font-black text-xl md:text-2xl leading-tight">Curso Completo de Informática</h2>
+        <p className="text-slate-500 text-sm md:text-base mt-1">+90 videoaulas • Suporte Direto • Acesso vitalício</p>
+        <div className="w-16 h-1 bg-blue-500 rounded-full mx-auto mt-3 mb-5" />
+        <p className="text-slate-500 text-sm md:text-base">
+          de <span className="line-through text-slate-400">R$ 497,00</span> por apenas
+        </p>
+        <p className="text-green-600 font-black text-4xl md:text-5xl leading-tight mt-1">R$ 297,00</p>
+        <p className="text-amber-600 font-bold text-sm md:text-base mt-2 flex items-center justify-center gap-1.5">
+          <span>🎁</span> Hoje você leva 4 bônus exclusivos
+        </p>
+        <p className="text-slate-600 text-base md:text-lg mt-1">
+          ou <span className="font-semibold text-slate-800">12x de R$ 30,72</span> no cartão
+        </p>
+        <p className="inline-flex items-center justify-center gap-1.5 text-slate-500 text-xs md:text-sm mt-2">
+          <ShieldCheck className="w-3.5 h-3.5" /> Pagamento 100% seguro · Acesso imediato
+        </p>
+        <div className="mt-5">
+          <LargeCTA onClick={openCheckout} className="group inline-flex items-center justify-center bg-green-600 hover:bg-green-700 active:scale-[.99] text-white font-extrabold rounded-2xl shadow-lg shadow-green-600/20 transition-all w-full py-4 md:py-5">
+            <Monitor className="shrink-0" aria-hidden="true" />
+            <span data-cta-label>Quero perder o medo do computador</span>
+          </LargeCTA>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-2">
-          {itens.map(({ I, b, t }) => (
-            <div key={b} className="rounded-2xl bg-white border-2 border-sky-200 shadow-lg px-3 py-2.5 flex items-center gap-3 text-left">
-              <div className="shrink-0 flex h-11 w-11 items-center justify-center rounded-2xl bg-gradient-to-br from-blue-600 to-sky-500 shadow-md">
-                <I className="h-6 w-6 !text-white" />
-              </div>
-              <p className="text-[15px] leading-snug text-slate-700"><strong className="font-black text-slate-900 text-[17px] leading-tight">{b}</strong> {t}</p>
-            </div>
-          ))}
+        <div className="mt-5 rounded-xl border-2 border-green-200 bg-green-50 px-5 py-4 text-center shadow-sm">
+          <p className="flex flex-row items-center justify-center gap-1.5 text-green-700 font-black text-sm md:text-lg">
+            <ShieldCheck className="w-5 h-5" />{" "}
+            <span className="whitespace-nowrap">GARANTIA INCONDICIONAL DE 7 DIAS</span>
+          </p>
+          <p className="text-slate-700 text-sm md:text-base mt-1.5 leading-snug">
+            <span className="text-blue-600 font-bold">RISCO ZERO!</span> Se não gostar, devolvemos{" "}
+            <span className="text-green-700 font-bold whitespace-nowrap">100% do seu dinheiro.</span>
+          </p>
         </div>
       </div>
     </section>
   );
 };
-
-const OFFER_SEALS = [
-  { icon: ShieldCheck, tone: "text-green-600", lines: ["7 dias", "de garantia"] },
-  { icon: Lock, tone: "text-blue-600", lines: ["Compra", "100% segura"] },
-  { icon: Zap, tone: "text-orange-500", lines: ["Acesso", "imediato"] },
-  { icon: MessageCircle, tone: "text-teal-600", lines: ["Suporte por", "WhatsApp"] },
-];
-
-const MiniValueSection = () => (
-  <section id="primeiro-valor" className="py-6 md:py-8 px-3">
-    <div className="hc3-offer relative mx-auto max-w-md overflow-hidden rounded-3xl border-4 border-border bg-background text-center text-foreground shadow-2xl">
-      <div className="bg-gradient-to-r from-blue-700 to-sky-600 px-4 py-2.5">
-        <p className="text-sm font-black uppercase tracking-wide !text-white">Oferta especial · Acesso vitalício</p>
-      </div>
-      <div className="px-5 pb-6 pt-5">
-        <h2 className="text-2xl font-black leading-tight text-foreground">Curso Completo de Informática</h2>
-        <p className="mt-1 text-base text-muted-foreground">Do zero, com calma e no seu ritmo</p>
-        <div className="mt-5 rounded-2xl border-2 border-dashed border-green-300 bg-green-50/70 px-4 py-4">
-          <p className="text-lg text-muted-foreground">De <span className="font-bold line-through decoration-red-500 decoration-2">R$ 497,00</span> por apenas</p>
-          <p className="mt-1 text-[45px] font-black leading-none text-success">R$ 297</p>
-          <p className="mt-2 text-lg text-muted-foreground">ou <strong className="text-foreground">12x de R$ 30,72</strong> no cartão</p>
-          <p className="mt-2 flex items-center justify-center gap-1.5 whitespace-nowrap font-bold !text-green-700 [font-size:min(4.2vw,17px)]">
-            <Zap className="h-[1.2em] w-[1.2em] shrink-0 !text-green-700" aria-hidden="true" /> Acesso imediato
-          </p>
-          <p className="mt-3 inline-flex items-center gap-2 rounded-full bg-amber-400 px-4 py-1.5 text-base font-black text-slate-900">
-            <CheckCircle2 className="h-5 w-5 shrink-0" /> Você economiza R$ 200
-          </p>
-        </div>
-        <p className="mt-3 text-base font-semibold text-foreground">Pagamento único · Seu para sempre</p>
-        <div className="mt-4">
-          <Button onClick={openCheckout} className="hc3-offer-button cta-pulse h-auto w-full gap-1.5 rounded-xl px-2 py-4 text-xl font-extrabold leading-tight min-[360px]:text-[23px] min-[390px]:text-2xl md:text-[26px]">
-            <Monitor className="h-[1em] w-[1em] shrink-0" aria-hidden="true" />
-            <span className="whitespace-nowrap">Quero começar agora!</span>
-          </Button>
-        </div>
-        <div className="mt-5 grid grid-cols-4 gap-x-1">
-          {OFFER_SEALS.map((s) => (
-            <div key={s.lines.join(" ")} className="flex flex-col items-center gap-1 text-center">
-              <s.icon className={`seal-pulse h-10 w-10 shrink-0 ${s.tone}`} strokeWidth={2} aria-hidden="true" />
-              <span className="text-[11px] font-extrabold uppercase leading-tight text-foreground min-[390px]:text-xs">{s.lines[0]}<br />{s.lines[1]}</span>
-            </div>
-          ))}
-        </div>
-        <div className="mt-5 rounded-2xl border-2 border-green-200 bg-green-50 px-2 py-3 text-center">
-          <p className="flex items-center justify-center gap-1.5 font-black uppercase !text-green-700 [font-size:min(3.7vw,17px)] whitespace-nowrap">
-            <ShieldCheck className="h-[1.25em] w-[1.25em] shrink-0 !text-green-700" aria-hidden="true" /> Garantia incondicional de 7 dias
-          </p>
-          <p className="mt-2 [font-size:min(4vw,16px)] leading-snug !text-slate-700">
-            <strong className="!text-blue-600">RISCO ZERO!</strong> Se não gostar, devolvemos <strong className="!text-green-700">100% do seu dinheiro.</strong>
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-);
 
 // ───────────────────────── Pricing ─────────────────────────
 const Pricing = () => (
@@ -1660,7 +1618,6 @@ const VendasNovo = ({ videoThumb, centerPlay, instructorPhoto, minimalCtas = fal
       <Header light logo={headerLogo} />
       <Hero videoThumb={videoThumb} centerPlay={centerPlay} headline={headline} hidePrograms={hidePrograms} showCourseSeals={showCourseSeals} />
       <AulaDemonstrativa />
-      <ParaQuemSection />
       <MiniValueSection />
       <Instructor photo={instructorPhoto} />
       <BonusBeneficios />

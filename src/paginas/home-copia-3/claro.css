@@ -71,6 +71,26 @@
 }
 
 .home-copia-3-light #primeiro-valor {
-  --offer-section-surface: 150 55% 96%;
+  --offer-section-surface: 214 100% 97%;
   background-color: hsl(var(--offer-section-surface));
 }
+
+/* Locally copied home offer button; never changes the home presentation. */
+.home-copia-3-light .hc3-home-value-cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding-left: 10px;
+  padding-right: 10px;
+  font-size: 28px;
+  font-family: Arial, sans-serif;
+  font-weight: 900;
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+  white-space: nowrap;
+  color: white;
+  transition-property: background-color, transform, box-shadow;
+}
+.home-copia-3-light .hc3-home-value-cta [data-cta-label] { white-space: nowrap; }
+.home-copia-3-light .hc3-home-value-cta > svg { width: 22px; height: 22px; flex-shrink: 0; }
