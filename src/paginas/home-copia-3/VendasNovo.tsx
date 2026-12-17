@@ -37,7 +37,7 @@ import elisaTeaching from "@/versoes/homebackup/assets/elisa-teaching.jpg";
 import heroCover from "@/versoes/homebackup/assets/hero-video-cover-home.jpg";
 const homeVideoThumb = "/images/capa-primeiro-video-aprender.jpg";
 import certificado from "@/versoes/homebackup/assets/certificado-exemplo.png";
-import colecaoGuiasAsset from "@/assets/agora-colecao-guias-praticos.png.asset.json";
+import colecaoGuiasAsset from "@/assets/agora-guias-praticos-novo.png.asset.json";
 const aulaGratisThumb = "/images/capa-segunda-aula.jpg";
 import freeClassThumb from "@/versoes/homebackup/assets/aprenda-comigo-thumb.jpg";
 import avatar1 from "@/versoes/homebackup/assets/testimonial-new-1.jpg";
@@ -478,7 +478,7 @@ const AulaDemonstrativa = () => {
       <div className="container mx-auto px-2 sm:px-4 max-w-2xl">
         <img
           src={colecaoGuiasAsset.url}
-          alt="Bônus Exclusivo do Curso: Coleção de Guias Práticos e Visuais — Material Digital com acesso online, passo a passo com imagens de Word, Excel, PowerPoint, E-mail e Internet, gratuito para alunos matriculados"
+          alt="Bônus Exclusivo do Curso: Coleção de Guias Práticos Visuais — guias ilustrados com o passo a passo de cada tarefa, material online digital para alunos matriculados"
           className="w-full h-auto block rounded-xl md:rounded-2xl shadow-lg"
           loading="lazy"
           decoding="async"
