@@ -4,7 +4,7 @@
 - Inline the home-only early HTML and shared scoped top stylesheet through Vite; reveal React only when the home mounts and preserve scroll and early video clicks, so lazy loading never replaces the top with a blank screen.
 - Keep `/home-copia-2` and `/agora` on their own independent copied sales modules so future edits never change the current home or earlier backups; `/home-copia-3` redirects to `/agora`.
 - Keep the programs row in /informa local to that page so copying its presentation never links edits to /icone-2 or /info.
-- The home `/` is the `/08-07` page module (`src/paginas/versao-08-07/`); the previous home lives at `/home-anterior`. Keep `/informa`, `/informatica`, and `/prof-elisa` on independent copied presentations from the `/agora` module (`src/paginas/home-copia-3/`, light theme), with distinct page-root stylesheet scopes, so future edits never alter sibling or historical pages.
+- Keep `/informa`, `/informatica`, and `/prof-elisa` on independent copied presentations from the `/agora` module (`src/paginas/home-copia-3/`, light theme), with distinct page-root stylesheet scopes, so future edits never alter sibling or historical pages.
 - Keep experimental sales pages in independently routed page modules so comparing a new funnel never changes existing or historical pages.
 - Keep the independence sales experience and its outcome selector in its own page folder, with theme tokens scoped to the page root, so interaction and design changes remain isolated.
 - Keep /informa3 in its own copied page modules and scope its stylesheet to its page root so future edits do not affect earlier copies.
@@ -21,7 +21,7 @@
 
 - Keep `/versao-07-07` on its own copied presentation from the v0607 archive, not the repurposed `/versao-06-07` route, so historical restoration does not change existing pages.
 - Keep `/versao-28-10` on its own copied presentation from the home snapshot at the end of October 28, 2026, so edits to the restoration never change the home or other archive routes.
-- Keep `/versao-08-07` and `/08-07` on the copied page module that also serves `/`; pass the opt-in `artHero` variant only to `/08-07`, so its recreated art fold never changes the default home or historical presentation.
+- Keep `/versao-08-07` and `/08-07` on their copied historical page module; pass the opt-in `artHero` variant only to `/08-07`, so its recreated art fold never changes the default home or historical presentation.
 - Keep the home-derived instructor presentation in `/08-07` locally copied and styled within its page scope, so future edits never affect the home.
 - Keep home-derived floating purchase and WhatsApp controls locally copied in `/08-07`, preserving tracking helpers and scoped styling so later edits remain isolated.
 - Keep `/versao-17-07` on its own copied presentation and supporting presentation components from the July archive (no saves between July 6 and July 26), so edits never alter the home or sibling archives.
@@ -34,5 +34,6 @@
 
 - Keep `/versao-05-07` on the isolated end-of-day July 5 snapshot (commit 6ead7fe5), with local presentation dependencies and root-scoped historical styles; reuse only byte-identical archived media so other routes never change.
 
-- Keep `/` and `/06` on the exact July 6 snapshot module (commit 13893ff6, restored at 70329375) with local dependencies and root-scoped styles; do not carry later presentation edits into it. The previous art home lives at `/home-arte`.
-- The home's instant first paint is a screenshot (`public/images/home06-original-instante-*.jpg`) inlined via Vite from the July 6 module's `initial-home.html`; retake the screenshots whenever its first screen changes.
+- Keep `/06` on the July 6 snapshot module with local dependencies and root-scoped styles so home changes never alter the archive.
+- Keep `/` on its independent copy of `/agora` under `src/paginas/home-agora/`, with `home-agora` / `ha-` style scopes and `HomeAgora` page, so future edits never change `/agora` or historical pages.
+- The home's instant first paint uses `public/images/home-agora-instant-*.jpg` inlined through Vite from `src/paginas/home-agora/initial-home.html`, with the local mount handoff; retake the screenshots whenever its first screen changes to avoid flashing an older home.
