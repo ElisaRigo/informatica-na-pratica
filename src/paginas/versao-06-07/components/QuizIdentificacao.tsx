@@ -5,7 +5,6 @@ import {
 } from "lucide-react";
 import elisa from "@/versoes/v0607/assets/elisa-photo.jpg";
 import { openHotmartCheckout } from "../lib/checkoutTracking";
-import { LargeCTA } from "./LargeCTA";
 
 type Profile = "trabalho" | "pessoal";
 
@@ -192,12 +191,12 @@ export const QuizIdentificacao = () => {
                 </ul>
               </div>
 
-              <LargeCTA
+              <button
                 onClick={() => openHotmartCheckout()}
                 className="w-full bg-[#25D366] hover:bg-[#20BD5A] text-white font-black text-base md:text-lg py-4 md:py-5 rounded-xl shadow-lg transition-all hover:shadow-xl active:scale-[0.99]"
               >
-                <span data-cta-label>{result.cta}</span>
-              </LargeCTA>
+                {result.cta}
+              </button>
 
               <p className="text-center text-slate-500 text-xs md:text-sm mt-3 flex items-center justify-center gap-1.5">
                 <ShieldCheck className="w-3.5 h-3.5" /> Garantia de 7 dias · Acesso vitalício

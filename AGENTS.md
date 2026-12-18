@@ -34,7 +34,5 @@
 
 - Keep `/versao-05-07` on the isolated end-of-day July 5 snapshot (commit 6ead7fe5), with local presentation dependencies and root-scoped historical styles; reuse only byte-identical archived media so other routes never change.
 
-- Keep `/06` on its own July 6 snapshot module (commit 13893ff6) with local dependencies and root-scoped styles; requested edits stay local so sibling archives never change.
-- Fit `/06` purchase labels to the actual button width with ResizeObserver, accounting for icons and loaded fonts, so larger text stays on one line without changing purchase actions.
-
-- The home `/` renders the `/06` module (`src/paginas/versao-06-07/`); the previous art home lives at `/home-arte`. Its instant first paint is a screenshot (`public/images/home06-instante-*.jpg`) inlined via Vite from that folder's `initial-home.html`; retake the screenshots whenever the /06 first screen changes.
+- Keep `/` and `/06` on the exact July 6 snapshot module (commit 13893ff6, restored at 70329375) with local dependencies and root-scoped styles; do not carry later presentation edits into it. The previous art home lives at `/home-arte`.
+- The home's instant first paint is a screenshot (`public/images/home06-original-instante-*.jpg`) inlined via Vite from the July 6 module's `initial-home.html`; retake the screenshots whenever its first screen changes.
