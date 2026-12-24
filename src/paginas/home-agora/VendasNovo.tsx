@@ -231,6 +231,7 @@ const HeroOffer = () => (
       <p className="ha-hero-installments">ou <b>12x de R$ 30,72</b> no cartão</p>
     </div>
     <button type="button" className="ha-hero-cta" onClick={openCheckout}><Monitor aria-hidden="true" /> Quero começar agora!</button>
+    <p className="ha-hero-reassurance">Experimente por 7 dias sem risco • Acesso na hora</p>
   </div>
 );
 
@@ -309,7 +310,7 @@ const Hero = ({ videoThumb = homeVideoThumb, centerPlay = false, headline, hideP
           </div>
 
           <p className="ha-hero-support mx-auto mb-4 max-w-3xl text-xl font-medium leading-relaxed text-primary-foreground md:text-2xl">
-            Crie documentos e planilhas, organize arquivos, envie e-mails, sem depender de ninguém!
+            Crie documentos, planilhas e e-mails sem depender de ninguém!
           </p>
 
 
