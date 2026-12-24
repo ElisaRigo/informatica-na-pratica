@@ -7,10 +7,10 @@ html[data-initial-home] #root { display: none; }
 #initial-home { position: relative; max-width: 1280px; margin: auto; }
 #initial-home button { position: absolute; z-index: 1; background: transparent; border: 0; cursor: pointer; }
 @media (max-width: 767px) {
-#initial-home .ha-early-offer { left: 4.0816%; top: 92.4892%; width: 91.8367%; height: 7.2371%; }
-#initial-home .ha-early-video { left: 0%; top: 33.4534%; width: 100%; height: 33.009%; }
+#initial-home .ha-early-offer { left: 4.0816%; top: 88.2791%; width: 91.8367%; height: 6.5329%; }
+#initial-home .ha-early-video { left: 0%; top: 30.1985%; width: 100%; height: 29.7973%; }
 }
 @media (min-width: 768px) {
-#initial-home .ha-early-offer { left: 25.7812%; top: 51.2083%; width: 48.4375%; height: 3.0217%; }
+#initial-home .ha-early-offer { left: 25.7812%; top: 52.1753%; width: 48.4375%; height: 3.0217%; }
 #initial-home .ha-early-video { left: 21.9531%; top: 16.5556%; width: 56.0938%; height: 22.4375%; }
 }

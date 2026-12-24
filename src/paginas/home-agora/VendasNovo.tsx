@@ -221,7 +221,7 @@ export const Header = ({ light = false, logo }: { light?: boolean; logo?: string
 
 const HeroOffer = () => (
   <div className="ha-hero-offer" data-testid="hero-offer">
-    <h2 className="ha-hero-offer-title">Comece hoje, no seu ritmo</h2>
+    <h2 className="ha-hero-offer-title"><Monitor aria-hidden="true" /> Curso completo de informática</h2>
     <div className="ha-hero-seals">
       <span><ShieldCheck aria-hidden="true" /> Garantia 7 dias</span>
       <span><MessageCircle aria-hidden="true" /> Suporte</span>
