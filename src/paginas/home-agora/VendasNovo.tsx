@@ -210,7 +210,7 @@ const SocialProofRow = () => (
 export const Header = ({ light = false, logo }: { light?: boolean; logo?: string }) => (
   <header className="ha-compact-header">
     <div className="ha-header-row">
-      {logo && <img src={logo} alt="Informática na Prática" className="ha-header-logo" />}
+      {logo && <div className="ha-logo-frame"><img src={logo} alt="Informática na Prática" className="ha-header-logo" /></div>}
       <div className="ha-header-text">
         <p>Curso de <span>Informática</span></p>
         <p>100% ONLINE - DO ZERO - SIMPLES E FÁCIL</p>
