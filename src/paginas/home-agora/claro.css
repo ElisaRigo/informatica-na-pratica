@@ -98,7 +98,7 @@
 /* Compact first fold, isolated to the home. */
 .home-agora-light { --ha-heading-font: "Noto Sans", system-ui, -apple-system, sans-serif; }
 .home-agora-light .ha-header-text,
-.home-agora-light .ha-hero-headline { font-family: var(--ha-heading-font); }
+.home-agora-light .ha-compact-hero { font-family: var(--ha-heading-font); }
 .home-agora-light .ha-hero-headline { font-weight: 900; }
 .home-agora-light .ha-header-row { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 8px; max-width: 900px; margin: auto; }
 .home-agora-light .ha-logo-frame { position: relative; isolation: isolate; flex-shrink: 0; padding: 4px; border: 1px solid #dbeafe; border-radius: 10px; background: #fff; box-shadow: 0 3px 10px #2563eb26; }
@@ -112,7 +112,7 @@
 .home-agora-light .ha-hero-seals { display: flex; align-items: stretch; justify-content: center; gap: clamp(4px, 1.5vw, 8px); font-size: clamp(10.5px, 3.25vw, 16px); font-weight: 800; line-height: 1.2; color: #1e40af; white-space: nowrap; }
 .home-agora-light .ha-hero-seals span { flex: 1 1 auto; display: inline-flex; flex-direction: row; justify-content: center; align-items: center; gap: clamp(3px, 1vw, 6px); padding: 8px clamp(4px, 1.5vw, 10px); border: 1px solid #bfdbfe; border-radius: 9px; background: #eff6ff; white-space: nowrap; }
 .home-agora-light .ha-hero-seals svg { width: clamp(13px, 3.8vw, 19px); height: clamp(13px, 3.8vw, 19px); flex-shrink: 0; color: #2563eb; }
-.home-agora-light .ha-hero-price { margin: 6px 0; font-family: Arial, sans-serif; font-size: clamp(14px, 3.8vw, 20px); line-height: 1.15; white-space: nowrap; color: #475569; }
+.home-agora-light .ha-hero-price { margin: 6px 0; font-size: clamp(14px, 3.8vw, 20px); line-height: 1.15; white-space: nowrap; color: #475569; }
 .home-agora-light .ha-hero-price > p:first-child { display: flex; justify-content: center; align-items: baseline; gap: 5px; }
 .home-agora-light .ha-hero-price strong { color: #15803d; font-size: clamp(24px, 6.6vw, 34px); font-weight: 900; letter-spacing: -.03em; }
 .home-agora-light .ha-hero-installments { margin-top: 4px; font-size: clamp(13px, 3.7vw, 18px); }
