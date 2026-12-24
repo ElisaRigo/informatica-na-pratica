@@ -96,7 +96,7 @@
 .home-agora-light .ha-home-value-cta > svg { width: 22px; height: 22px; flex-shrink: 0; }
 
 /* Compact first fold, isolated to the home. */
-.home-agora-light { --ha-heading-font: system-ui, -apple-system, sans-serif; }
+.home-agora-light { --ha-heading-font: "Noto Sans", system-ui, -apple-system, sans-serif; }
 .home-agora-light .ha-header-text,
 .home-agora-light .ha-hero-headline { font-family: var(--ha-heading-font); }
 .home-agora-light .ha-hero-headline { font-weight: 900; }
@@ -109,9 +109,9 @@
 .home-agora-light .ha-header-text p:first-child span { color: #2563eb; }
 .home-agora-light .ha-header-text p:last-child { font-size: clamp(8px, 2.5vw, 16px); margin-top: 4px; font-weight: 700; white-space: nowrap; }
 .home-agora-light .ha-hero-offer { max-width: 620px; margin: 8px auto 0; }
-.home-agora-light .ha-hero-seals { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; font-size: clamp(12px, 3.55vw, 18px); font-weight: 800; line-height: 1.2; color: #1e40af; white-space: nowrap; }
-.home-agora-light .ha-hero-seals span { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 6px; padding: 9px 2px; border: 1px solid #bfdbfe; border-radius: 9px; background: #eff6ff; }
-.home-agora-light .ha-hero-seals svg { width: clamp(28px, 8vw, 36px); height: clamp(28px, 8vw, 36px); flex-shrink: 0; color: #2563eb; }
+.home-agora-light .ha-hero-seals { display: flex; align-items: stretch; justify-content: center; gap: clamp(4px, 1.5vw, 8px); font-size: clamp(10.5px, 3.25vw, 16px); font-weight: 800; line-height: 1.2; color: #1e40af; white-space: nowrap; }
+.home-agora-light .ha-hero-seals span { flex: 1 1 auto; display: inline-flex; flex-direction: row; justify-content: center; align-items: center; gap: clamp(3px, 1vw, 6px); padding: 8px clamp(4px, 1.5vw, 10px); border: 1px solid #bfdbfe; border-radius: 9px; background: #eff6ff; white-space: nowrap; }
+.home-agora-light .ha-hero-seals svg { width: clamp(13px, 3.8vw, 19px); height: clamp(13px, 3.8vw, 19px); flex-shrink: 0; color: #2563eb; }
 .home-agora-light .ha-hero-price { margin: 6px 0; font-family: Arial, sans-serif; font-size: clamp(14px, 3.8vw, 20px); line-height: 1.15; white-space: nowrap; color: #475569; }
 .home-agora-light .ha-hero-price > p:first-child { display: flex; justify-content: center; align-items: baseline; gap: 5px; }
 .home-agora-light .ha-hero-price strong { color: #15803d; font-size: clamp(24px, 6.6vw, 34px); font-weight: 900; letter-spacing: -.03em; }
