@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from "react";
+import { LockKeyhole, ShieldCheck, Infinity as InfinityIcon } from "lucide-react";
 import { Dialog, DialogContent, DialogTitle, DialogDescription } from "@/components/ui/dialog";
 import { HOME_DISCOUNT_EVENT, acceptDiscount } from "./discountCheckout";
 import "./discount-popup.css";
@@ -46,7 +47,11 @@ export function DiscountPopup() {
           <p className="ha-discount-included">Curso completo + suporte + acesso vitalício</p>
           <p className="ha-discount-signature">Com carinho, Profª Elisa 💙</p>
           <button type="button" className="ha-discount-accept" onClick={acceptDiscount}>QUERO APROVEITAR MEU PRESENTE</button>
-          <p className="ha-discount-secure">🔒 Compra segura • 7 dias de garantia</p>
+          <div className="ha-discount-trust" aria-label="Segurança e benefícios da oferta">
+            <span><LockKeyhole aria-hidden="true" /><span>Compra <br />segura</span></span>
+            <span><ShieldCheck aria-hidden="true" /><span>Garantia <br />de 7 dias</span></span>
+            <span><InfinityIcon aria-hidden="true" /><span>Acesso <br />vitalício</span></span>
+          </div>
         </div>
       </DialogContent>
     </Dialog>
