@@ -310,7 +310,7 @@ const Hero = ({ videoThumb = homeVideoThumb, centerPlay = false, headline, hideP
           </div>
 
           <p className="ha-hero-support mx-auto mb-4 max-w-3xl text-xl font-medium leading-relaxed text-primary-foreground md:text-2xl">
-            Crie documentos, planilhas e e-mails sem depender de ninguém!
+            Crie documentos e planilhas, organize arquivos, envie e-mails, sem depender <span className="whitespace-nowrap">de ninguém!</span>
           </p>
 
 
