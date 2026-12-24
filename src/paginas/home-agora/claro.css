@@ -96,6 +96,10 @@
 .home-agora-light .ha-home-value-cta > svg { width: 22px; height: 22px; flex-shrink: 0; }
 
 /* Compact first fold, isolated to the home. */
+.home-agora-light { --ha-heading-font: system-ui, -apple-system, sans-serif; }
+.home-agora-light .ha-header-text,
+.home-agora-light .ha-hero-headline { font-family: var(--ha-heading-font); }
+.home-agora-light .ha-hero-headline { font-weight: 900; }
 .home-agora-light .ha-header-row { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 8px; max-width: 900px; margin: auto; }
 .home-agora-light .ha-logo-frame { position: relative; isolation: isolate; flex-shrink: 0; padding: 4px; border: 1px solid #dbeafe; border-radius: 10px; background: #fff; box-shadow: 0 3px 10px #2563eb26; }
 .home-agora-light .ha-logo-frame::before { content: ""; position: absolute; inset: -8px; z-index: -1; background: linear-gradient(90deg, #2563eb66, #06b6d44d, #2563eb66); border-radius: 16px; filter: blur(12px); opacity: .6; }
