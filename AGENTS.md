@@ -36,4 +36,6 @@
 
 - Keep `/06` on the July 6 snapshot module with local dependencies and root-scoped styles so home changes never alter the archive.
 - Keep `/` on its independent copy of `/agora` under `src/paginas/home-agora/`, with `home-agora` / `ha-` style scopes and `HomeAgora` page, so future edits never change `/agora` or historical pages.
-- The home's instant first paint uses `public/images/home-agora-instant-*.jpg` inlined through Vite from `src/paginas/home-agora/initial-home.html`, with the local mount handoff; retake the screenshots whenever its first screen changes to avoid flashing an older home.
+- The home's instant first paint uses versioned local first-fold screenshots inlined through Vite from `src/paginas/home-agora/initial-home.html`, with the local mount handoff; retake the screenshots whenever its first screen changes to avoid flashing an older home.
+
+- Keep the home discount flow local to `home-agora`: all purchase controls request its dialog, and only accepting the gift emits checkout-start events with the actual discounted amount; historical helpers remain unchanged.

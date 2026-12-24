@@ -1,0 +1,53 @@
+import { useEffect, useRef, useState } from "react";
+import { Dialog, DialogContent, DialogTitle, DialogDescription } from "@/components/ui/dialog";
+import { HOME_DISCOUNT_EVENT, acceptDiscount } from "./discountCheckout";
+import "./discount-popup.css";
+
+export function DiscountPopup() {
+  const [open, setOpen] = useState(false);
+  const ownsHistory = useRef(false);
+  const trigger = useRef<HTMLElement | null>(null);
+  useEffect(() => {
+    const show = () => {
+      if (ownsHistory.current) return;
+      trigger.current = document.activeElement as HTMLElement;
+      window.history.pushState({ ...window.history.state, homeDiscount: true }, "");
+      ownsHistory.current = true;
+      setOpen(true);
+    };
+    const back = () => { ownsHistory.current = false; setOpen(false); };
+    window.addEventListener(HOME_DISCOUNT_EVENT, show);
+    window.addEventListener("popstate", back);
+    return () => {
+      window.removeEventListener(HOME_DISCOUNT_EVENT, show);
+      window.removeEventListener("popstate", back);
+    };
+  }, []);
+  const close = () => {
+    setOpen(false);
+    if (ownsHistory.current) { ownsHistory.current = false; window.history.back(); }
+  };
+  return (
+    <Dialog open={open} onOpenChange={(value) => !value && close()}>
+      <DialogContent className="ha-discount-popup" onOpenAutoFocus={(event) => event.preventDefault()} onCloseAutoFocus={(event) => { event.preventDefault(); trigger.current?.focus({ preventScroll: true }); }}>
+        <div className="ha-discount-banner">ESPECIAL DE NATAL</div>
+        <div className="ha-discount-body">
+          <div className="ha-discount-title"><span aria-hidden="true">🎁</span><DialogTitle>Tenho um presente<br />para você!</DialogTitle></div>
+          <DialogDescription className="ha-discount-intro">Quero ajudar você a realizar o sonho de aprender informática e começar 2027 com mais confiança e independência!</DialogDescription>
+          <div className="ha-discount-card">
+            <p className="ha-discount-ribbon">Você ganhou R$ 100 de desconto!</p>
+            <div className="ha-discount-price">
+              <p>De <s>R$ 297,00</s> por apenas</p>
+              <strong>R$ 197,00</strong>
+              <p className="ha-discount-limited">Condição por tempo limitado</p>
+            </div>
+          </div>
+          <p className="ha-discount-included">Curso completo + suporte + acesso vitalício</p>
+          <p className="ha-discount-signature">Com carinho, Profª Elisa 💙</p>
+          <button type="button" className="ha-discount-accept" onClick={acceptDiscount}>QUERO APROVEITAR MEU PRESENTE</button>
+          <p className="ha-discount-secure">🔒 Compra segura • 7 dias de garantia</p>
+        </div>
+      </DialogContent>
+    </Dialog>
+  );
+}

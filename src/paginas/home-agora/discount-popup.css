@@ -1,0 +1,40 @@
+.ha-discount-popup {
+  display: block; width: calc(100% - 24px); max-width: 520px; max-height: calc(100dvh - 24px);
+  overflow-y: auto; padding: 0; gap: 0; border: 1px solid #dce6ed; border-radius: 22px;
+  background: #edf7ff; color: #171717; font-family: Arial, sans-serif;
+}
+.ha-discount-popup > button:last-child { top: 9px; right: 9px; color: white; }
+.ha-discount-popup > button:last-child svg { color: white; }
+.ha-discount-banner { padding: 22px 35px; text-align: center; color: white; background: linear-gradient(#e3a9ae, #b71f2b 62%); font-size: 25px; font-weight: 700; }
+.ha-discount-body { padding: 22px 18px 18px; text-align: center; }
+.ha-discount-title { display: flex; align-items: center; justify-content: center; gap: 15px; }
+.ha-discount-title > span { font-size: 68px; line-height: 1; }
+.ha-discount-title h2 { font-size: 32px; font-weight: 700; line-height: 1.25; letter-spacing: 0; }
+.ha-discount-intro { margin: 22px auto 16px; font-size: 19px; line-height: 1.4; color: #303030; }
+.ha-discount-card { background: white; border: 1px solid #d6e3ed; border-radius: 18px; padding: 16px; }
+.ha-discount-ribbon { padding: 14px 5px; border-radius: 12px; background: #ffeaa0; color: #775812; font-size: 22px; font-weight: 700; }
+.ha-discount-price { margin-top: 12px; padding-top: 12px; border-top: 1px solid #d6dfe7; }
+.ha-discount-price > p { font-size: 19px; color: #7a8798; }
+.ha-discount-price > strong { display: block; margin: 6px 0; font-size: 64px; font-weight: 700; line-height: 1.1; color: #14843e; }
+.ha-discount-price > .ha-discount-limited { color: #c7444d; font-size: 17px; }
+.ha-discount-included { margin: 15px 0; font-size: 18px; color: #5d6c7c; }
+.ha-discount-signature { margin: 16px 0; font-size: 20px; font-style: italic; color: #2c6daa; }
+.ha-discount-accept { width: 100%; border-radius: 16px; padding: 20px 8px; background: #137d32; color: white; font-size: 19px; font-weight: 700; line-height: 1.2; }
+.ha-discount-accept:hover { background: #0e6527; }
+.ha-discount-secure { margin-top: 14px; font-size: 18px; color: #6e777b; }
+@media (max-width: 480px) {
+  .ha-discount-banner { padding: 17px 32px; font-size: 20px; }
+  .ha-discount-body { padding: 17px 12px 14px; }
+  .ha-discount-title { gap: 10px; }
+  .ha-discount-title > span { font-size: 53px; }
+  .ha-discount-title h2 { font-size: 26px; }
+  .ha-discount-intro { margin: 16px 0 12px; font-size: 16px; }
+  .ha-discount-card { padding: 12px; }
+  .ha-discount-ribbon { font-size: 18px; padding: 12px 4px; }
+  .ha-discount-price > p { font-size: 16px; }
+  .ha-discount-price > strong { font-size: 52px; }
+  .ha-discount-price > .ha-discount-limited { font-size: 15px; }
+  .ha-discount-included, .ha-discount-secure { font-size: 15px; }
+  .ha-discount-signature { font-size: 18px; margin: 13px 0; }
+  .ha-discount-accept { font-size: min(4.25vw, 17px); padding: 17px 6px; }
+}

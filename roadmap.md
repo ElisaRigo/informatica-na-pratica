@@ -1,4 +1,5 @@
-# Conteúdo de /agora na home
-- [x] Copiar a página completa para a home em apresentação independente.
-- [x] Atualizar a abertura instantânea sem exibir a versão antiga.
-- [ ] Conferir home, /agora e /06 no celular e no computador, com capa e vídeo.
+# Ajustes da home
+- [ ] Compactar cabeçalho e primeira tela, mantendo textos, com mini oferta em duas linhas e botão proporcional.
+- [ ] Abrir o pop-up fiel ao anexo em todos os botões de compra e encaminhar à oferta de R$ 197.
+- [ ] Mostrar botão fixo desde a primeira tela sem cobrir a mini oferta.
+- [ ] Atualizar abertura instantânea e testar celular, computador, compra e páginas independentes.

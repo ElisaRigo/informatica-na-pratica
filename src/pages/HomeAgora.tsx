@@ -18,7 +18,7 @@ const HomeAgora = () => {
         hideWhatsFloat
         hidePrograms
         headline={
-          <h1 className="mx-auto mb-4 w-full text-center font-black leading-tight text-slate-900">
+          <h1 className="ha-hero-headline mx-auto mb-4 w-full text-center font-black leading-tight text-slate-900">
             <span className="block whitespace-nowrap leading-none [font-size:calc((100vw_-_32px)/8)] md:[font-size:min(calc((100vw_-_32px)/7),5.5rem)]">Aprenda a usar o</span>
             <span className="relative mt-1 block w-full leading-none">
               <span className="relative z-10 whitespace-nowrap text-[46px] font-black leading-none min-[375px]:text-[54px] sm:text-[80px] md:[font-size:min(calc((100vw_-_32px)/7),9rem)]">

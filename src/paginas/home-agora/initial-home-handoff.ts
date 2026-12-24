@@ -6,5 +6,9 @@ export function finishInitialHome() {
   const scrollY = window.scrollY;
   document.documentElement.removeAttribute("data-initial-home");
   initialHome.remove();
+  if ((window as Window & { __homeEarlyDiscount?: boolean }).__homeEarlyDiscount) {
+    delete (window as Window & { __homeEarlyDiscount?: boolean }).__homeEarlyDiscount;
+    window.setTimeout(() => window.dispatchEvent(new Event("home-agora:discount")), 0);
+  }
   window.scrollTo({ left: scrollX, top: scrollY, behavior: "instant" });
 }

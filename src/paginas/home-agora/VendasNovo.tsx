@@ -58,12 +58,13 @@ import fbAvatar6 from "@/versoes/homebackup/assets/avatar-6.jpg";
 import fbAvatar7 from "@/versoes/homebackup/assets/avatar-7.jpg";
 import fbAvatar8 from "@/versoes/homebackup/assets/avatar-8.jpg";
 
-import { openHotmartCheckout } from "@/versoes/homebackup/lib/checkoutTracking";
+import { requestDiscount as openCheckout } from "./discountCheckout";
+import { DiscountPopup } from "./DiscountPopup";
 import { HeroBonuses } from "@/versoes/homebackup/components/aprender/HeroBonuses";
 import { Button } from "@/components/ui/button";
 import { LargeCTA } from "./LargeCTA";
 
-const openCheckout = () => openHotmartCheckout();
+
 
 const scrollToValue = () => {
   const el = document.getElementById("primeiro-valor");
@@ -78,7 +79,7 @@ const CTA = ({ children = "Quero aprender informática agora", size = "lg", subt
   if (minimal) size = "xl";
   return (
   <button
-    onClick={action === "value" ? scrollToValue : openCheckout}
+    onClick={openCheckout}
     className={`group inline-flex items-center justify-center gap-2 md:gap-1.5 bg-green-600 hover:bg-green-700 active:scale-[.99] text-white font-extrabold rounded-2xl shadow-lg shadow-green-600/20 transition-all whitespace-normal w-full ${
       minimal && singleLine ? "text-[18px] min-[360px]:text-[20px] min-[390px]:text-[22px] md:text-3xl leading-[1.15] px-2 py-4 md:px-4 md:py-6 !whitespace-nowrap" : size === "xl" ? "[font-size:min(6.6vw,28px)] md:text-3xl leading-[1.15] px-4 py-4 md:px-10 md:py-6" : size === "lg" ? "text-base md:text-xl px-5 py-4 md:px-10 md:py-5" : "text-sm md:text-lg px-4 py-3 md:px-6 md:py-3"
     } ${subtle ? "bg-green-600/95" : ""}`}
@@ -206,34 +207,34 @@ const SocialProofRow = () => (
 
 // ───────────────────────── Header ─────────────────────────
 export const Header = ({ light = false, logo }: { light?: boolean; logo?: string }) => (
-  <header className={light ? "border-b border-slate-200 bg-white py-2" : "border-b border-white/10 bg-slate-900/95 backdrop-blur-md py-2"}>
-    <div className={`container mx-auto flex items-center justify-center gap-2 px-3 md:gap-4 md:px-4 ${logo ? "flex-col" : ""}`}>
-      {logo && (
-        <div className="relative group shrink-0">
-          <div className="absolute -inset-3 bg-gradient-to-r from-primary/40 via-accent/30 to-primary/40 rounded-2xl blur-xl opacity-60 group-hover:opacity-80 transition-opacity duration-500" />
-          <div className="relative bg-white/10 backdrop-blur-sm rounded-xl p-2.5 md:p-4 border border-white/20 shadow-lg">
-            <img src={logo} alt="Informática na Prática" className="h-16 md:h-24 lg:h-28 drop-shadow-lg" />
-          </div>
-        </div>
-      )}
-      <p className="leading-none text-center">
-        <span className={`block whitespace-nowrap text-[8.8vw] font-black tracking-tight sm:text-3xl md:text-5xl ${light ? "text-slate-900" : "text-white"}`}>
-          Curso de{"\u00a0"}
-          <span className={`bg-gradient-to-r bg-clip-text text-transparent ${light ? "from-blue-600 via-cyan-500 to-blue-600" : "from-sky-300 via-cyan-300 to-sky-400"}`}>Informática</span>
-        </span>
-        <span className={`mt-1.5 block whitespace-nowrap text-[3vw] font-bold uppercase tracking-[0.14em] sm:text-xs md:text-sm ${light ? "text-slate-700" : "text-slate-400"}`}>
-          {"\u00a0 100% ONLINE - DO ZERO - SIMPLES E FÁCIL"}
-        </span>
-      </p>
+  <header className="ha-compact-header">
+    <div className="ha-header-row">
+      {logo && <img src={logo} alt="Informática na Prática" className="ha-header-logo" />}
+      <div className="ha-header-text">
+        <p>Curso de <span>Informática</span></p>
+        <p>100% ONLINE - DO ZERO - SIMPLES E FÁCIL</p>
+      </div>
     </div>
   </header>
 );
 
+const HeroOffer = () => (
+  <div className="ha-hero-offer" data-testid="hero-offer">
+    <div className="ha-hero-seals">
+      <span><ShieldCheck aria-hidden="true" /> Garantia 7 dias</span>
+      <span><MessageCircle aria-hidden="true" /> Suporte</span>
+      <span><InfinityIcon aria-hidden="true" /> Vitalício</span>
+    </div>
+    <p className="ha-hero-price">De <s>R$ 497</s> por <strong>R$ 297</strong> à vista ou <b>12x de R$ 30,72</b> no cartão</p>
+    <button type="button" className="ha-hero-cta" onClick={openCheckout}><Monitor aria-hidden="true" /> Quero começar agora!</button>
+  </div>
+);
+
 // ───────────────────────── Hero ─────────────────────────
 const Hero = ({ videoThumb = homeVideoThumb, centerPlay = false, headline, hidePrograms = false, showCourseSeals = false }: { videoThumb?: string; centerPlay?: boolean; headline?: ReactNode; hidePrograms?: boolean; showCourseSeals?: boolean }) => {
-  const [isPlaying, setIsPlaying] = useState(false);
+  const [isPlaying, setIsPlaying] = useState(() => Boolean((window as Window & { __homeEarlyVideo?: boolean }).__homeEarlyVideo));
   return (
-    <section className="relative bg-gradient-to-b from-blue-500/10 via-transparent to-transparent">
+    <section className="ha-compact-hero relative bg-gradient-to-b from-blue-500/10 via-transparent to-transparent">
 
       <div className="container mx-auto px-4 py-2 md:py-3">
         <div className="max-w-5xl mx-auto text-center">
@@ -255,7 +256,7 @@ const Hero = ({ videoThumb = homeVideoThumb, centerPlay = false, headline, hideP
 
           
           {/* Video */}
-          <div className="relative mt-5 max-w-5xl -mx-4 md:mx-auto md:mt-8 rounded-none md:rounded-2xl overflow-hidden shadow-2xl shadow-blue-900/10 border-0 md:border border-white/10 mb-3">
+          <div className="ha-hero-video relative mt-5 max-w-5xl -mx-4 md:mx-auto md:mt-8 rounded-none md:rounded-2xl overflow-hidden shadow-2xl shadow-blue-900/10 border-0 md:border border-white/10 mb-3">
             {!isPlaying ? (
               <div className="relative aspect-video">
                 <img
@@ -303,14 +304,12 @@ const Hero = ({ videoThumb = homeVideoThumb, centerPlay = false, headline, hideP
             )}
           </div>
 
-          <p className="mx-auto mb-4 max-w-3xl text-xl font-medium leading-relaxed text-primary-foreground md:text-2xl">
+          <p className="ha-hero-support mx-auto mb-4 max-w-3xl text-xl font-medium leading-relaxed text-primary-foreground md:text-2xl">
             Crie documentos e planilhas, organize arquivos, envie e-mails, sem depender de ninguém!
           </p>
 
 
-          <p className="text-xl md:text-2xl text-slate-300 max-w-3xl mx-auto mb-4">
-            {"\n"}
-          </p>
+          <HeroOffer />
 
 
         </div>
@@ -1497,7 +1496,7 @@ const Footer = () => (
 // ───────────────────────── Sticky Mobile CTA ─────────────────────────
 const StickyMobile = () => {
   return (
-    <div className="md:hidden fixed bottom-0 inset-x-0 z-30 border-t border-white/10 bg-slate-900/85 px-2 pb-3 pt-2 backdrop-blur-xl shadow-xl">
+    <div data-testid="home-fixed-cta" className="ha-fixed-bar fixed bottom-0 inset-x-0 z-30 border-t border-white/10 bg-slate-900/85 px-2 pb-3 pt-2 backdrop-blur-xl shadow-xl">
       <p className="mb-1.5 flex items-center justify-center gap-1.5 whitespace-nowrap text-center [font-size:min(3.9vw,15px)] font-bold text-white">
         <GraduationCap className="h-[1.1em] w-[1.1em] shrink-0 text-emerald-400" aria-hidden="true" />
         7 dias de garantia + Suporte da professora
@@ -1613,7 +1612,7 @@ const VendasNovo = ({ videoThumb, centerPlay, instructorPhoto, minimalCtas = fal
   }, []);
   return (
     <MinimalCtas.Provider value={minimalCtas}>
-    <div className="home-agora-light min-h-screen pb-20 md:pb-0">
+    <div className="home-agora-light min-h-screen pb-28">
       <Header light logo={headerLogo} />
       <Hero videoThumb={videoThumb} centerPlay={centerPlay} headline={headline} hidePrograms={hidePrograms} showCourseSeals={showCourseSeals} />
       <AulaDemonstrativa />
@@ -1632,6 +1631,7 @@ const VendasNovo = ({ videoThumb, centerPlay, instructorPhoto, minimalCtas = fal
       <FinalCTA />
       <Footer />
       <StickyMobile />
+      <DiscountPopup />
       {!hideWhatsFloat && <WhatsFloat />}
     </div>
     </MinimalCtas.Provider>
