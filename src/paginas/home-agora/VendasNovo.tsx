@@ -1,6 +1,7 @@
 import { PlayCircle as PqPlay, Infinity as PqInfinity, MessageCircle as PqChat, Award as PqAward, Gift as PqGift, Keyboard as PqKeys, FileText as PqFile, Mail as PqMail, TrendingUp as PqTrend } from "lucide-react";
 import "./claro.css";
 import { finishInitialHome } from "./initial-home-handoff";
+import { useGuidesCTA } from "./useGuidesCTA";
 import { useLayoutEffect, useEffect, useState, useRef, createContext, useContext } from "react";
 import type { ReactNode } from "react";
 import {
@@ -472,7 +473,7 @@ const AulaDemonstrativa = () => {
       </div>
     </section>
 
-    <section className="py-4 md:py-6 bg-transparent border-t border-white/10" aria-label="Bônus Exclusivo: Coleção de Guias Práticos e Visuais">
+    <section id="ha-guides" className="py-4 md:py-6 bg-transparent border-t border-white/10" aria-label="Bônus Exclusivo: Coleção de Guias Práticos e Visuais">
       <div className="container mx-auto px-2 sm:px-4 max-w-2xl">
         <img
           src={colecaoGuiasAsset.url}
@@ -1495,6 +1496,8 @@ const Footer = () => (
 
 // ───────────────────────── Sticky Mobile CTA ─────────────────────────
 const StickyMobile = () => {
+  const visible = useGuidesCTA();
+  if (!visible) return null;
   return (
     <div data-testid="home-fixed-cta" className="ha-fixed-bar fixed bottom-0 inset-x-0 z-30 border-t border-white/10 bg-slate-900/85 px-2 pb-3 pt-2 backdrop-blur-xl shadow-xl">
       <p className="mb-1.5 flex items-center justify-center gap-1.5 whitespace-nowrap text-center [font-size:min(3.9vw,15px)] font-bold text-white">

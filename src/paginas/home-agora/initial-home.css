@@ -8,11 +8,9 @@ html[data-initial-home] #root { display: none; }
 #initial-home button { position: absolute; z-index: 1; background: transparent; border: 0; cursor: pointer; }
 @media (max-width: 767px) {
 #initial-home .ha-early-offer { left: 4.0816%; top: 78.0548%; width: 91.8367%; height: 7.2371%; }
-#initial-home .ha-early-fixed { left: 2.0408%; top: 91.7057%; width: 95.9184%; height: 7.2464%; }
 #initial-home .ha-early-video { left: 4.0816%; top: 28.6396%; width: 91.8367%; height: 30.3144%; }
 }
 @media (min-width: 768px) {
 #initial-home .ha-early-offer { left: 25.7812%; top: 45.9436%; width: 48.4375%; height: 3.0217%; }
-#initial-home .ha-early-fixed { left: 25.625%; top: 96.5833%; width: 48.75%; height: 3.0278%; }
 #initial-home .ha-early-video { left: 21.9531%; top: 14.5278%; width: 56.0938%; height: 22.4375%; }
 }
