@@ -107,7 +107,7 @@
 .home-agora-light .ha-header-text { min-width: 0; text-align: left; }
 .home-agora-light .ha-header-text p:first-child { font-size: clamp(18px, 6.2vw, 42px); line-height: 1.15; font-weight: 900; white-space: nowrap; }
 .home-agora-light .ha-header-text p:first-child span { color: #2563eb; }
-.home-agora-light .ha-header-text p:last-child { font-size: clamp(8px, 2.5vw, 16px); margin-top: 4px; font-weight: 700; white-space: nowrap; }
+.home-agora-light .ha-header-text p:last-child { font-size: clamp(9.4px, 3.245vw, 22px); margin-top: 4px; font-weight: 700; white-space: nowrap; }
 .home-agora-light .ha-hero-offer { max-width: 620px; margin: 8px auto 0; }
 .home-agora-light .ha-hero-seals { display: flex; align-items: stretch; justify-content: center; gap: clamp(4px, 1.5vw, 8px); font-size: clamp(10.5px, 3.25vw, 16px); font-weight: 800; line-height: 1.2; color: #1e40af; white-space: nowrap; }
 .home-agora-light .ha-hero-seals span { flex: 1 1 auto; display: inline-flex; flex-direction: row; justify-content: center; align-items: center; gap: clamp(3px, 1vw, 6px); padding: 8px clamp(4px, 1.5vw, 10px); border: 1px solid #bfdbfe; border-radius: 9px; background: #eff6ff; white-space: nowrap; }
