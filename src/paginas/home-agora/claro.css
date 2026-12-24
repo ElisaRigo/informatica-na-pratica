@@ -108,8 +108,10 @@
 .home-agora-light .ha-hero-seals { display: flex; justify-content: center; align-items: center; gap: 8px; font-size: clamp(11px, 3.1vw, 15px); font-weight: 700; white-space: nowrap; }
 .home-agora-light .ha-hero-seals span { display: flex; align-items: center; gap: 3px; }
 .home-agora-light .ha-hero-seals svg { width: 1.15em; height: 1.15em; color: #2563eb; }
-.home-agora-light .ha-hero-price { margin: 7px -8px; font-family: Arial, sans-serif; font-size: clamp(10px, 3.15vw, 19px); line-height: 1.3; white-space: nowrap; color: #475569; }
-.home-agora-light .ha-hero-price strong { color: #15803d; font-size: 1.3em; font-weight: 900; }
+.home-agora-light .ha-hero-price { margin: 6px 0; font-family: Arial, sans-serif; font-size: clamp(14px, 3.8vw, 20px); line-height: 1.15; white-space: nowrap; color: #475569; }
+.home-agora-light .ha-hero-price > p:first-child { display: flex; justify-content: center; align-items: baseline; gap: 5px; }
+.home-agora-light .ha-hero-price strong { color: #15803d; font-size: clamp(24px, 6.6vw, 34px); font-weight: 900; letter-spacing: -.03em; }
+.home-agora-light .ha-hero-installments { margin-top: 2px; font-size: clamp(13px, 3.7vw, 18px); }
 .home-agora-light .ha-hero-price b { color: #1e293b; }
 .home-agora-light .ha-hero-cta { width: 100%; display: flex; justify-content: center; align-items: center; gap: 7px; background: #25d366; color: #fff; border-radius: 12px; padding: 11px 8px; font-size: clamp(21px, 5.6vw, 27px); font-weight: 800; line-height: 1.2; box-shadow: 0 3px 0 #128c41; }
 .home-agora-light .ha-hero-cta svg { width: 23px; height: 23px; }
