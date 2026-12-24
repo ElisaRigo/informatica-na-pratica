@@ -5,7 +5,7 @@
 }
 .ha-discount-popup > button:last-child { top: 9px; right: 9px; color: white; }
 .ha-discount-popup > button:last-child svg { color: white; }
-.ha-discount-banner { padding: 22px 35px; text-align: center; color: white; background: linear-gradient(#e3a9ae, #b71f2b 62%); font-size: 25px; font-weight: 700; }
+.ha-discount-banner { padding: 22px 35px; text-align: center; color: white; background: #b71f2b; font-size: 25px; font-weight: 700; }
 .ha-discount-body { padding: 22px 18px 18px; text-align: center; }
 .ha-discount-title { display: flex; align-items: center; justify-content: center; gap: 15px; }
 .ha-discount-title > span { font-size: 68px; line-height: 1; }
@@ -14,14 +14,15 @@
 .ha-discount-card { background: white; border: 1px solid #d6e3ed; border-radius: 18px; padding: 16px; }
 .ha-discount-ribbon { padding: 14px 5px; border-radius: 12px; background: #ffeaa0; color: #775812; font-size: 22px; font-weight: 700; }
 .ha-discount-price { margin-top: 12px; padding-top: 12px; border-top: 1px solid #d6dfe7; }
-.ha-discount-price > p { font-size: 19px; color: #7a8798; }
+.ha-discount-price > p { font-size: 19px; color: #374151; }
+.ha-discount-price > .ha-discount-installments { margin: 8px 0 10px; line-height: 1.4; }
 .ha-discount-price > strong { display: block; margin: 6px 0; font-size: 64px; font-weight: 700; line-height: 1.1; color: #14843e; }
 .ha-discount-price > .ha-discount-limited { color: #c7444d; font-size: 17px; }
-.ha-discount-included { margin: 15px 0; font-size: 18px; color: #5d6c7c; }
+.ha-discount-included { margin: 15px 0; font-size: 18px; color: #374151; }
 .ha-discount-signature { margin: 16px 0; font-size: 20px; font-style: italic; color: #2c6daa; }
 .ha-discount-accept { width: 100%; border-radius: 16px; padding: 20px 8px; background: #137d32; color: white; font-size: 19px; font-weight: 700; line-height: 1.2; }
 .ha-discount-accept:hover { background: #0e6527; }
-.ha-discount-secure { margin-top: 14px; font-size: 18px; color: #6e777b; }
+.ha-discount-secure { margin-top: 14px; font-size: 18px; color: #374151; }
 @media (max-width: 480px) {
   .ha-discount-banner { padding: 17px 32px; font-size: 20px; }
   .ha-discount-body { padding: 17px 12px 14px; }

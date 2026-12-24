@@ -39,6 +39,7 @@ export function DiscountPopup() {
             <div className="ha-discount-price">
               <p>De <s>R$ 297,00</s> por apenas</p>
               <strong>R$ 197,00</strong>
+              <p className="ha-discount-installments">ou até <b>12x de R$ 20,37</b> no cartão</p>
               <p className="ha-discount-limited">Condição por tempo limitado</p>
             </div>
           </div>
