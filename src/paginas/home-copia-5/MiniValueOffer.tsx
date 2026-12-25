@@ -1,12 +1,15 @@
-import { BadgeCheck, CircleChevronRight, Flame, Gift, Monitor, ShieldCheck, Zap } from "lucide-react";
+import { CircleChevronRight, Flame, Gift, Monitor, ShieldCheck, Zap } from "lucide-react";
 import photo from "@/assets/hc5-elisa-oferta-recortada.webp.asset.json";
 import { openCheckout } from "./checkout";
-import { LargeCTA } from "./LargeCTA";
 import "./mini-value-offer.css";
 
 export const MiniValueOffer = () => (
   <section id="primeiro-valor" className="hc5-photo-offer" aria-labelledby="hc5-photo-offer-title">
     <div className="hc5-photo-offer-inner">
+      <svg className="hc5-photo-offer-wave" viewBox="0 0 768 65" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 12 Q384 103 768 31 V65 H0Z" fill="#40b5fb" />
+        <path d="M0 30 Q384 87 768 35 V65 H0Z" fill="#0044ba" />
+      </svg>
       <div className="hc5-photo-offer-top">
         <div className="hc5-photo-offer-portrait">
           <img src={photo.url} alt="Professora Elisa sorrindo" loading="lazy" />
@@ -26,13 +29,19 @@ export const MiniValueOffer = () => (
         <div><Zap aria-hidden="true" /><span>Acesso<br /><strong>imediato</strong></span></div>
         <div><Flame aria-hidden="true" /><span>Pagamento<br /><strong>pela Hotmart</strong></span></div>
       </div>
-      <LargeCTA onClick={openCheckout} className="hc5-photo-offer-cta">
+      <button type="button" onClick={openCheckout} className="hc5-photo-offer-cta">
         <Monitor aria-hidden="true" />
         <span data-cta-label>Quero aprender informática!</span>
         <CircleChevronRight aria-hidden="true" />
-      </LargeCTA>
+      </button>
       <div className="hc5-photo-offer-guarantee">
-        <BadgeCheck aria-hidden="true" />
+        <svg className="hc5-photo-offer-medal" viewBox="0 0 100 120" aria-hidden="true">
+          <defs><linearGradient id="hc5-medal-green" x2="1" y2="1"><stop stopColor="#25d20b" /><stop offset="1" stopColor="#00740a" /></linearGradient></defs>
+          <path d="M22 67 10 112 30 108 40 120 53 76M51 76 66 120 77 107 96 112 80 65" fill="url(#hc5-medal-green)" />
+          <path d="M50 4 60 8 71 7 78 16 88 21 89 32 96 42 92 53 94 64 85 71 81 82 70 84 60 92 49 88 38 92 30 84 18 82 15 71 6 64 8 53 4 42 11 32 12 21 23 16 30 7 41 8Z" fill="url(#hc5-medal-green)" />
+          <circle cx="50" cy="49" r="31" fill="#f5fff3" />
+          <path d="m34 49 11 11 23-25" fill="none" stroke="#008809" strokeWidth="9" strokeLinecap="round" strokeLinejoin="round" />
+        </svg>
         <div><h3>GARANTIA INCONDICIONAL DE 7 DIAS</h3>
           <p>Experimente sem risco! Se não gostar, devolvemos <strong>100% do seu dinheiro.</strong></p>
         </div>
