@@ -1,5 +1,6 @@
-import { CircleChevronRight, Gift, Monitor, ShieldCheck, Zap } from "lucide-react";
+import { CircleChevronRight, Monitor, ShieldCheck, Zap } from "lucide-react";
 import photo from "@/assets/hc5-elisa-oferta-recortada.webp.asset.json";
+import giftBox from "@/assets/hc5-presente-selo.png.asset.json";
 import { openCheckout } from "./checkout";
 import "./mini-value-offer.css";
 
@@ -14,10 +15,10 @@ export const MiniValueOffer = () => (
           <h2 id="hc5-photo-offer-title">Curso Completo de <span>Informática</span></h2>
           <p className="hc5-photo-offer-summary">+90 videoaulas • Suporte Direto • Acesso vitalício</p>
           <div className="hc5-photo-offer-gifts">
-            <div className="hc5-photo-offer-gift">
-              <Gift aria-hidden="true" /><div><strong>Bônus exclusivo</strong><span>Coleção de Guias<br />Práticos Ilustrados</span></div>
+            <div className="hc5-photo-offer-gift hc5-photo-offer-gift-featured">
+              <img src={giftBox.url} alt="" aria-hidden="true" width="55" height="54" /><div><strong>Bônus Exclusivo!</strong><span>Coleção de Guias Práticos Ilustrados</span></div>
             </div>
-            <div className="hc5-photo-offer-gift hc5-photo-offer-gift-extra"><Gift aria-hidden="true" /><strong>+ 4 bônus exclusivos</strong></div>
+            <div className="hc5-photo-offer-gift hc5-photo-offer-gift-extra"><img src={giftBox.url} alt="" aria-hidden="true" width="55" height="54" /><strong>+ 4 bônus exclusivos</strong></div>
           </div>
         </div>
       </div>
