@@ -37,10 +37,10 @@
 .hc5-photo-offer-installments { display: inline-block; margin: 1.2cqw 0 0; border-radius: 8cqw; padding: .7cqw 2.7cqw; background: #cee5ff; font-size: 3.4cqw; line-height: 1.4; letter-spacing: -.04em; white-space: nowrap; }
 .hc5-photo-offer-bonuses { display: flex; align-items: center; justify-content: center; gap: 1.2cqw; margin: 2.5cqw -1cqw 0; color: #ee3b00; font-size: 3.3cqw; font-weight: 700; line-height: 1.4; letter-spacing: -.04em; white-space: nowrap; }
 .hc5-photo-offer-bonuses svg { width: 3.9cqw; height: 3.9cqw; flex-shrink: 0; }
-.hc5-photo-offer-trust { position: absolute; top: 61%; left: 8.2%; right: 5.2%; height: 6.5%; display: grid; grid-template-columns: 1.1fr 1fr 1.2fr; }
-.hc5-photo-offer-trust > div { display: flex; align-items: center; justify-content: center; gap: 2cqw; font-size: 2.65cqw; line-height: 1.4; letter-spacing: -.025em; }
+.hc5-photo-offer-trust { position: absolute; top: 59.8%; left: 3%; right: 3%; height: 8.2%; display: grid; grid-template-columns: 1.05fr 0.92fr 1.15fr; }
+.hc5-photo-offer-trust > div { display: flex; align-items: center; justify-content: center; gap: 1.8cqw; padding: 0 1cqw; font-size: 3.35cqw; line-height: 1.25; letter-spacing: -.03em; white-space: nowrap; }
 .hc5-photo-offer-trust > div + div { border-left: 1px solid #43adff; }
-.hc5-photo-offer-trust svg { width: 6.7cqw; height: 6.7cqw; color: #003c9e; flex-shrink: 0; stroke-width: 2.3; }
+.hc5-photo-offer-trust svg { width: 8.2cqw; height: 8.2cqw; color: #003c9e; flex-shrink: 0; stroke-width: 2.3; }
 .hc5-photo-offer-trust > div:last-child svg { color: #f13b05; fill: #f13b05; }
 .home-copia-5-light .hc5-photo-offer-cta { position: absolute; top: 70%; left: 3.9%; width: 92.2%; height: 9.8%; display: flex; align-items: center; justify-content: center; gap: 2.4cqw; padding: 0 2cqw; border: .4cqw solid #4ee720; border-radius: 12cqw; background: linear-gradient(115deg, #009d00, #008800 60%, #007300); color: #fff; font-family: Arial, sans-serif; font-size: 4.95cqw; font-weight: 900; line-height: 1; letter-spacing: -.025em; white-space: nowrap; box-shadow: 0 .45cqw 0 #035e09, inset 0 .2cqw .3cqw #ffffff80, 0 1.2cqw 1.8cqw #00a69930; }
 .home-copia-5-light .hc5-photo-offer-cta > svg { width: 6.3cqw; height: 6.3cqw; flex-shrink: 0; }
