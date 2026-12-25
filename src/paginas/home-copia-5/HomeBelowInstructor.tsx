@@ -1,4 +1,4 @@
-import { useRef, useState } from "react";
+import { useRef, useState, type ReactNode } from "react";
 import { ShieldCheck, Lock, CheckCircle2, Monitor, ArrowRight, Infinity as InfinityIcon, ChevronDown, Play, Pause, Volume2, Smartphone, ThumbsUp, Heart, Gift } from "lucide-react";
 import { openCheckout } from "./checkout";
 import { HomeBonuses } from "./HomeBonuses";
@@ -578,10 +578,11 @@ const StickyMobile = () => (
   </div>
 );
 
-export const HomeBelowInstructor = () => (
+export const HomeBelowInstructor = ({ courseContent }: { courseContent?: ReactNode }) => (
   <div className="hc5-home-below bg-white text-slate-900">
     <SocialProof />
     <Method />
+    {courseContent}
     <section className="py-4 md:py-6 bg-slate-50">
       <div className="container mx-auto px-4"><HomeBonuses variant="light" /></div>
     </section>

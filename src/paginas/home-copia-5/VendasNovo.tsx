@@ -1568,7 +1568,7 @@ const VendasNovo = ({ videoThumb, centerPlay, instructorPhoto, minimalCtas = fal
       <MiniValueSection />
       <Instructor photo={instructorPhoto} />
     </div>
-      <HomeBelowInstructor />
+      <HomeBelowInstructor courseContent={<div className="home-copia-5-light"><ModulesWarm /></div>} />
     </div>
     </MinimalCtas.Provider>
   );
