@@ -8,7 +8,7 @@ export const MiniValueOffer = () => (
     <div className="hc5-photo-offer-inner">
       <div className="hc5-photo-offer-top">
         <div className="hc5-photo-offer-portrait">
-          <img src={photo.url} alt="Professora Elisa sorrindo" loading="lazy" />
+          <img src={photo.url} alt="Professora Elisa sorrindo" width={677} height={1100} loading="lazy" />
         </div>
         <div className="hc5-photo-offer-copy">
           <h2 id="hc5-photo-offer-title">Curso Completo de <span>Informática</span></h2>

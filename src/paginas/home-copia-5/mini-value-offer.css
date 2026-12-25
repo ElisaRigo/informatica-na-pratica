@@ -17,7 +17,13 @@
 }
 .hc5-photo-offer-top { position: absolute; inset: 0 0 auto; height: 62%; }
 .hc5-photo-offer-portrait { position: absolute; left: 1%; top: 0; width: 40%; height: 105%; }
-.hc5-photo-offer-portrait img { display: block; width: 100%; height: 100%; object-fit: contain; object-position: top; mask-image: linear-gradient(#000 84%, transparent 100%); }
+.hc5-photo-offer-portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+  -webkit-mask-image: linear-gradient(to bottom, #000 66%, rgb(0 0 0 / 0.78) 78%, transparent 98%);
+  mask-image: linear-gradient(to bottom, #000 66%, rgb(0 0 0 / 0.78) 78%, transparent 98%);
+}
 .hc5-photo-offer-copy { position: absolute; top: 2.5%; left: 33.7%; width: 63.3%; text-align: center; }
 .hc5-photo-offer-copy h2 { margin: 0; font-family: Arial, sans-serif; font-size: 6.15cqw; font-weight: 900; line-height: 1.3; letter-spacing: -.035em; white-space: nowrap; }
 .hc5-photo-offer-copy h2 > span { display: block; position: relative; margin-top: 1cqw; padding: 0 1cqw 1.1cqw; border-radius: 10cqw; background: linear-gradient(#0757bc, #002d95); color: #fff; font-size: 9.45cqw; font-weight: 900; font-style: italic; line-height: 1.05; letter-spacing: -.025em; }
