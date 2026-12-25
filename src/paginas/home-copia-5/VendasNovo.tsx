@@ -466,8 +466,6 @@ const AulaDemonstrativa = () => {
       </div>
     </section>
 
-    <GuideGift />
-
     <section className="py-4 md:py-6 bg-white/5 border-t border-white/10">
       <div className="container mx-auto px-4 max-w-4xl">
         <div className="text-center mb-3 md:mb-4">
@@ -1602,6 +1600,7 @@ const VendasNovo = ({ videoThumb, centerPlay, instructorPhoto, minimalCtas = fal
       <Header light logo={headerLogo} />
       <Hero videoThumb={videoThumb} centerPlay={centerPlay} headline={headline} hidePrograms={hidePrograms} showCourseSeals={showCourseSeals} />
       <AulaDemonstrativa />
+      <GuideGift />
       <MiniValueSection />
       <Instructor photo={instructorPhoto} />
       <BonusBeneficios />
