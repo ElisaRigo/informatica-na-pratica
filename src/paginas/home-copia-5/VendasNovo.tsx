@@ -9,7 +9,6 @@ import {
   CheckCircle2,
   Star,
   Clock,
-  Award,
   Users,
   PlayCircle,
   Monitor,
@@ -760,12 +759,6 @@ const ModulesWarm = () => {
     { i: internetIcon, n: "5", label: "Internet, e-mail e anexo", t: "Use a internet com segurança", d: "Pesquise no Google, mande e-mails e aprenda a reconhecer golpes.", s: "Protege você" },
     { i: typingIcon, n: "6", label: "Digitação", t: "Digite mais rápido", d: "Ganhe confiança no teclado e faça tudo com mais agilidade.", s: "Bônus de prática" },
   ];
-  const seals = [
-    { Icon: HeartHandshake, t: "Ensino com calma" },
-    { Icon: Clock, t: "No seu ritmo" },
-    { Icon: ShieldCheck, t: "7 dias de garantia" },
-    { Icon: Award, t: "Com certificado" },
-  ];
   return (
     <section className="py-6 md:py-10 bg-white/5">
       <div className="container mx-auto px-4 max-w-6xl">
@@ -780,16 +773,6 @@ const ModulesWarm = () => {
           <p className="text-slate-200 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed">
             São +90 videoaulas práticas, organizadas em 6 módulos, do básico ao essencial.
           </p>
-        </div>
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-3 max-w-4xl mx-auto mb-8">
-          {seals.map(({ Icon, t }) => (
-            <div key={t} className="flex flex-col items-center gap-2 rounded-2xl border border-sky-400/30 bg-sky-400/10 px-3 py-4 text-center">
-              <span className="flex h-12 w-12 items-center justify-center rounded-full bg-sky-400/20 ring-2 ring-sky-300/40">
-                <Icon className="h-6 w-6 text-sky-300" />
-              </span>
-              <span className="text-base font-bold text-white leading-tight">{t}</span>
-            </div>
-          ))}
         </div>
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
           {mods.map((m) => (
