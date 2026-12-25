@@ -9,3 +9,8 @@
 # Cópia independente
 - [x] Copiar /home-copia-5 para /home-copia-6 com apresentação e oferta isoladas.
 - [x] Conferir a nova página e preservar a original e a home.
+
+# Presente na home 5
+- [x] Criar arte nova e seção interativa de guias como bônus das aulas.
+- [x] Retirar o pop-up e restaurar compra direta por R$ 297.
+- [x] Testar celular, computador, compra e isolamento das outras páginas.

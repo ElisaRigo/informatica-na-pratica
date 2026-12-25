@@ -1,8 +1,7 @@
 import { PlayCircle as PqPlay, Infinity as PqInfinity, MessageCircle as PqChat, Award as PqAward, Gift as PqGift, Keyboard as PqKeys, FileText as PqFile, Mail as PqMail, TrendingUp as PqTrend } from "lucide-react";
 import "./claro.css";
 import { useGuidesCTA } from "./useGuidesCTA";
-import { finishInitialHome } from "./initial-home-handoff";
-import { useLayoutEffect, useEffect, useState, useRef, createContext, useContext } from "react";
+import { useEffect, useState, useRef, createContext, useContext } from "react";
 import type { ReactNode } from "react";
 import {
   ShieldCheck,
@@ -39,7 +38,6 @@ import elisaTeaching from "@/versoes/homebackup/assets/elisa-teaching.jpg";
 import heroCover from "@/versoes/homebackup/assets/hero-video-cover-home.jpg";
 const homeVideoThumb = "/images/capa-primeiro-video-aprender.jpg";
 import certificado from "@/versoes/homebackup/assets/certificado-exemplo.png";
-import colecaoGuiasAsset from "@/assets/agora-guias-praticos-novo.png.asset.json";
 import recadoVideo from "@/assets/agora-recado-professora-leve.mp4.asset.json";
 const aulaGratisThumb = "/images/capa-segunda-aula.jpg";
 import freeClassThumb from "@/versoes/homebackup/assets/aprenda-comigo-thumb.jpg";
@@ -59,8 +57,8 @@ import fbAvatar6 from "@/versoes/homebackup/assets/avatar-6.jpg";
 import fbAvatar7 from "@/versoes/homebackup/assets/avatar-7.jpg";
 import fbAvatar8 from "@/versoes/homebackup/assets/avatar-8.jpg";
 
-import { requestDiscount as openCheckout } from "./discountCheckout";
-import { DiscountPopup } from "./DiscountPopup";
+import { openCheckout } from "./checkout";
+import { GuideGift } from "./GuideGift";
 import { HeroBonuses } from "./HeroBonuses";
 import { Button } from "@/components/ui/button";
 import { LargeCTA } from "./LargeCTA";
@@ -477,17 +475,7 @@ const AulaDemonstrativa = () => {
       </div>
     </section>
 
-    <section id="hc5-guides" className="py-4 md:py-6 bg-transparent border-t border-white/10" aria-label="Bônus Exclusivo: Coleção de Guias Práticos e Visuais">
-      <div className="container mx-auto px-2 sm:px-4 max-w-2xl">
-        <img
-          src={colecaoGuiasAsset.url}
-          alt="Bônus Exclusivo do Curso: Coleção de Guias Práticos Visuais — guias ilustrados com o passo a passo de cada tarefa, material online digital para alunos matriculados"
-          className="w-full h-auto block rounded-xl md:rounded-2xl shadow-lg"
-          loading="lazy"
-          decoding="async"
-        />
-      </div>
-    </section>
+    <GuideGift />
 
     <section className="py-4 md:py-6 bg-white/5 border-t border-white/10">
       <div className="container mx-auto px-4 max-w-4xl">
@@ -1210,6 +1198,7 @@ const MiniValueSection = () => {
       <div className="container mx-auto px-4 max-w-xl text-center">
         <h2 className="text-slate-900 font-black text-xl md:text-2xl leading-tight">Curso Completo de Informática</h2>
         <p className="text-slate-500 text-sm md:text-base mt-1">+90 videoaulas + Guia Visual • Suporte Direto • Acesso vitalício</p>
+        <p className="mt-3 inline-flex items-center justify-center gap-2 rounded-xl border border-amber-200 bg-amber-50 px-3 py-2 text-sm md:text-base font-bold text-slate-800"><PqGift className="h-5 w-5 shrink-0 text-blue-600" aria-hidden="true" /> + Guias Práticos Visuais de presente</p>
         <div className="w-16 h-1 bg-blue-500 rounded-full mx-auto mt-3 mb-5" />
         <p className="text-slate-500 text-sm md:text-base">
           de <span className="line-through text-slate-400">R$ 497,00</span> por apenas
@@ -1616,7 +1605,6 @@ const VendasNovo = ({ videoThumb, centerPlay, instructorPhoto, minimalCtas = fal
   useEffect(() => {
     document.title = "Aprenda Informática do Zero • Curso Online com Garantia";
   }, []);
-  useLayoutEffect(finishInitialHome, []);
   return (
     <MinimalCtas.Provider value={minimalCtas}>
     <div className="home-copia-5-light min-h-screen pb-28">
@@ -1638,7 +1626,6 @@ const VendasNovo = ({ videoThumb, centerPlay, instructorPhoto, minimalCtas = fal
       <FinalCTA />
       <Footer />
       <StickyMobile />
-      <DiscountPopup />
       {!hideWhatsFloat && <WhatsFloat />}
     </div>
     </MinimalCtas.Provider>
