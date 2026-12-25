@@ -224,12 +224,6 @@ const HeroOffer = () => (
       <span><MessageCircle aria-hidden="true" /> Suporte</span>
       <span><InfinityIcon aria-hidden="true" /> Vitalício</span>
     </div>
-    <div className="hc5-hero-price">
-      <p>De <s>R$ 497</s> por <strong>R$ 297</strong> <span>à vista</span></p>
-      <p className="hc5-hero-installments">ou <b>12x de R$ 30,72</b> no cartão</p>
-    </div>
-    <button type="button" className="hc5-hero-cta" onClick={openCheckout}><Monitor aria-hidden="true" /> Quero começar agora!</button>
-    <p className="hc5-hero-reassurance">Experimente por 7 dias sem risco • Acesso na hora</p>
   </div>
 );
 
