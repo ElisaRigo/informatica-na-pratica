@@ -1186,7 +1186,7 @@ const MiniValueSection = () => {
     <section id="primeiro-valor" className="py-4 md:py-6 bg-blue-50">
       <div className="container mx-auto px-4 max-w-xl text-center">
         <h2 className="text-slate-900 font-black text-xl md:text-2xl leading-tight">Curso Completo de Informática</h2>
-        <p className="text-slate-500 text-sm md:text-base mt-1">+90 videoaulas + Guia Visual • Suporte Direto • Acesso vitalício</p>
+        <p className="text-slate-500 text-sm md:text-base mt-1">+90 videoaulas • Suporte Direto • Acesso vitalício</p>
         <p className="mt-3 inline-flex items-center justify-center gap-2 rounded-xl border border-amber-200 bg-amber-50 px-3 py-2 text-sm md:text-base font-bold text-slate-800"><PqGift className="h-5 w-5 shrink-0 text-blue-600" aria-hidden="true" /> + Guias Práticos Visuais de presente</p>
         <div className="w-16 h-1 bg-blue-500 rounded-full mx-auto mt-3 mb-5" />
         <p className="text-slate-500 text-sm md:text-base">
