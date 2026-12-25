@@ -1,12 +1,15 @@
-import { CircleChevronRight, Monitor, ShieldCheck, Zap } from "lucide-react";
+import { CircleChevronRight, Flame, Gift, Monitor, ShieldCheck, Zap } from "lucide-react";
 import photo from "@/assets/hc5-elisa-oferta-recortada.webp.asset.json";
-import giftBox from "@/assets/hc5-presente-selo.png.asset.json";
 import { openCheckout } from "./checkout";
 import "./mini-value-offer.css";
 
 export const MiniValueOffer = () => (
   <section id="primeiro-valor" className="hc5-photo-offer" aria-labelledby="hc5-photo-offer-title">
     <div className="hc5-photo-offer-inner">
+      <svg className="hc5-photo-offer-wave" viewBox="0 0 768 65" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0 12 Q384 103 768 31 V65 H0Z" fill="#40b5fb" />
+        <path d="M0 30 Q384 87 768 35 V65 H0Z" fill="#0044ba" />
+      </svg>
       <div className="hc5-photo-offer-top">
         <div className="hc5-photo-offer-portrait">
           <img src={photo.url} alt="Professora Elisa sorrindo" loading="lazy" />
@@ -14,23 +17,17 @@ export const MiniValueOffer = () => (
         <div className="hc5-photo-offer-copy">
           <h2 id="hc5-photo-offer-title">Curso Completo de <span>Informática</span></h2>
           <p className="hc5-photo-offer-summary">+90 videoaulas • Suporte Direto • Acesso vitalício</p>
-          <div className="hc5-photo-offer-gifts">
-            <div className="hc5-photo-offer-gift hc5-photo-offer-gift-featured">
-              <img src={giftBox.url} alt="" aria-hidden="true" width="55" height="54" /><div><strong>Bônus Exclusivo!</strong><span>Coleção de Guias Práticos Ilustrados</span></div>
-            </div>
-            <div className="hc5-photo-offer-gift hc5-photo-offer-gift-extra"><img src={giftBox.url} alt="" aria-hidden="true" width="55" height="54" /><strong>+ 4 bônus exclusivos</strong></div>
-          </div>
+          <p className="hc5-photo-offer-gift"><Gift aria-hidden="true" /><span>+ Guias Práticos Ilustrados de presente</span></p>
+          <p className="hc5-photo-offer-anchor">de <del>R$ 497,00</del> por apenas</p>
+          <p className="hc5-photo-offer-price">R$ 297,00</p>
+          <p className="hc5-photo-offer-installments">ou <strong>12x de R$ 30,72</strong> no cartão</p>
+          <p className="hc5-photo-offer-bonuses"><Gift aria-hidden="true" /><span>Hoje você leva <strong>4 bônus exclusivos</strong></span></p>
         </div>
-      </div>
-      <div className="hc5-photo-offer-pricing">
-        <p className="hc5-photo-offer-anchor">de <del>R$ 497,00</del> por apenas</p>
-        <p className="hc5-photo-offer-price">R$ 297,00</p>
-        <p className="hc5-photo-offer-installments">ou <strong>12x de R$ 30,72</strong> no cartão</p>
       </div>
       <div className="hc5-photo-offer-trust">
         <div><ShieldCheck aria-hidden="true" /><span>Compra<br /><strong>100% segura</strong></span></div>
         <div><Zap aria-hidden="true" /><span>Acesso<br /><strong>imediato</strong></span></div>
-        <div><svg className="hc5-photo-offer-hotmart" viewBox="0 0 32 40" aria-hidden="true"><path d="M18 1C19 10 30 12 30 24a14 14 0 0 1-28 0C2 17 6 11 11 7c-1 7 1 9 3 10C18 13 19 8 18 1Z" fill="currentColor" stroke="none" /><circle cx="16" cy="25" r="6" fill="hsl(0 0% 100%)" stroke="none" /></svg><span>Pagamento<br /><strong>pela Hotmart</strong></span></div>
+        <div><Flame aria-hidden="true" /><span>Pagamento<br /><strong>pela Hotmart</strong></span></div>
       </div>
       <button type="button" onClick={openCheckout} className="hc5-photo-offer-cta">
         <Monitor aria-hidden="true" />
