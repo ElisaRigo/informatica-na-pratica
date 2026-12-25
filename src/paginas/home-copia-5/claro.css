@@ -101,8 +101,7 @@
 .home-copia-5-light .hc5-compact-hero { font-family: var(--hc5-heading-font); }
 .home-copia-5-light .hc5-hero-headline { font-weight: 900; }
 .home-copia-5-light .hc5-header-row { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 8px; max-width: 900px; margin: auto; }
-.home-copia-5-light .hc5-logo-frame { position: relative; isolation: isolate; flex-shrink: 0; padding: 4px; border: 1px solid #dbeafe; border-radius: 10px; background: #fff; box-shadow: 0 3px 10px #2563eb26; }
-.home-copia-5-light .hc5-logo-frame::before { content: ""; position: absolute; inset: -8px; z-index: -1; background: linear-gradient(90deg, #2563eb66, #06b6d44d, #2563eb66); border-radius: 16px; filter: blur(12px); opacity: .6; }
+.home-copia-5-light .hc5-logo-frame { flex-shrink: 0; padding: 4px; border: 1px solid #dbeafe; border-radius: 10px; background: #fff; }
 .home-copia-5-light .hc5-header-logo { width: clamp(44px, 13.8vw, 80px); height: clamp(44px, 13.8vw, 80px); object-fit: contain; display: block; }
 .home-copia-5-light .hc5-header-text { min-width: 0; text-align: left; }
 .home-copia-5-light .hc5-header-text p:first-child { font-size: clamp(18px, 6.2vw, 42px); line-height: 1.15; font-weight: 900; white-space: nowrap; }
