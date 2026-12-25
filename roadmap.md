@@ -16,3 +16,8 @@
 - [x] Testar celular, computador, compra e isolamento das outras páginas.
 - [x] Revelar as 4 páginas reais dos guias em uma única tela, com ampliação ao toque.
 - [x] Compactar a apresentação do presente conforme o exemplo, com os quatro guias reais na caixa, e conferir a abertura.
+
+# Seções finais da home 5
+- [x] Copiar as seções abaixo da professora da home atual, sem a seção de conteúdo, mantendo as páginas independentes.
+- [x] Usar chamada final, rodapé, barra inferior e WhatsApp fixo no formato da home atual, com compra direta de R$ 297.
+- [x] Conferir a ordem, os controles e a compra no celular e no computador.

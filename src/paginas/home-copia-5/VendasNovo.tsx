@@ -61,6 +61,7 @@ import fbAvatar8 from "@/versoes/homebackup/assets/avatar-8.jpg";
 
 import { openCheckout } from "./checkout";
 import { GuideGift } from "./GuideGift";
+import { HomeBelowInstructor } from "./HomeBelowInstructor";
 import { HeroBonuses } from "./HeroBonuses";
 import { Button } from "@/components/ui/button";
 import { LargeCTA } from "./LargeCTA";
@@ -1558,27 +1559,16 @@ const VendasNovo = ({ videoThumb, centerPlay, instructorPhoto, minimalCtas = fal
   }, []);
   return (
     <MinimalCtas.Provider value={minimalCtas}>
-    <div className="home-copia-5-light min-h-screen pb-28">
+    <div className="min-h-screen pb-20 md:pb-0">
+    <div className="home-copia-5-light">
       <Header light logo={headerLogo} />
       <Hero videoThumb={videoThumb} centerPlay={centerPlay} headline={headline} hidePrograms={hidePrograms} showCourseSeals={showCourseSeals} />
       <AulaDemonstrativa />
       <GuideGift />
       <MiniValueSection />
       <Instructor photo={instructorPhoto} />
-      <BonusBeneficios />
-      <SocialProof />
-      {!minimalCtas && <WhatsAposAulas bg="bg-white/5" />}
-      <Method />
-      {minimalCtas ? <ModulesWarm /> : <Modules />}
-      {!minimalCtas && <WhatsAposAulas />}
-      <Certificate />
-      <GuaranteeBlock />
-      <SuporteProfessora />
-      <FAQ />
-      <FinalCTA />
-      <Footer />
-      <StickyMobile />
-      {!hideWhatsFloat && <WhatsFloat />}
+    </div>
+      <HomeBelowInstructor />
     </div>
     </MinimalCtas.Provider>
   );
