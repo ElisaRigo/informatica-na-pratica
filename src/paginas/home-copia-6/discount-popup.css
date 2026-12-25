@@ -1,0 +1,48 @@
+.hc6-discount-popup {
+  display: block; width: calc(100% - 24px); max-width: 520px; max-height: calc(100dvh - 24px);
+  overflow-y: auto; padding: 0; gap: 0; border: 1px solid #dce6ed; border-radius: 22px;
+  background: #edf7ff; color: #171717; font-family: "Noto Sans", system-ui, -apple-system, sans-serif;
+}
+.hc6-discount-popup > button:last-child { top: 9px; right: 9px; color: white; }
+.hc6-discount-popup > button:last-child svg { color: white; }
+.hc6-discount-banner { padding: 22px 35px; text-align: center; color: white; background: #b71f2b; font-size: 25px; font-weight: 700; }
+.hc6-discount-body { padding: 18px; text-align: center; }
+.hc6-discount-title { display: flex; align-items: center; justify-content: center; gap: 15px; }
+.hc6-discount-title > span { font-size: 68px; line-height: 1; }
+.hc6-discount-title h2 { font-size: 32px; font-weight: 700; line-height: 1.25; letter-spacing: 0; }
+.hc6-discount-intro { margin: 16px auto 14px; font-size: 19px; line-height: 1.4; color: #303030; }
+.hc6-discount-card { background: white; border: 1px solid #d6e3ed; border-radius: 18px; padding: 16px; }
+.hc6-discount-ribbon { padding: 14px 5px; border-radius: 12px; background: #ffeaa0; color: #775812; font-size: 22px; font-weight: 700; }
+.hc6-discount-price { margin-top: 12px; padding-top: 12px; border-top: 1px solid #d6dfe7; }
+.hc6-discount-price > p { font-size: 19px; color: #374151; }
+.hc6-discount-price > .hc6-discount-installments { margin: 8px 0 10px; line-height: 1.4; }
+.hc6-discount-price > strong { display: block; margin: 6px 0; font-size: 48px; font-weight: 700; line-height: 1.15; color: #14843e; }
+.hc6-discount-price > .hc6-discount-limited { color: #c7444d; font-size: 17px; }
+.hc6-discount-included { margin: 12px 0; font-size: 18px; color: #374151; }
+.hc6-discount-signature { margin: 12px 0; font-size: 20px; font-style: italic; color: #2c6daa; }
+.hc6-discount-accept { width: 100%; border-radius: 16px; padding: 20px 8px; background: #137d32; color: white; font-size: 19px; font-weight: 700; line-height: 1.2; }
+.hc6-discount-accept:hover { background: #0e6527; }
+.hc6-discount-trust { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; margin-top: 12px; }
+.hc6-discount-trust > span { display: flex; align-items: center; justify-content: center; gap: 6px; padding: 8px 4px; border: 1px solid #bfdbfe; border-radius: 10px; background: #f8fbff; color: #1e3a5f; font-size: 14px; font-weight: 600; line-height: 1.25; }
+.hc6-discount-trust svg { width: 19px; height: 19px; flex-shrink: 0; color: #2563eb; }
+@media (max-width: 480px) {
+  .hc6-discount-banner { padding: 13px 32px; font-size: 20px; }
+  .hc6-discount-body { padding: 13px 12px; }
+  .hc6-discount-title { gap: 10px; }
+  .hc6-discount-title > span { font-size: 53px; }
+  .hc6-discount-title h2 { font-size: 26px; }
+  .hc6-discount-intro { margin: 12px 0 10px; font-size: 16px; }
+  .hc6-discount-card { padding: 10px; }
+  .hc6-discount-ribbon { font-size: 18px; padding: 9px 4px; }
+  .hc6-discount-price { margin-top: 8px; padding-top: 8px; }
+  .hc6-discount-price > .hc6-discount-installments { margin: 6px 0; }
+  .hc6-discount-price > p { font-size: 16px; }
+  .hc6-discount-price > strong { font-size: 40px; }
+  .hc6-discount-price > .hc6-discount-limited { font-size: 15px; }
+  .hc6-discount-included { font-size: 15px; margin: 10px 0; }
+  .hc6-discount-signature { font-size: 18px; margin: 10px 0; }
+  .hc6-discount-accept { font-size: min(4.25vw, 17px); padding: 17px 6px; }
+  .hc6-discount-trust { margin-top: 10px; }
+  .hc6-discount-trust > span { font-size: 13px; gap: 4px; }
+  .hc6-discount-trust svg { width: 17px; height: 17px; }
+}

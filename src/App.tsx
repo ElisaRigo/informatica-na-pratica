@@ -47,6 +47,7 @@ const HomeAgora = lazy(() => import("./pages/HomeAgora"));
 const HomeCopia3 = lazy(() => import("./pages/HomeCopia3"));
 const HomeCopia4 = lazy(() => import("./pages/HomeCopia4"));
 const HomeCopia5 = lazy(() => import("./pages/HomeCopia5"));
+const HomeCopia6 = lazy(() => import("./pages/HomeCopia6"));
 const ProfElisa = lazy(() => import("./pages/ProfElisa"));
 const InformaCopia = lazy(() => import("./pages/InformaCopia"));
 const Informa2 = lazy(() => import("./pages/Informa2"));
@@ -74,6 +75,7 @@ const App = () => (
             <Route path="/home-copia-3" element={<Navigate to="/agora" replace />} />
             <Route path="/home-copia-4" element={<HomeCopia4 />} />
             <Route path="/home-copia-5" element={<HomeCopia5 />} />
+            <Route path="/home-copia-6" element={<HomeCopia6 />} />
             <Route path="/prof-elisa" element={<ProfElisa />} />
             <Route path="/informa-copia" element={<InformaCopia />} />
             <Route path="/curso" element={<Curso />} />

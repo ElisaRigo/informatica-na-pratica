@@ -5,3 +5,7 @@
 - [x] Atualizar abertura instantânea e testar celular, computador, compra e páginas independentes.
 - [x] Colocar a apresentação de /home-copia na home `/`, mantendo /agora e as cópias independentes.
 - [ ] Reconstruir a abertura instantânea para a primeira tela de /home-copia — aguardando a decisão do dono.
+
+# Cópia independente
+- [x] Copiar /home-copia-5 para /home-copia-6 com apresentação e oferta isoladas.
+- [x] Conferir a nova página e preservar a original e a home.

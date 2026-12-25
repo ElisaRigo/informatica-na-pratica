@@ -1,0 +1,148 @@
+/* Light theme scoped to /home-copia-6. Dark highlight bands use .hc6-dark. */
+.home-copia-6-light {
+  --hc6-bg: 210 40% 98%;
+  --hc6-surface: 0 0% 100%;
+  --hc6-text: 222 47% 11%;
+  --hc6-text-soft: 215 25% 27%;
+  --hc6-text-muted: 215 25% 28%;
+  --hc6-line: 214 32% 88%;
+  --hc6-accent-text: 221 83% 45%;
+  --hc6-instructor-label-bg: 224 82% 48%;
+  --hc6-instructor-label-text: 0 0% 100%;
+  --primary-foreground: var(--hc6-text);
+  background-color: hsl(var(--hc6-bg));
+  color: hsl(var(--hc6-text-soft));
+}
+.home-copia-6-light > header,
+.home-copia-6-light header { background-color: hsl(var(--hc6-surface)); border-color: hsl(var(--hc6-line)); }
+
+.home-copia-6-light :is(.text-white, .text-slate-100, .text-slate-50):not(:where([class*="bg-green"], [class*="bg-black"], [class*="bg-slate-900/"], [class*="bg-blue-6"], [class*="bg-[#"], [class*="bg-gradient"], [class*="bg-slate-900"])):not(:where([class*="bg-green-5"], [class*="bg-green-6"], [class*="bg-black"], [class*="bg-slate-900/"], [class*="bg-blue-6"], [class*="bg-[#"]) *) { color: hsl(var(--hc6-text)); }
+.home-copia-6-light :is(.text-green-300, .text-green-400) { color: hsl(142 72% 29%); }
+.home-copia-6-light :is(.text-amber-400, .text-yellow-400) { color: hsl(32 95% 38%); }
+.home-copia-6-light .hc6-dark :is(.text-green-300, .text-green-400) { color: hsl(142 69% 58%); }
+.home-copia-6-light .hc6-dark :is(.text-amber-400, .text-yellow-400) { color: hsl(45 93% 58%); }
+.home-copia-6-light .text-slate-200 { color: hsl(var(--hc6-text-soft)); }
+.home-copia-6-light :is(.text-slate-300, .text-slate-400) { color: hsl(var(--hc6-text-muted)); }
+.home-copia-6-light :is(.text-sky-300, .text-sky-400) { color: hsl(var(--hc6-accent-text)); }
+.home-copia-6-light :is(.bg-white\/5, .bg-white\/10) { background-color: hsl(var(--hc6-surface)); }
+.home-copia-6-light :is(.bg-white\/20, .bg-white\/30) { background-color: hsl(var(--hc6-line)); }
+.home-copia-6-light :is(.border-white\/10, .border-white\/20) { border-color: hsl(var(--hc6-line)); }
+.home-copia-6-light .bg-slate-800 { background-color: hsl(var(--hc6-surface)); }
+
+/* Dark highlight bands keep the original dark look */
+.home-copia-6-light .hc6-dark { --primary-foreground: 0 0% 100%; }
+.home-copia-6-light .hc6-dark :is(.text-white, .text-slate-100) { color: hsl(0 0% 100%); }
+.home-copia-6-light .hc6-dark.text-white { color: hsl(0 0% 100%); }
+.home-copia-6-light .hc6-dark .text-slate-200 { color: hsl(214 32% 91%); }
+.home-copia-6-light .hc6-dark .text-slate-300 { color: hsl(213 27% 84%); }
+.home-copia-6-light .hc6-dark .text-slate-400 { color: hsl(215 20% 65%); }
+.home-copia-6-light .hc6-dark :is(.text-sky-300, .text-sky-400) { color: hsl(199 95% 74%); }
+.home-copia-6-light .hc6-dark .bg-white\/5 { background-color: hsl(0 0% 100% / 0.05); }
+.home-copia-6-light .hc6-dark .bg-white\/10 { background-color: hsl(0 0% 100% / 0.1); }
+.home-copia-6-light .hc6-dark .bg-white\/20 { background-color: hsl(0 0% 100% / 0.2); }
+.home-copia-6-light .hc6-dark .bg-white\/30 { background-color: hsl(0 0% 100% / 0.3); }
+.home-copia-6-light .hc6-dark :is(.border-white\/10, .border-white\/20) { border-color: hsl(0 0% 100% / 0.15); }
+.home-copia-6-light :is([class*="bg-green-500/"], [class*="bg-green-600/"]) :is(.text-white, .text-slate-100):not(:where(button, a, [class*="bg-green-5"]:not([class*="/"]), [class*="bg-green-6"]:not([class*="/"])) *, :where(button, a)) { color: hsl(var(--hc6-text)); }
+.home-copia-6-light .home-copia-6-trust {
+  --trust-guarantee: 150 75% 28%;
+  --trust-secure: 200 90% 32%;
+  --trust-instant: 25 90% 38%;
+  --trust-support: 172 70% 26%;
+}
+.home-copia-6-light .home-copia-6-trust-pill { background: hsl(var(--trust-tone) / 0.08); }
+.home-copia-6-light .hc6-dark { background-color: hsl(222 47% 11%); }
+
+.home-copia-6-light .hc6-offer-button {
+  background: hsl(var(--offer-action));
+  color: hsl(var(--offer-action-text));
+  box-shadow: var(--shadow-cta);
+}
+.home-copia-6-light .hc6-offer-button:hover {
+  background: hsl(var(--offer-action-hover));
+}
+
+.home-copia-6-light .hc6-instructor-label {
+  background-color: hsl(var(--hc6-instructor-label-bg));
+  color: hsl(var(--hc6-instructor-label-text));
+}
+
+.home-copia-6-light .hc6-offer {
+  --background: 150 50% 98%;
+}
+
+.home-copia-6-light #primeiro-valor {
+  --offer-section-surface: 214 100% 97%;
+  background-color: hsl(var(--offer-section-surface));
+}
+
+/* Locally copied home offer button; never changes the home presentation. */
+.home-copia-6-light .hc6-home-value-cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding-left: 10px;
+  padding-right: 10px;
+  font-size: 28px;
+  font-family: Arial, sans-serif;
+  font-weight: 900;
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+  white-space: nowrap;
+  color: white;
+  transition-property: background-color, transform, box-shadow;
+}
+.home-copia-6-light .hc6-home-value-cta [data-cta-label] { white-space: nowrap; }
+.home-copia-6-light .hc6-home-value-cta > svg { width: 22px; height: 22px; flex-shrink: 0; }
+
+/* Compact first fold, isolated to the home. */
+.home-copia-6-light { --hc6-heading-font: "Noto Sans", system-ui, -apple-system, sans-serif; }
+.home-copia-6-light .hc6-header-text,
+.home-copia-6-light .hc6-compact-hero { font-family: var(--hc6-heading-font); }
+.home-copia-6-light .hc6-hero-headline { font-weight: 900; }
+.home-copia-6-light .hc6-header-row { display: flex; align-items: center; justify-content: center; gap: 8px; padding: 8px; max-width: 900px; margin: auto; }
+.home-copia-6-light .hc6-logo-frame { position: relative; isolation: isolate; flex-shrink: 0; padding: 4px; border: 1px solid #dbeafe; border-radius: 10px; background: #fff; box-shadow: 0 3px 10px #2563eb26; }
+.home-copia-6-light .hc6-logo-frame::before { content: ""; position: absolute; inset: -8px; z-index: -1; background: linear-gradient(90deg, #2563eb66, #06b6d44d, #2563eb66); border-radius: 16px; filter: blur(12px); opacity: .6; }
+.home-copia-6-light .hc6-header-logo { width: clamp(44px, 13.8vw, 80px); height: clamp(44px, 13.8vw, 80px); object-fit: contain; display: block; }
+.home-copia-6-light .hc6-header-text { min-width: 0; text-align: left; }
+.home-copia-6-light .hc6-header-text p:first-child { font-size: clamp(18px, 6.2vw, 42px); line-height: 1.15; font-weight: 900; white-space: nowrap; }
+.home-copia-6-light .hc6-header-text p:first-child span { color: #2563eb; }
+.home-copia-6-light .hc6-header-text p:last-child { font-size: clamp(9.4px, 3.245vw, 22px); margin-top: 4px; font-weight: 700; white-space: nowrap; }
+.home-copia-6-light .hc6-hero-offer { max-width: 620px; margin: 8px auto 0; }
+.home-copia-6-light .hc6-hero-seals { display: flex; align-items: stretch; justify-content: center; gap: clamp(4px, 1.5vw, 8px); font-size: clamp(10.5px, 3.25vw, 16px); font-weight: 800; line-height: 1.2; color: #1e40af; white-space: nowrap; }
+.home-copia-6-light .hc6-hero-seals span { flex: 1 1 auto; display: inline-flex; flex-direction: row; justify-content: center; align-items: center; gap: clamp(3px, 1vw, 6px); padding: 8px clamp(4px, 1.5vw, 10px); border: 1px solid #bfdbfe; border-radius: 9px; background: #eff6ff; white-space: nowrap; }
+.home-copia-6-light .hc6-hero-seals svg { width: clamp(13px, 3.8vw, 19px); height: clamp(13px, 3.8vw, 19px); flex-shrink: 0; color: #2563eb; }
+.home-copia-6-light .hc6-hero-price { margin: 6px 0; font-size: clamp(14px, 3.8vw, 20px); line-height: 1.15; white-space: nowrap; color: #475569; }
+.home-copia-6-light .hc6-hero-price > p:first-child { display: flex; justify-content: center; align-items: baseline; gap: 5px; }
+.home-copia-6-light .hc6-hero-price strong { color: #15803d; font-size: clamp(24px, 6.6vw, 34px); font-weight: 900; letter-spacing: -.03em; }
+.home-copia-6-light .hc6-hero-installments { margin-top: 4px; font-size: clamp(13px, 3.7vw, 18px); }
+.home-copia-6-light .hc6-hero-price b { color: #1e293b; }
+.home-copia-6-light .hc6-hero-cta { width: 100%; display: flex; justify-content: center; align-items: center; gap: 7px; background: #25d366; color: #fff; border-radius: 12px; padding: 11px 8px; font-size: clamp(21px, 5.6vw, 27px); font-weight: 800; line-height: 1.2; box-shadow: 0 3px 0 #128c41; }
+.home-copia-6-light .hc6-hero-cta svg { width: 23px; height: 23px; }
+.home-copia-6-light .hc6-hero-cta:hover { background: #1eb75a; }
+.home-copia-6-light .hc6-hero-reassurance { margin-top: 9px; font-size: clamp(10.5px, 3vw, 16px); line-height: 1.4; font-weight: 600; color: #334155; white-space: nowrap; }
+.home-copia-6-light .hc6-fixed-bar { max-width: 640px; margin: auto; border-radius: 16px 16px 0 0; }
+.home-copia-6-light .hc6-fixed-bar > button { font-size: clamp(22px, 6.3vw, 30px); padding-top: 12px; padding-bottom: 12px; }
+.home-copia-6-light .hc6-fixed-bar > p { color: white; }
+@media (max-width: 767px) {
+  .home-copia-6-light .hc6-compact-hero > .container { padding-top: 4px; padding-bottom: 12px; }
+  .home-copia-6-light .hc6-hero-headline { margin-bottom: 5px; }
+  .home-copia-6-light .hc6-hero-offer { margin-top: 10px; }
+  .home-copia-6-light .hc6-hero-price { margin-top: 8px; margin-bottom: 10px; }
+  .home-copia-6-light .hc6-hero-headline > span:first-child { font-size: clamp(28px, 8.2vw, 37px); }
+  .home-copia-6-light .hc6-hero-headline > span:nth-child(2) > span:first-child { font-size: clamp(38px, 11.3vw, 51px); }
+  .home-copia-6-light .hc6-hero-headline > span:last-child { font-size: clamp(18px, 5.1vw, 23px); line-height: 1.15; max-width: 440px; margin: 6px auto 0; }
+  .home-copia-6-light .hc6-hero-video { width: 100vw; max-width: none; margin: 7px calc(50% - 50vw); box-shadow: none; border-radius: 0; }
+  .home-copia-6-light .hc6-hero-support { font-size: clamp(17px, 4.6vw, 21px); line-height: 1.3; margin-bottom: 8px; }
+}
+@media (min-width: 768px) {
+  .home-copia-6-light .hc6-hero-headline > span:first-child { font-size: 50px; }
+  .home-copia-6-light .hc6-hero-headline > span:nth-child(2) > span:first-child { font-size: 70px; }
+  .home-copia-6-light .hc6-hero-headline > span:last-child { font-size: 28px; }
+  .home-copia-6-light .hc6-hero-video { max-width: 720px; margin-top: 16px; }
+  .home-copia-6-light .hc6-hero-support { font-size: 25px; }
+}
+
+.home-copia-6-light .hc6-fixed-bar { padding-top: 6px; padding-bottom: max(7px, env(safe-area-inset-bottom)); }
+.home-copia-6-light .hc6-fixed-bar > p { margin-bottom: 4px; }
+.home-copia-6-light .hc6-fixed-bar > button { padding-top: 10px; padding-bottom: 10px; }

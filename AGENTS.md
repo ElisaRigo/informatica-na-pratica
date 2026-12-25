@@ -41,3 +41,5 @@
 - Keep the home discount flow local to `home-agora`: all purchase controls request its dialog, and only accepting the gift emits checkout-start events with the actual discounted amount; historical helpers remain unchanged.
 
 - Keep `/home-copia-5` on its own snapshot under `src/paginas/home-copia-5/`, with `hc5-` styles and its own discount event and presentation dependencies, so edits never change `/` or earlier copies; the root-only instant handoff stays on `/`.
+
+- Keep `/home-copia-6` on its own snapshot of `/home-copia-5` under `src/paginas/home-copia-6/`, with `hc6-` styles and its own discount event and local presentation dependencies, so edits never change the source or other pages.
