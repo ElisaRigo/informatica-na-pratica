@@ -15,3 +15,4 @@
 - [x] Retirar o pop-up e restaurar compra direta por R$ 297.
 - [x] Testar celular, computador, compra e isolamento das outras páginas.
 - [x] Revelar as 4 páginas reais dos guias em uma única tela, com ampliação ao toque.
+- [x] Compactar a apresentação do presente conforme o exemplo, com os quatro guias reais na caixa, e conferir a abertura.

@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import * as Dialog from "@radix-ui/react-dialog";
 import { BookOpen, Check, ChevronLeft, ChevronRight, Gift, Infinity as InfinityIcon, Printer, ShieldCheck, X, ZoomIn } from "lucide-react";
-import giftArt from "@/assets/hc5-presente-guias.webp.asset.json";
+import giftArt from "@/assets/hc5-presente-guias-reais.webp.asset.json";
 import primeirosPassos from "@/assets/hc5-guia-primeiros-passos.webp.asset.json";
 import primeirosPassosMini from "@/assets/hc5-guia-primeiros-passos-mini.webp.asset.json";
 import word from "@/assets/hc5-guia-word.webp.asset.json";
@@ -56,14 +56,16 @@ export function GuideGift() {
     <section ref={section} id="hc5-guides" className={`hc5-gift-section${open ? " is-open" : ""}`} aria-labelledby={open ? "hc5-gift-reveal-heading" : "hc5-gift-heading"}>
       <div className="hc5-gift-wrap">
         {!open && <>
-          <span className="hc5-gift-eyebrow"><Gift aria-hidden="true" /> Um carinho extra da Profª Elisa</span>
-          <h2 id="hc5-gift-heading">E além das aulas,<br /><span>você ganha um presente!</span></h2>
-          <p className="hc5-gift-intro">Para aqueles momentos em que você pensa:<br /><strong>“Como era mesmo que eu fazia?”</strong></p>
+          <span className="hc5-gift-eyebrow"><Gift aria-hidden="true" /> Presente Especial para Você</span>
+          <h2 id="hc5-gift-heading">E além das aulas, você ganha um<br /><span>Presente Especial!</span></h2>
+          <p className="hc5-gift-intro">Preparei um material prático para te ajudar sempre<br className="hc5-gift-desktop-break" /> que surgir aquela dúvida: <strong>“Como era mesmo que eu fazia?”</strong></p>
           <button type="button" className="hc5-gift-box" onClick={reveal} aria-expanded={false} aria-controls="hc5-gift-reveal" aria-label="Abrir meu presente">
-            <img src={giftArt.url} alt="Caixa de presente azul com laço dourado" width="720" height="720" loading="lazy" />
-            <span className="hc5-gift-open"><Gift aria-hidden="true" /> Abrir meu presente</span>
+            <span className="hc5-gift-art"><img src={giftArt.url} alt="Caixa de presente azul com laço dourado e os guias de Primeiros Passos, Word, Excel e E-mail" width="960" height="720" loading="lazy" />
+              <span className="hc5-gift-label"><Check aria-hidden="true" /> Coleção de<br />Guias Práticos Ilustrados</span>
+            </span>
+            <span className="hc5-gift-open"><Gift aria-hidden="true" /> Descubra seu Presente</span>
           </button>
-          <p className="hc5-gift-footnote">Bônus incluído no curso completo, sem pagar a mais.<br />As aulas continuam sendo o principal.</p>
+          <p className="hc5-gift-footnote"><Check aria-hidden="true" /> Incluso no curso, <strong>sem custo adicional!</strong></p>
         </>}
         <div id="hc5-gift-reveal" hidden={!open} className="hc5-gift-reveal" role="region" aria-label="Seu presente: 4 Guias Práticos Ilustrados" aria-live="polite">
           {open && <>
