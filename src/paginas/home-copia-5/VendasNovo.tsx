@@ -433,9 +433,6 @@ const AulaDemonstrativa = () => {
                 className="w-full h-full object-cover"
                 loading="lazy"
               />
-              <div className="absolute top-3 right-3 md:top-4 md:right-4 bg-green-600 text-white text-xs md:text-sm font-bold px-3 py-1.5 rounded-lg">
-                {warm ? "🎥 ASSISTA" : "Conheça — clique para assistir"}
-              </div>
             </div>
           ) : (
             <div className="aspect-video relative">
