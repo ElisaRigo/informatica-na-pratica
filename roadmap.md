@@ -37,3 +37,6 @@
 
 # Primeira oferta da home 5
 - [x] Reproduzir o modelo aprovado com foto recortada, preço, selos, botão e garantia; conferir celular, computador e compra.
+
+# Legibilidade da primeira oferta
+- [x] Aumentar espaçamento, corrigir ícone Hotmart, mover avatares acima da oferta e retirar faixa azul; conferir celular e computador.

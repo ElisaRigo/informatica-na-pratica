@@ -1,4 +1,4 @@
-import { CircleChevronRight, Flame, Gift, Monitor, ShieldCheck, Zap } from "lucide-react";
+import { CircleChevronRight, Gift, Monitor, ShieldCheck, Zap } from "lucide-react";
 import photo from "@/assets/hc5-elisa-oferta-recortada.webp.asset.json";
 import { openCheckout } from "./checkout";
 import "./mini-value-offer.css";
@@ -6,10 +6,6 @@ import "./mini-value-offer.css";
 export const MiniValueOffer = () => (
   <section id="primeiro-valor" className="hc5-photo-offer" aria-labelledby="hc5-photo-offer-title">
     <div className="hc5-photo-offer-inner">
-      <svg className="hc5-photo-offer-wave" viewBox="0 0 768 65" preserveAspectRatio="none" aria-hidden="true">
-        <path d="M0 12 Q384 103 768 31 V65 H0Z" fill="#40b5fb" />
-        <path d="M0 30 Q384 87 768 35 V65 H0Z" fill="#0044ba" />
-      </svg>
       <div className="hc5-photo-offer-top">
         <div className="hc5-photo-offer-portrait">
           <img src={photo.url} alt="Professora Elisa sorrindo" loading="lazy" />
@@ -27,7 +23,7 @@ export const MiniValueOffer = () => (
       <div className="hc5-photo-offer-trust">
         <div><ShieldCheck aria-hidden="true" /><span>Compra<br /><strong>100% segura</strong></span></div>
         <div><Zap aria-hidden="true" /><span>Acesso<br /><strong>imediato</strong></span></div>
-        <div><Flame aria-hidden="true" /><span>Pagamento<br /><strong>pela Hotmart</strong></span></div>
+        <div><svg className="hc5-photo-offer-hotmart" viewBox="0 0 32 40" aria-hidden="true"><path d="M18 1C19 10 30 12 30 24a14 14 0 0 1-28 0C2 17 6 11 11 7c-1 7 1 9 3 10C18 13 19 8 18 1Z" fill="currentColor" stroke="none" /><circle cx="16" cy="25" r="6" fill="hsl(0 0% 100%)" stroke="none" /></svg><span>Pagamento<br /><strong>pela Hotmart</strong></span></div>
       </div>
       <button type="button" onClick={openCheckout} className="hc5-photo-offer-cta">
         <Monitor aria-hidden="true" />
