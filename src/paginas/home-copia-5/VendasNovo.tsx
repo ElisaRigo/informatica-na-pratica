@@ -40,7 +40,7 @@ const homeVideoThumb = "/images/capa-primeiro-video-aprender.jpg";
 import certificado from "@/versoes/homebackup/assets/certificado-exemplo.png";
 import recadoVideo from "@/assets/agora-recado-professora-leve.mp4.asset.json";
 const aulaGratisThumb = "/images/capa-segunda-aula.jpg";
-import freeClassCover from "@/assets/hc5-aula-demonstrativa.png.asset.json";
+import freeClassCover from "@/assets/hc5-segundo-video.png.asset.json";
 const freeClassThumb = freeClassCover.url;
 import avatar1 from "@/versoes/homebackup/assets/testimonial-new-1.jpg";
 import avatar2 from "@/versoes/homebackup/assets/testimonial-new-2.jpg";
