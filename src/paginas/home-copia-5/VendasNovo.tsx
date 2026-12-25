@@ -595,6 +595,20 @@ const Instructor = ({ photo = elisa }: { photo?: string }) => {
             </div>
           </div>
           <CTA size="md">Quero aprender sem medo!</CTA>
+          <div className="mt-4 rounded-2xl border border-green-200 bg-green-50 p-4 text-center">
+            <h3 className="text-lg font-bold text-slate-900">Ainda tem alguma dúvida?</h3>
+            <p className="mt-1 text-base leading-snug text-slate-700">Fale comigo no WhatsApp. Eu te ajudo a dar o primeiro passo.</p>
+            <a
+              href={WHATS_LINK}
+              target="_blank"
+              rel="noopener noreferrer"
+              onClick={trackWhats}
+              className="mt-3 inline-flex min-h-11 items-center justify-center gap-2 rounded-xl bg-green-600 px-4 py-3 text-base font-bold text-white hover:bg-green-700"
+            >
+              <MessageCircle className="h-5 w-5 shrink-0" aria-hidden="true" />
+              Falar com a Professora Elisa
+            </a>
+          </div>
         </div>
       </div>
     </div>

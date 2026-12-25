@@ -25,5 +25,10 @@
 # Clareza da oferta na home 5
 - [x] Incluir Guias Práticos Ilustrados na oferta final e padronizar o nome na primeira oferta.
 - [x] Remover a restrição visual “no PIX” do preço à vista, preservando valor e parcelamento.
-- [x] Integrar WhatsApp à barra inferior no celular, sem cobrir o conteúdo com uma bolinha separada.
+- [x] Manter WhatsApp separado acima da barra inferior, conforme preferência do dono.
 - [x] Conferir oferta, barra inferior e contato no celular e no computador.
+
+# Contato na professora da home 5
+- [x] Restaurar WhatsApp flutuante e tamanho anterior do botão de compra.
+- [x] Incluir mini seção de contato na apresentação da professora.
+- [x] Conferir posição, leitura e link de contato no celular e no computador.
