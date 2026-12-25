@@ -29,8 +29,6 @@
 .hc5-photo-offer-anchor del { text-decoration-color: #a92a2a; text-decoration-thickness: 2px; }
 .hc5-photo-offer-price { margin: 0; color: #008c09; font-weight: 900; font-size: 9.55cqw; line-height: 1.2; letter-spacing: -.045em; white-space: nowrap; -webkit-text-stroke: .08cqw currentColor; }
 .hc5-photo-offer-installments { display: inline-block; margin: 1.2cqw 0 0; border-radius: 8cqw; padding: .7cqw 2.7cqw; background: #cee5ff; font-size: 3.4cqw; line-height: 1.4; letter-spacing: -.04em; white-space: nowrap; }
-.hc5-photo-offer-bonuses { display: flex; align-items: center; justify-content: center; gap: 1.2cqw; margin: 2.5cqw -1cqw 0; color: #ee3b00; font-size: 3.3cqw; font-weight: 700; line-height: 1.4; letter-spacing: -.04em; white-space: nowrap; }
-.hc5-photo-offer-bonuses svg { width: 3.9cqw; height: 3.9cqw; flex-shrink: 0; }
 .hc5-photo-offer-trust { position: absolute; top: 61%; left: 8.2%; right: 5.2%; height: 6.5%; display: grid; grid-template-columns: 1.1fr 1fr 1.2fr; }
 .hc5-photo-offer-trust > div { display: flex; align-items: center; justify-content: center; gap: 2cqw; font-size: 2.65cqw; line-height: 1.4; letter-spacing: -.025em; }
 .hc5-photo-offer-trust > div + div { border-left: 1px solid #43adff; }
