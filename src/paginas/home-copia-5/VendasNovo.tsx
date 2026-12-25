@@ -513,9 +513,12 @@ const AulaDemonstrativa = () => {
 
         <div className={warm ? "text-center mt-4 md:mt-6" : "text-center space-y-4 mt-8 md:mt-10"}>
           {warm ? (
+          <>
+          <SocialProofRow />
           <p className="text-slate-100 text-lg md:text-xl max-w-2xl mx-auto leading-snug text-balance font-semibold">
             Mais de <strong className="text-green-300">15.000 pessoas</strong> começaram assim, do zero. <span className="text-sky-300">Agora é a sua vez.</span>
           </p>
+          </>
           ) : (
           <p className="text-slate-200 text-base md:text-lg max-w-2xl mx-auto leading-relaxed">
             Essa é a mesma didática que já fez <strong className="text-white">+15.000 pessoas</strong> saírem do
