@@ -774,11 +774,11 @@ const ModulesWarm = () => {
             <HeartHandshake className="w-4 h-4" /> Feito para quem está começando
           </span>
           <h2 className="text-3xl md:text-5xl font-black text-white leading-tight mb-3">
-            Um passo de cada vez,<br />
+            Tudo o que você vai aprender,<br />
             <span className="text-sky-300">sempre com a minha ajuda</span>
           </h2>
           <p className="text-slate-200 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed">
-            Tudo muito simples, do primeiro clique até usar o computador sozinho(a). Você nunca fica perdido(a).
+            São +90 videoaulas práticas, organizadas em 6 módulos, do básico ao essencial.
           </p>
         </div>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-3 max-w-4xl mx-auto mb-8">
