@@ -766,9 +766,12 @@ const ModulesWarm = () => {
           <span className="inline-flex items-center gap-2 bg-green-500/15 text-green-300 text-sm font-bold px-4 py-2 rounded-full mb-4">
             <HeartHandshake className="w-4 h-4" /> Feito para quem está começando
           </span>
-          <h2 className="text-3xl md:text-5xl font-black text-white leading-tight mb-3">
-            Tudo o que você vai aprender,<br />
-            <span className="text-sky-300">sempre com a minha ajuda</span>
+          <h2 className="flex items-center justify-center gap-2 md:gap-3 [font-size:min(4.8vw,24px)] md:text-5xl font-black text-white leading-tight mb-3">
+            <BookOpen className="h-[1.4em] w-[1.4em] shrink-0 text-sky-300" aria-hidden="true" />
+            <span>
+              <span className="block whitespace-nowrap">Tudo o que você vai aprender,</span>
+              <span className="block whitespace-nowrap text-sky-300">sempre com a minha ajuda</span>
+            </span>
           </h2>
           <p className="text-slate-200 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed">
             São +90 videoaulas práticas, organizadas em 6 módulos, do básico ao essencial.
