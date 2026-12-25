@@ -4,7 +4,7 @@
 - [x] Mostrar botão fixo somente após ultrapassar a seção dos guias.
 - [x] Atualizar abertura instantânea e testar celular, computador, compra e páginas independentes.
 - [x] Colocar a apresentação de /home-copia na home `/`, mantendo /agora e as cópias independentes.
-- [ ] Reconstruir a abertura instantânea para a primeira tela de /home-copia — aguardando a decisão do dono.
+- [ ] Reconstruir a abertura instantânea para a primeira tela da nova home — aguardando a decisão do dono.
 
 # Cópia independente
 - [x] Copiar /home-copia-5 para /home-copia-6 com apresentação e oferta isoladas.
@@ -40,3 +40,7 @@
 
 # Legibilidade da primeira oferta
 - [x] Aumentar espaçamento, corrigir ícone Hotmart, mover avatares acima da oferta e retirar faixa azul; conferir celular e computador.
+
+# Conteúdo da cópia 5 na home
+- [x] Copiar a apresentação completa da /home-copia-5 para a home, com estilos e controles independentes.
+- [x] Conferir home, presente, compra, celular, computador e preservação da cópia 5.
