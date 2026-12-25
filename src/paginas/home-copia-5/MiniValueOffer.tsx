@@ -17,7 +17,7 @@ export const MiniValueOffer = () => (
           <p className="hc5-photo-offer-anchor">de <del>R$ 497,00</del> por apenas</p>
           <p className="hc5-photo-offer-price">R$ 297,00</p>
           <p className="hc5-photo-offer-installments">ou <strong>12x de R$ 30,72</strong> no cartão</p>
-          <p className="hc5-photo-offer-bonuses"><Gift aria-hidden="true" /><span>Hoje você leva + <strong>4 bônus exclusivos</strong></span></p>
+          <p className="hc5-photo-offer-bonuses"><Gift aria-hidden="true" /><span>Hoje você leva os "Guias Ilustrados" + "<strong>4 bônus exclusivos"</strong></span></p>
         </div>
       </div>
       <div className="hc5-photo-offer-trust">
