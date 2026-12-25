@@ -68,7 +68,7 @@ export function GuideGift() {
         <div id="hc5-gift-reveal" hidden={!open} className="hc5-gift-reveal" role="region" aria-label="Seu presente: 4 Guias Práticos Ilustrados" aria-live="polite">
           {open && <>
             <span className="hc5-gift-eyebrow"><Gift aria-hidden="true" /> Um presente especial para você!</span>
-            <h2 id="hc5-gift-reveal-heading">Além do curso completo, você ganha <span>4 Guias Práticos Ilustrados</span></h2>
+            <h2 id="hc5-gift-reveal-heading">Além do curso completo, você ganha <span>Coleção de Guias  Práticos Ilustrados</span></h2>
             <p className="hc5-gift-description">Guias completos para consultar quando esquecer um passo. <strong>Toque em um guia para ver por dentro.</strong></p>
             <ul className="hc5-gift-guides">
               {guides.map((guide, index) => <li key={guide.name}>
