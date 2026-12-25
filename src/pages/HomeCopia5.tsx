@@ -2,7 +2,7 @@ import { LeadCaptureDialog } from "@/components/LeadCaptureDialog";
 import { useLeadCaptureDialog } from "@/hooks/useLeadCaptureDialog";
 import VendasNovo from "@/paginas/home-copia-5/VendasNovo";
 import headerLogo from "@/assets/logo-blue.png";
-import videoCover from "@/assets/home-copia-3-primeiro-video.png.asset.json";
+import videoCover from "@/assets/home-copia-5-nunca-mais-medo.png.asset.json";
 
 const HomeCopia5 = () => {
   const { isOpen, closeDialog } = useLeadCaptureDialog();
