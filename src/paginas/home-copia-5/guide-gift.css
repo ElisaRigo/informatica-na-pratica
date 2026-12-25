@@ -1,4 +1,4 @@
-.home-copia-5-light .hc5-gift-section { --gift-blue: #1748af; --gift-ink: #142b50; padding: 32px 16px; background: radial-gradient(ellipse at 50% 40%, #d8eaff, #f0f6ff 65%, #fff); border-block: 1px solid #c8dbf5; font-family: var(--hc5-heading-font); color: var(--gift-ink); }
+.home-copia-5-light .hc5-gift-section { --gift-blue: #1748af; --gift-ink: #142b50; padding: 32px 16px; background: #fff; border-block: 1px solid #c8dbf5; font-family: var(--hc5-heading-font); color: var(--gift-ink); }
 .home-copia-5-light .hc5-gift-wrap { max-width: 800px; margin: auto; text-align: center; }
 .home-copia-5-light .hc5-gift-eyebrow { display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; background: #fff2bc; border: 1px solid #eacb65; border-radius: 100px; color: #69470a; font-size: 14px; font-weight: 800; }
 .home-copia-5-light .hc5-gift-eyebrow svg { width: 19px; height: 19px; }
@@ -18,7 +18,7 @@
 .home-copia-5-light :is(.hc5-gift-box, .hc5-gift-buy):focus-visible { outline: 3px solid #1748af; outline-offset: 5px; }
 @keyframes hc5-gift-appear { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
 .home-copia-5-light .hc5-gift-section { scroll-margin-top: 8px; }
-.home-copia-5-light .hc5-gift-section:not(.is-open) { --gift-navy: 219 89% 21%; --gift-gold: 46 100% 52%; --gift-paper: 211 100% 96%; --gift-white: 0 0% 100%; padding: 18px 12px; background: radial-gradient(ellipse at center, hsl(var(--gift-paper)), hsl(210 100% 94%)); }
+.home-copia-5-light .hc5-gift-section:not(.is-open) { --gift-navy: 219 89% 21%; --gift-gold: 46 100% 52%; --gift-paper: 211 100% 96%; --gift-white: 0 0% 100%; padding: 18px 12px; background: #fff; }
 .home-copia-5-light .hc5-gift-section:not(.is-open) .hc5-gift-wrap { max-width: 590px; }
 .home-copia-5-light .hc5-gift-section:not(.is-open) .hc5-gift-eyebrow { padding: 6px 16px; border: 0; background: hsl(var(--gift-gold)); color: hsl(var(--gift-navy)); font-size: clamp(14px, 3.8vw, 17px); }
 .home-copia-5-light .hc5-gift-section:not(.is-open) h2 { margin: 9px 0 7px; font-size: clamp(20px, 5.2vw, 28px); line-height: 1.25; letter-spacing: -.035em; color: hsl(var(--gift-navy)); }
@@ -35,7 +35,7 @@
 .home-copia-5-light .hc5-gift-section:not(.is-open) .hc5-gift-footnote { display: flex; justify-content: center; align-items: center; gap: 4px; font-size: clamp(12px, 3.4vw, 16px); line-height: 1.3; color: hsl(var(--gift-navy)); }
 .home-copia-5-light .hc5-gift-footnote svg { width: 17px; height: 17px; flex: none; stroke-width: 3; }
 @media (max-width: 600px) { .home-copia-5-light .hc5-gift-desktop-break { display: none; } }
-.home-copia-5-light .hc5-gift-section.is-open { position: relative; isolation: isolate; overflow: hidden; padding: 12px 12px 28px; background: radial-gradient(ellipse at 50% 38%, #fff 5%, #e9f5ff 55%, #bedfff 100%); }
+.home-copia-5-light .hc5-gift-section.is-open { position: relative; isolation: isolate; overflow: hidden; padding: 12px 12px 28px; background: #fff; }
 .home-copia-5-light .hc5-gift-section.is-open::after { content: ""; position: absolute; z-index: -1; bottom: -24px; left: -5%; width: 110%; height: 48px; border-radius: 50% 50% 0 0; background: linear-gradient(100deg, #0573ea, #0541ba); transform: rotate(-2deg); }
 .home-copia-5-light .hc5-gift-reveal-controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 4px 12px; }
 .home-copia-5-light .hc5-gift-close { position: fixed; top: max(12px, env(safe-area-inset-top)); left: max(12px, env(safe-area-inset-left)); z-index: 50; display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; padding: 8px; border: 2px solid #fff; border-radius: 50%; background: #142b50; color: #fff; box-shadow: 0 3px 12px #142b5066; cursor: pointer; }
