@@ -455,7 +455,6 @@ const AulaDemonstrativa = () => {
         </div>
 
         <p className="text-center text-slate-300 text-sm md:text-base mt-3 mb-2 leading-relaxed flex items-start justify-center gap-2 max-w-2xl mx-auto">
-          <CheckCircle2 className="w-4 h-4 text-green-400 shrink-0 mt-1" />
           {warm ? "Você vai aprender comigo, como se eu estivesse ao seu lado. Repita sempre que precisar!" : "Sem termos difíceis. Sem pressa. A professora explica cada clique como se você estivesse do lado dela."}
         </p>
       </div>
