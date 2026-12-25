@@ -367,14 +367,15 @@ const AulaDemonstrativa = () => {
       (title): title is HTMLHeadingElement => title !== null,
     );
     const fitTitles = () => {
-      for (const title of titles) {
-        title.style.fontSize = "72px";
-        const range = document.createRange();
-        range.selectNodeContents(title);
-        const textWidth = range.getBoundingClientRect().width;
-        if (textWidth > 0) {
-          title.style.fontSize = `${Math.min(72, 72 * (title.clientWidth - 2) / textWidth)}px`;
-        }
+      const referenceTitle = firstTitleRef.current;
+      if (!referenceTitle) return;
+      referenceTitle.style.fontSize = "72px";
+      const range = document.createRange();
+      range.selectNodeContents(referenceTitle);
+      const textWidth = range.getBoundingClientRect().width;
+      if (textWidth > 0) {
+        const fontSize = `${Math.min(72, 72 * (referenceTitle.clientWidth - 2) / textWidth)}px`;
+        titles.forEach((title) => { title.style.fontSize = fontSize; });
       }
     };
     const observer = new ResizeObserver(fitTitles);
@@ -465,7 +466,7 @@ const AulaDemonstrativa = () => {
           {warm ? (
             <>
               <h2 ref={secondTitleRef} className="-mx-2 md:mx-0 font-black text-white leading-tight whitespace-nowrap text-3xl md:text-6xl">
-                Você aprende <span className="text-green-300">Fazendo junto!</span>
+                Você aprende <span className="text-sky-300">Fazendo junto!</span>
               </h2>
               <p className="text-slate-200 text-lg md:text-xl mt-3 max-w-2xl mx-auto leading-relaxed">
                 🎥 Assista e sinta como vai ser o seu curso, do começo ao fim.
