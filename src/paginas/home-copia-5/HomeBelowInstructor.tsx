@@ -1,5 +1,5 @@
 import { useRef, useState } from "react";
-import { ShieldCheck, Lock, CheckCircle2, Monitor, Infinity as InfinityIcon, ChevronDown, Play, Pause, Volume2, Smartphone, ThumbsUp, Heart, Gift } from "lucide-react";
+import { ShieldCheck, Lock, CheckCircle2, Monitor, ArrowRight, Infinity as InfinityIcon, ChevronDown, Play, Pause, Volume2, Smartphone, ThumbsUp, Heart, Gift } from "lucide-react";
 import { openCheckout } from "./checkout";
 import { HomeBonuses } from "./HomeBonuses";
 import { HomeWhatsAppButton } from "./HomeWhatsAppButton";
@@ -569,10 +569,11 @@ const StickyMobile = () => (
   <div data-testid="hc5-home-fixed-bar" className="md:hidden fixed bottom-0 inset-x-0 z-30 bg-white border-t border-slate-200 px-2 py-3 shadow-2xl">
     <button
       onClick={() => openCheckout()}
-      className="w-full bg-green-600 active:scale-[.99] text-white font-extrabold py-4 rounded-xl flex items-center justify-center gap-2 [font-size:min(7.2vw,29px)] leading-[1.15]"
+      className="w-full bg-green-600 active:scale-[.99] text-white font-extrabold px-2 py-4 rounded-xl flex items-center justify-center gap-1.5 [font-size:min(5vw,24px)] leading-[1.15] whitespace-nowrap"
     >
       <Monitor className="h-[1.05em] w-[1.05em] shrink-0" strokeWidth={2.5} />
-      Quero aprender informática!
+      <span>Quero aprender informática!</span>
+      <ArrowRight className="h-[1.05em] w-[1.05em] shrink-0" strokeWidth={2.5} aria-hidden="true" />
     </button>
   </div>
 );
