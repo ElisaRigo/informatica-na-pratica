@@ -11,6 +11,7 @@
 - [x] Conferir a nova página e preservar a original e a home.
 
 # Presente na home 5
+- [x] Reformular a revelação conforme os dois exemplos, mantendo guias, fechamento e uma única dobra; conferir no celular e computador.
 - [x] Criar arte nova e seção interativa de guias como bônus das aulas.
 - [x] Retirar o pop-up e restaurar compra direta por R$ 297.
 - [x] Testar celular, computador, compra e isolamento das outras páginas.

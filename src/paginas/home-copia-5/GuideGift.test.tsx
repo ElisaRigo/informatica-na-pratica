@@ -14,7 +14,7 @@ afterEach(() => { cleanup(); vi.restoreAllMocks(); vi.unstubAllGlobals(); });
 it("reveals the four real guides and enlarges one without starting checkout", () => {
   const checkout = vi.spyOn(window, "open").mockReturnValue(null);
   render(<GuideGift />);
-  expect(screen.queryByRole("button", { name: "Quero o curso + meu presente!" })).not.toBeInTheDocument();
+  expect(screen.queryByRole("button", { name: "Quero aprender informática!" })).not.toBeInTheDocument();
   fireEvent.click(screen.getByRole("button", { name: "Abrir meu presente" }));
   expect(screen.getByRole("region", { name: "Seu presente: 4 Guias Práticos Ilustrados" })).toBeVisible();
   expect(screen.getAllByRole("button", { name: /^Ampliar guia / })).toHaveLength(4);

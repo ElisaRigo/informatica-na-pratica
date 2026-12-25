@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import * as Dialog from "@radix-ui/react-dialog";
-import { BookOpen, Check, ChevronLeft, ChevronRight, Gift, Infinity as InfinityIcon, Printer, ShieldCheck, X, ZoomIn } from "lucide-react";
+import { BookOpen, Check, ChevronLeft, ChevronRight, CircleChevronRight, Gift, Infinity as InfinityIcon, Monitor, Printer, ShieldCheck, X, ZoomIn } from "lucide-react";
 import giftArt from "@/assets/hc5-presente-guias-reais.webp.asset.json";
 import primeirosPassos from "@/assets/hc5-guia-primeiros-passos.webp.asset.json";
 import primeirosPassosMini from "@/assets/hc5-guia-primeiros-passos-mini.webp.asset.json";
@@ -86,10 +86,10 @@ export function GuideGift() {
           {open && <>
             <div className="hc5-gift-reveal-controls">
               <button type="button" className="hc5-gift-eyebrow" onClick={closeGift} aria-expanded={true} aria-controls="hc5-gift-reveal" aria-label="Recolher presente pelo selo"><Gift aria-hidden="true" /> Um presente especial para você!</button>
-              <button type="button" className="hc5-gift-close" onClick={closeGift}><X aria-hidden="true" /> Fechar presente</button>
+              <button type="button" className="hc5-gift-close" onClick={closeGift} title="Fechar presente"><X aria-hidden="true" /><span className="sr-only">Fechar presente</span></button>
             </div>
-            <h2 id="hc5-gift-reveal-heading">Além do curso completo, você ganha <span>Coleção de Guias  Práticos Ilustrados</span></h2>
-            <p className="hc5-gift-description">Guias completos para consultar quando esquecer um passo. <strong>Toque em um guia para ver por dentro.</strong></p>
+            <h2 id="hc5-gift-reveal-heading">Além do curso completo, você ganha uma <span>Coleção de <strong>Guias Práticos Ilustrados!</strong></span></h2>
+            <div className="hc5-gift-description"><BookOpen aria-hidden="true" /><p><strong>Esqueceu como fazer alguma coisa?</strong><br />Consulte seus guias e relembre cada passo, <b>sempre que precisar!</b></p></div>
             <ul className="hc5-gift-guides">
               {guides.map((guide, index) => <li key={guide.name}>
                 <button type="button" onClick={() => view(index)} aria-label={`Ampliar guia ${guide.name}`}>
@@ -104,8 +104,8 @@ export function GuideGift() {
               <span><InfinityIcon aria-hidden="true" /> Consulte sempre que precisar</span>
             </div>
             <p className="hc5-gift-included"><Check aria-hidden="true" /><span>Tudo incluso na sua matrícula, <strong>sem pagar nada a mais!</strong></span></p>
-            <button type="button" className="hc5-gift-buy" onClick={openCheckout}>Quero o curso + meu presente!</button>
-            <p className="hc5-gift-safety"><ShieldCheck aria-hidden="true" /> 7 dias de garantia • Acesso vitalício</p>
+            <button type="button" className="hc5-gift-buy" onClick={openCheckout}><Monitor aria-hidden="true" /><span>Quero aprender informática!</span><CircleChevronRight aria-hidden="true" /></button>
+            <p className="hc5-gift-safety"><span><ShieldCheck aria-hidden="true" /> Garantia de 7 dias</span><span><InfinityIcon aria-hidden="true" /> Acesso vitalício</span></p>
           </>}
         </div>
       </div>
