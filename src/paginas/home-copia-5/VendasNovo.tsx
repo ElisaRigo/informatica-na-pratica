@@ -775,7 +775,7 @@ const ModulesWarm = () => {
             </span>
           </h2>
           <p className="text-slate-200 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed">
-            São +90 videoaulas práticas, organizadas em 6 módulos, do básico ao essencial.
+            +90 videoaulas práticas!
           </p>
         </div>
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-4">
