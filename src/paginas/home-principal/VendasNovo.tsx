@@ -233,6 +233,11 @@ const HeroOffer = () => (
 // ───────────────────────── Hero ─────────────────────────
 const Hero = ({ videoThumb = homeVideoThumb, centerPlay = false, headline, hidePrograms = false, showCourseSeals = false }: { videoThumb?: string; centerPlay?: boolean; headline?: ReactNode; hidePrograms?: boolean; showCourseSeals?: boolean }) => {
   const [isPlaying, setIsPlaying] = useState(() => Boolean((window as Window & { __homeEarlyVideo?: boolean }).__homeEarlyVideo));
+  useEffect(() => {
+    const playEarlyVideo = () => setIsPlaying(true);
+    window.addEventListener("home-principal:early-video", playEarlyVideo);
+    return () => window.removeEventListener("home-principal:early-video", playEarlyVideo);
+  }, []);
   return (
     <section className="hp-compact-hero relative bg-gradient-to-b from-blue-500/10 via-transparent to-transparent">
 
@@ -264,6 +269,7 @@ const Hero = ({ videoThumb = homeVideoThumb, centerPlay = false, headline, hideP
                   alt="Aula demonstrativa gratuita"
                   className="w-full h-full object-cover"
                   loading="eager"
+                  fetchPriority="high"
                 />
                 {centerPlay ? (
                   <button

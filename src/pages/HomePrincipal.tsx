@@ -1,3 +1,5 @@
+import { useEffect } from "react";
+import { finishInitialHome } from "@/paginas/home-principal/initial-home-handoff";
 import { LeadCaptureDialog } from "@/components/LeadCaptureDialog";
 import { useLeadCaptureDialog } from "@/hooks/useLeadCaptureDialog";
 import VendasNovo from "@/paginas/home-principal/VendasNovo";
@@ -6,6 +8,16 @@ import videoCover from "@/assets/home-copia-5-nunca-mais-medo.png.asset.json";
 
 const HomePrincipal = () => {
   const { isOpen, closeDialog } = useLeadCaptureDialog();
+  useEffect(() => {
+    let active = true;
+    const images = Array.from(document.querySelectorAll<HTMLImageElement>(".hp-header-logo, .hp-hero-video img"));
+    Promise.all(images.map(image => image.decode().catch(() => undefined)))
+      .then(() => document.fonts.ready)
+      .then(() => requestAnimationFrame(() => requestAnimationFrame(() => {
+        if (active) finishInitialHome();
+      })));
+    return () => { active = false; };
+  }, []);
   return (
     <div className="min-h-screen">
       <VendasNovo

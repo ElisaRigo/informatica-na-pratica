@@ -36,7 +36,7 @@
 
 - Keep `/06` on the July 6 snapshot module with local dependencies and root-scoped styles so home changes never alter the archive.
 - Keep `/` on an isolated snapshot of `/home-copia-5` under `src/paginas/home-principal/`, with `hp-` styles and local presentation dependencies, so edits to the home and saved copies never change each other.
-- The root instant first paint is disabled while `/` shows the home-principal presentation, because the inlined snapshot depicts a different first screen; the snapshot files stay under `src/paginas/home-agora/` to be rebuilt from whichever page the home actually renders.
+- Inline the root-only mobile/desktop first-screen snapshots from `home-principal` through Vite; refresh snapshots and video hotspot geometry when its top changes, and reveal only after the mounted home images are ready, preserving early video clicks and scroll.
 
 - Keep the home discount flow local to `home-agora`: all purchase controls request its dialog, and only accepting the gift emits checkout-start events with the actual discounted amount; historical helpers remain unchanged.
 

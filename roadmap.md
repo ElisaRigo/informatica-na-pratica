@@ -4,7 +4,7 @@
 - [x] Mostrar botão fixo somente após ultrapassar a seção dos guias.
 - [x] Atualizar abertura instantânea e testar celular, computador, compra e páginas independentes.
 - [x] Colocar a apresentação de /home-copia na home `/`, mantendo /agora e as cópias independentes.
-- [ ] Reconstruir a abertura instantânea para a primeira tela da nova home — aguardando a decisão do dono.
+- [x] Reconstruir e conferir a abertura instantânea da home atual, com pré-carregamento da capa e da logo e preservação dos cliques.
 
 # Cópia independente
 - [x] Copiar /home-copia-5 para /home-copia-6 com apresentação e oferta isoladas.
