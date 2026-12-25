@@ -304,7 +304,7 @@ const Hero = ({ videoThumb = homeVideoThumb, centerPlay = false, headline, hideP
           </div>
 
           <p className="hc5-hero-support mx-auto mb-4 max-w-3xl text-xl font-medium leading-relaxed text-primary-foreground md:text-2xl">
-            Vou te ajudar a criar documentos, planilhas, enviar e-mails e muito mais, sem depender <span className="whitespace-nowrap">de ninguém!</span>
+            Vou te ajudar a criar documentos, planilhas, enviar e-mails e muito mais, <strong className="font-bold">sem depender <span className="whitespace-nowrap">de ninguém!</span></strong>
           </p>
 
 
