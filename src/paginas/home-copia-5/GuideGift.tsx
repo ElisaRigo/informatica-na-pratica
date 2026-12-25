@@ -28,6 +28,15 @@ export function GuideGift() {
   const trigger = useRef<HTMLElement | null>(null);
 
   useEffect(() => {
+    if (!open || viewing !== null || !section.current) return;
+    const observer = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting) setOpen(false);
+    }, { threshold: 0 });
+    observer.observe(section.current);
+    return () => observer.disconnect();
+  }, [open, viewing]);
+
+  useEffect(() => {
     const back = () => { ownsHistory.current = false; setViewing(null); };
     window.addEventListener("popstate", back);
     return () => window.removeEventListener("popstate", back);
@@ -36,6 +45,12 @@ export function GuideGift() {
   const reveal = () => {
     setOpen(true);
     requestAnimationFrame(() => section.current?.scrollIntoView?.({ block: "start", behavior: "smooth" }));
+  };
+  const closeGift = () => {
+    setOpen(false);
+    requestAnimationFrame(() => {
+      section.current?.querySelector<HTMLButtonElement>(".hc5-gift-box")?.focus({ preventScroll: true });
+    });
   };
   const view = (index: number) => {
     trigger.current = document.activeElement as HTMLElement;
@@ -69,7 +84,10 @@ export function GuideGift() {
         </>}
         <div id="hc5-gift-reveal" hidden={!open} className="hc5-gift-reveal" role="region" aria-label="Seu presente: 4 Guias Práticos Ilustrados" aria-live="polite">
           {open && <>
-            <span className="hc5-gift-eyebrow"><Gift aria-hidden="true" /> Um presente especial para você!</span>
+            <div className="hc5-gift-reveal-controls">
+              <button type="button" className="hc5-gift-eyebrow" onClick={closeGift} aria-expanded={true} aria-controls="hc5-gift-reveal" aria-label="Recolher presente pelo selo"><Gift aria-hidden="true" /> Um presente especial para você!</button>
+              <button type="button" className="hc5-gift-close" onClick={closeGift}><X aria-hidden="true" /> Fechar presente</button>
+            </div>
             <h2 id="hc5-gift-reveal-heading">Além do curso completo, você ganha <span>Coleção de Guias  Práticos Ilustrados</span></h2>
             <p className="hc5-gift-description">Guias completos para consultar quando esquecer um passo. <strong>Toque em um guia para ver por dentro.</strong></p>
             <ul className="hc5-gift-guides">

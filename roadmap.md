@@ -16,6 +16,7 @@
 - [x] Testar celular, computador, compra e isolamento das outras páginas.
 - [x] Revelar as 4 páginas reais dos guias em uma única tela, com ampliação ao toque.
 - [x] Compactar a apresentação do presente conforme o exemplo, com os quatro guias reais na caixa, e conferir a abertura.
+- [x] Recolher pelo botão e pelo selo amarelo, voltar à caixa ao sair completamente da tela e conferir reabertura no celular e computador.
 
 # Seções finais da home 5
 - [x] Copiar as seções abaixo da professora da home atual, sem a seção de conteúdo, mantendo as páginas independentes.
