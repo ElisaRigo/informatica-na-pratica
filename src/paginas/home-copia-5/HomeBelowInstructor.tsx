@@ -419,7 +419,7 @@ const Pricing = () => (
           <p className="text-amber-600 font-bold text-sm md:text-base mt-2 flex items-center justify-center gap-1.5">
             <Gift className="w-4 h-4" /> Hoje você leva 4 bônus exclusivos
           </p>
-          <p className="text-lg text-slate-700 mt-2">à vista no PIX</p>
+          <p className="text-lg text-slate-700 mt-2">à vista</p>
           <p className="text-base text-slate-600 mt-1">
             ou <strong className="text-slate-900">12x de R$ 30,72</strong> no cartão
           </p>
@@ -428,6 +428,7 @@ const Pricing = () => (
         <ul className="space-y-3 mb-6">
           {[
             "+90 videoaulas passo a passo",
+            "Coleção de Guias Práticos Ilustrados de presente",
             "Acesso vitalício — assiste quantas vezes quiser",
             "Certificado de conclusão",
             "Suporte direto com a professora",
@@ -566,15 +567,16 @@ const Footer = () => (
 
 // ───────────────────────── Sticky Mobile CTA ─────────────────────────
 const StickyMobile = () => (
-  <div data-testid="hc5-home-fixed-bar" className="md:hidden fixed bottom-0 inset-x-0 z-30 bg-white border-t border-slate-200 px-2 py-3 shadow-2xl">
+  <div data-testid="hc5-home-fixed-bar" className="md:hidden fixed bottom-0 inset-x-0 z-30 bg-white border-t border-slate-200 px-2 py-3 shadow-2xl flex items-center gap-2">
     <button
       onClick={() => openCheckout()}
-      className="w-full bg-green-600 active:scale-[.99] text-white font-extrabold px-2 py-4 rounded-xl flex items-center justify-center gap-1.5 [font-size:min(5vw,24px)] leading-[1.15] whitespace-nowrap"
+      className="min-w-0 flex-1 bg-green-600 active:scale-[.99] text-white font-extrabold px-2 py-4 rounded-xl flex items-center justify-center gap-1 [font-size:min(4.4vw,24px)] leading-[1.15] whitespace-nowrap"
     >
       <Monitor className="h-[1.05em] w-[1.05em] shrink-0" strokeWidth={2.5} />
       <span>Quero aprender informática!</span>
       <ArrowRight className="h-[1.05em] w-[1.05em] shrink-0" strokeWidth={2.5} aria-hidden="true" />
     </button>
+    <HomeWhatsAppButton compact />
   </div>
 );
 

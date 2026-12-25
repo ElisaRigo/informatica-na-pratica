@@ -21,3 +21,9 @@
 - [x] Copiar as seções abaixo da professora da home atual, sem a seção de conteúdo, mantendo as páginas independentes.
 - [x] Usar chamada final, rodapé, barra inferior e WhatsApp fixo no formato da home atual, com compra direta de R$ 297.
 - [x] Conferir a ordem, os controles e a compra no celular e no computador.
+
+# Clareza da oferta na home 5
+- [x] Incluir Guias Práticos Ilustrados na oferta final e padronizar o nome na primeira oferta.
+- [x] Remover a restrição visual “no PIX” do preço à vista, preservando valor e parcelamento.
+- [x] Integrar WhatsApp à barra inferior no celular, sem cobrir o conteúdo com uma bolinha separada.
+- [x] Conferir oferta, barra inferior e contato no celular e no computador.
