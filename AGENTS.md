@@ -39,3 +39,5 @@
 - The home's instant first paint uses versioned local first-fold screenshots inlined through Vite from `src/paginas/home-agora/initial-home.html`, with the local mount handoff; retake the screenshots whenever its first screen changes to avoid flashing an older home.
 
 - Keep the home discount flow local to `home-agora`: all purchase controls request its dialog, and only accepting the gift emits checkout-start events with the actual discounted amount; historical helpers remain unchanged.
+
+- Keep `/home-copia-5` on its own snapshot under `src/paginas/home-copia-5/`, with `hc5-` styles and its own discount event and presentation dependencies, so edits never change `/` or earlier copies; the root-only instant handoff stays on `/`.
