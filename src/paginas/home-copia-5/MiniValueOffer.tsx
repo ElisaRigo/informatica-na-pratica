@@ -1,9 +1,5 @@
 import { CircleChevronRight, Gift, Monitor, ShieldCheck, Zap } from "lucide-react";
 import photo from "@/assets/hc5-elisa-oferta-recortada.webp.asset.json";
-import primeirosPassos from "@/assets/hc5-guia-primeiros-passos-mini.webp.asset.json";
-import word from "@/assets/hc5-guia-word-mini.webp.asset.json";
-import excel from "@/assets/hc5-guia-excel-mini.webp.asset.json";
-import email from "@/assets/hc5-guia-email-mini.webp.asset.json";
 import { openCheckout } from "./checkout";
 import "./mini-value-offer.css";
 
@@ -17,14 +13,11 @@ export const MiniValueOffer = () => (
         <div className="hc5-photo-offer-copy">
           <h2 id="hc5-photo-offer-title">Curso Completo de <span>Informática</span></h2>
           <p className="hc5-photo-offer-summary">+90 videoaulas • Suporte Direto • Acesso vitalício</p>
-          <div className="hc5-photo-offer-gift">
-            <div className="hc5-photo-offer-gift-heading"><Gift aria-hidden="true" /><div><strong>Bônus Exclusivo!</strong><span>Coleção de Guias Práticos Ilustrados</span></div></div>
-            <div className="hc5-photo-offer-guides">
-              {[{ name: "Primeiros Passos", image: primeirosPassos }, { name: "Word", image: word }, { name: "Excel", image: excel }, { name: "E-mail", image: email }].map(guide => (
-                <div key={guide.name}><img src={guide.image.url} alt={`Guia real de ${guide.name}`} loading="lazy" /><span>{guide.name === "Primeiros Passos" ? "Computador" : guide.name}</span></div>
-              ))}
+          <div className="hc5-photo-offer-gifts">
+            <div className="hc5-photo-offer-gift">
+              <Gift aria-hidden="true" /><div><strong>Bônus exclusivo</strong><span>Coleção de Guias<br />Práticos Ilustrados</span></div>
             </div>
-            <p className="hc5-photo-offer-extra">+ 4 Bônus Especiais</p>
+            <div className="hc5-photo-offer-gift hc5-photo-offer-gift-extra"><Gift aria-hidden="true" /><strong>+ 4 bônus exclusivos</strong></div>
           </div>
         </div>
       </div>
