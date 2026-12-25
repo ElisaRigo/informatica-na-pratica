@@ -511,9 +511,9 @@ const AulaDemonstrativa = () => {
           )}
         </div>
 
-        <div className="text-center space-y-4 mt-8 md:mt-10">
+        <div className={warm ? "text-center mt-4 md:mt-6" : "text-center space-y-4 mt-8 md:mt-10"}>
           {warm ? (
-          <p className="text-slate-100 text-lg md:text-xl max-w-2xl mx-auto leading-relaxed font-semibold">
+          <p className="text-slate-100 text-lg md:text-xl max-w-2xl mx-auto leading-snug text-balance font-semibold">
             Mais de <strong className="text-green-300">15.000 pessoas</strong> começaram assim, do zero. <span className="text-sky-300">Agora é a sua vez.</span>
           </p>
           ) : (
