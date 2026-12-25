@@ -69,6 +69,7 @@ export function GuideGift() {
 
   return (
     <section ref={section} id="hc5-guides" className={`hc5-gift-section${open ? " is-open" : ""}`} aria-labelledby={open ? "hc5-gift-reveal-heading" : "hc5-gift-heading"}>
+      {open && <button type="button" className="hc5-gift-close" onClick={closeGift} title="Fechar presente" aria-label="Fechar presente"><X aria-hidden="true" /></button>}
       <div className="hc5-gift-wrap">
         {!open && <>
           <span className="hc5-gift-eyebrow"><Gift aria-hidden="true" /> Presente Especial para Você</span>
@@ -85,8 +86,7 @@ export function GuideGift() {
         <div id="hc5-gift-reveal" hidden={!open} className="hc5-gift-reveal" role="region" aria-label="Seu presente: 4 Guias Práticos Ilustrados" aria-live="polite">
           {open && <>
             <div className="hc5-gift-reveal-controls">
-              <button type="button" className="hc5-gift-eyebrow" onClick={closeGift} aria-expanded={true} aria-controls="hc5-gift-reveal" aria-label="Recolher presente pelo selo"><Gift aria-hidden="true" /> Um presente especial para você!</button>
-              <button type="button" className="hc5-gift-close" onClick={closeGift} title="Fechar presente"><X aria-hidden="true" /><span className="sr-only">Fechar presente</span></button>
+              <span className="hc5-gift-eyebrow"><Gift aria-hidden="true" /> Um presente especial para você!</span>
             </div>
             <h2 id="hc5-gift-reveal-heading">Além do curso completo, você ganha uma <span>Coleção de <strong>Guias Práticos Ilustrados!</strong></span></h2>
             <div className="hc5-gift-description"><BookOpen aria-hidden="true" /><p><strong>Esqueceu como fazer alguma coisa?</strong><br />Consulte seus guias e relembre cada passo, <b>sempre que precisar!</b></p></div>

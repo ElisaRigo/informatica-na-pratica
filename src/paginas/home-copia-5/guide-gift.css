@@ -38,10 +38,9 @@
 .home-copia-5-light .hc5-gift-section.is-open { position: relative; isolation: isolate; overflow: hidden; padding: 12px 12px 28px; background: radial-gradient(ellipse at 50% 38%, #fff 5%, #e9f5ff 55%, #bedfff 100%); }
 .home-copia-5-light .hc5-gift-section.is-open::after { content: ""; position: absolute; z-index: -1; bottom: -24px; left: -5%; width: 110%; height: 48px; border-radius: 50% 50% 0 0; background: linear-gradient(100deg, #0573ea, #0541ba); transform: rotate(-2deg); }
 .home-copia-5-light .hc5-gift-reveal-controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 4px 12px; }
-.home-copia-5-light .hc5-gift-reveal-controls button { cursor: pointer; min-height: 44px; }
-.home-copia-5-light .hc5-gift-close { display: inline-flex; align-items: center; justify-content: center; width: 44px; padding: 5px 8px; border-radius: 50%; background: #ffffff99; color: var(--gift-blue); }
-.home-copia-5-light .hc5-gift-close svg { width: 18px; height: 18px; }
-.home-copia-5-light .hc5-gift-reveal-controls button:focus-visible { outline: 3px solid var(--gift-blue); outline-offset: 3px; border-radius: 100px; }
+.home-copia-5-light .hc5-gift-close { position: fixed; top: max(12px, env(safe-area-inset-top)); left: max(12px, env(safe-area-inset-left)); z-index: 50; display: inline-flex; align-items: center; justify-content: center; width: 48px; height: 48px; padding: 8px; border: 2px solid #fff; border-radius: 50%; background: #142b50; color: #fff; box-shadow: 0 3px 12px #142b5066; cursor: pointer; }
+.home-copia-5-light .hc5-gift-close svg { width: 28px; height: 28px; stroke-width: 3; }
+.home-copia-5-light .hc5-gift-close:focus-visible { outline: 3px solid var(--gift-blue); outline-offset: 3px; }
 .home-copia-5-light .hc5-gift-section.is-open .hc5-gift-eyebrow { background: #ffd52c; border: 0; color: #102d65; font-size: clamp(11px, 3.3vw, 16px); gap: 5px; padding: 6px 10px; }
 .home-copia-5-light .hc5-gift-section.is-open h2 { margin: 5px 0 10px; font-size: clamp(15px, 4.1vw, 25px); line-height: 1.2; text-wrap: balance; font-style: italic; }
 .home-copia-5-light .hc5-gift-section.is-open h2 span { display: block; margin-top: 5px; padding: 6px 10px; border-radius: 100px; background: linear-gradient(#0757ca, #00358d); color: #fff; font-size: clamp(17px, 4.6vw, 30px); box-shadow: 0 3px 0 #ffffff; }

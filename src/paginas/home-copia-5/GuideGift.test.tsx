@@ -24,10 +24,10 @@ it("reveals the four real guides and enlarges one without starting checkout", ()
   expect(checkout).not.toHaveBeenCalled();
 });
 
-it.each(["Fechar presente", "Recolher presente pelo selo"])("returns to the gift box using %s and can reopen", (name) => {
+it("returns to the gift box using the single close control and can reopen", () => {
   render(<GuideGift />);
   fireEvent.click(screen.getByRole("button", { name: "Abrir meu presente" }));
-  fireEvent.click(screen.getByRole("button", { name }));
+  fireEvent.click(screen.getByRole("button", { name: "Fechar presente" }));
   expect(screen.getByRole("button", { name: "Abrir meu presente" })).toBeVisible();
   expect(screen.queryByRole("button", { name: "Ampliar guia Word" })).not.toBeInTheDocument();
   fireEvent.click(screen.getByRole("button", { name: "Abrir meu presente" }));
