@@ -34,3 +34,6 @@
 - [x] Restaurar WhatsApp flutuante e tamanho anterior do botão de compra.
 - [x] Incluir mini seção de contato na apresentação da professora.
 - [x] Conferir posição, leitura e link de contato no celular e no computador.
+
+# Primeira oferta da home 5
+- [x] Reproduzir o modelo aprovado com foto recortada, preço, selos, botão e garantia; conferir celular, computador e compra.
