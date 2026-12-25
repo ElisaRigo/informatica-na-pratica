@@ -14,3 +14,4 @@
 - [x] Criar arte nova e seção interativa de guias como bônus das aulas.
 - [x] Retirar o pop-up e restaurar compra direta por R$ 297.
 - [x] Testar celular, computador, compra e isolamento das outras páginas.
+- [x] Revelar as 4 páginas reais dos guias em uma única tela, com ampliação ao toque.

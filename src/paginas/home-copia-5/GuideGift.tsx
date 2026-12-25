@@ -1,51 +1,113 @@
-import { useState } from "react";
-import { Check, Gift, MousePointer2, Monitor, Copy, Mail, BookOpen, ShieldCheck } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
+import * as Dialog from "@radix-ui/react-dialog";
+import { BookOpen, Check, ChevronLeft, ChevronRight, Gift, Infinity as InfinityIcon, Printer, ShieldCheck, X, ZoomIn } from "lucide-react";
 import giftArt from "@/assets/hc5-presente-guias.webp.asset.json";
+import primeirosPassos from "@/assets/hc5-guia-primeiros-passos.webp.asset.json";
+import primeirosPassosMini from "@/assets/hc5-guia-primeiros-passos-mini.webp.asset.json";
+import word from "@/assets/hc5-guia-word.webp.asset.json";
+import wordMini from "@/assets/hc5-guia-word-mini.webp.asset.json";
+import excel from "@/assets/hc5-guia-excel.webp.asset.json";
+import excelMini from "@/assets/hc5-guia-excel-mini.webp.asset.json";
+import email from "@/assets/hc5-guia-email.webp.asset.json";
+import emailMini from "@/assets/hc5-guia-email-mini.webp.asset.json";
 import { openCheckout } from "./checkout";
 import "./guide-gift.css";
 
 const guides = [
-  { Icon: MousePointer2, title: "Primeiros passos", steps: ["Reconheça as teclas", "Use o mouse", "Pratique com calma"] },
-  { Icon: Monitor, title: "Área de trabalho", steps: ["Encontre os ícones", "Abra uma janela", "Organize sua tela"] },
-  { Icon: Copy, title: "Copiar e colar", steps: ["Selecione", "Copie", "Cole onde precisa"] },
-  { Icon: Mail, title: "E-mail sem complicação", steps: ["Abra seu e-mail", "Escreva a mensagem", "Envie com confiança"] },
+  { name: "Primeiros Passos", full: primeirosPassos.url, mini: primeirosPassosMini.url, alt: "Página do guia Primeiros Passos no Computador: criando e organizando pastas", w: 400, h: 565 },
+  { name: "Word", full: word.url, mini: wordMini.url, alt: "Página do guia Word sem Complicação: formatando textos", w: 400, h: 565 },
+  { name: "Excel", full: excel.url, mini: excelMini.url, alt: "Página do guia Excel sem Complicação: criando e personalizando gráficos", w: 400, h: 533 },
+  { name: "E-mail", full: email.url, mini: emailMini.url, alt: "Página do guia E-mail sem Complicação: escrevendo e enviando seu primeiro e-mail", w: 400, h: 528 },
 ];
 
 export function GuideGift() {
   const [open, setOpen] = useState(false);
+  const [viewing, setViewing] = useState<number | null>(null);
+  const section = useRef<HTMLElement>(null);
+  const ownsHistory = useRef(false);
+  const trigger = useRef<HTMLElement | null>(null);
+
+  useEffect(() => {
+    const back = () => { ownsHistory.current = false; setViewing(null); };
+    window.addEventListener("popstate", back);
+    return () => window.removeEventListener("popstate", back);
+  }, []);
+
+  const reveal = () => {
+    setOpen(true);
+    requestAnimationFrame(() => section.current?.scrollIntoView?.({ block: "start", behavior: "smooth" }));
+  };
+  const view = (index: number) => {
+    trigger.current = document.activeElement as HTMLElement;
+    if (!ownsHistory.current) {
+      window.history.pushState({ ...window.history.state, hc5Guide: true }, "");
+      ownsHistory.current = true;
+    }
+    setViewing(index);
+  };
+  const closeViewer = () => {
+    setViewing(null);
+    if (ownsHistory.current) { ownsHistory.current = false; window.history.back(); }
+  };
+  const step = (delta: number) => setViewing(current => current === null ? current : (current + delta + guides.length) % guides.length);
+  const current = viewing === null ? null : guides[viewing];
+
   return (
-    <section id="hc5-guides" className="hc5-gift-section" aria-labelledby="hc5-gift-heading">
+    <section ref={section} id="hc5-guides" className={`hc5-gift-section${open ? " is-open" : ""}`} aria-labelledby={open ? "hc5-gift-reveal-heading" : "hc5-gift-heading"}>
       <div className="hc5-gift-wrap">
-        <span className="hc5-gift-eyebrow"><Gift aria-hidden="true" /> Um carinho extra da Profª Elisa</span>
-        <h2 id="hc5-gift-heading">E além das aulas,<br /><span>você ganha um presente!</span></h2>
-        <p className="hc5-gift-intro">Para aqueles momentos em que você pensa:<br /><strong>“Como era mesmo que eu fazia?”</strong></p>
-        {!open ? (
-          <button type="button" className="hc5-gift-box" onClick={() => setOpen(true)} aria-expanded={false} aria-controls="hc5-gift-reveal" aria-label="Abrir meu presente">
+        {!open && <>
+          <span className="hc5-gift-eyebrow"><Gift aria-hidden="true" /> Um carinho extra da Profª Elisa</span>
+          <h2 id="hc5-gift-heading">E além das aulas,<br /><span>você ganha um presente!</span></h2>
+          <p className="hc5-gift-intro">Para aqueles momentos em que você pensa:<br /><strong>“Como era mesmo que eu fazia?”</strong></p>
+          <button type="button" className="hc5-gift-box" onClick={reveal} aria-expanded={false} aria-controls="hc5-gift-reveal" aria-label="Abrir meu presente">
             <img src={giftArt.url} alt="Caixa de presente azul com laço dourado" width="720" height="720" loading="lazy" />
             <span className="hc5-gift-open"><Gift aria-hidden="true" /> Abrir meu presente</span>
           </button>
-        ) : null}
-        <div id="hc5-gift-reveal" hidden={!open} className="hc5-gift-reveal" role="region" aria-label="Seu presente: Guias Práticos Visuais" aria-live="polite">
+          <p className="hc5-gift-footnote">Bônus incluído no curso completo, sem pagar a mais.<br />As aulas continuam sendo o principal.</p>
+        </>}
+        <div id="hc5-gift-reveal" hidden={!open} className="hc5-gift-reveal" role="region" aria-label="Seu presente: 4 Guias Práticos Ilustrados" aria-live="polite">
           {open && <>
-            <span className="hc5-gift-unlocked"><Check aria-hidden="true" /> Olha o que vai junto com seu curso!</span>
-            <h3>Guias Práticos Visuais</h3>
-            <p className="hc5-gift-description">Você aprende nas aulas e consulta os guias quando precisar lembrar de um passo. <strong>Um apoio para fazer com mais confiança.</strong></p>
-            <div className="hc5-gift-maps">
-              {guides.map(({ Icon, title, steps }, index) => <article key={title} className="hc5-gift-map">
-                <div className="hc5-gift-map-top"><Icon aria-hidden="true" /><span>GUIA {String(index + 1).padStart(2, "0")}</span></div>
-                <h4>{title}</h4>
-                <ol>{steps.map(step => <li key={step}>{step}</li>)}</ol>
-              </article>)}
+            <span className="hc5-gift-eyebrow"><Gift aria-hidden="true" /> Um presente especial para você!</span>
+            <h2 id="hc5-gift-reveal-heading">Além do curso completo, você ganha <span>4 Guias Práticos Ilustrados</span></h2>
+            <p className="hc5-gift-description">Guias completos para consultar quando esquecer um passo. <strong>Toque em um guia para ver por dentro.</strong></p>
+            <ul className="hc5-gift-guides">
+              {guides.map((guide, index) => <li key={guide.name}>
+                <button type="button" onClick={() => view(index)} aria-label={`Ampliar guia ${guide.name}`}>
+                  <span className="hc5-gift-page"><img src={guide.mini} alt="" width={guide.w} height={guide.h} /><ZoomIn aria-hidden="true" /></span>
+                  <span className="hc5-gift-guide-name">{guide.name}</span>
+                </button>
+              </li>)}
+            </ul>
+            <div className="hc5-gift-benefits">
+              <span><BookOpen aria-hidden="true" /> Passo a passo com imagens</span>
+              <span><Printer aria-hidden="true" /> Material digital para imprimir</span>
+              <span><InfinityIcon aria-hidden="true" /> Consulte sempre que precisar</span>
             </div>
-            <p className="hc5-gift-preview-note">Ilustrações dos temas dos guias. O material completo acompanha o curso.</p>
-            <div className="hc5-gift-benefits"><span><BookOpen aria-hidden="true" /> Consulta rápida</span><span><Check aria-hidden="true" /> Passos visuais</span><span><Gift aria-hidden="true" /> Sem pagar a mais</span></div>
-            <div className="hc5-gift-included"><strong>As aulas são o curso. Os guias são seu apoio extra.</strong><p>Você recebe este presente ao se matricular no Curso Completo de Informática.</p></div>
+            <p className="hc5-gift-included"><Check aria-hidden="true" /><span>Tudo incluso na sua matrícula, <strong>sem pagar nada a mais!</strong></span></p>
             <button type="button" className="hc5-gift-buy" onClick={openCheckout}>Quero o curso + meu presente!</button>
             <p className="hc5-gift-safety"><ShieldCheck aria-hidden="true" /> 7 dias de garantia • Acesso vitalício</p>
           </>}
         </div>
-        {!open && <p className="hc5-gift-footnote">Bônus incluído no curso completo, sem pagar a mais.<br />As aulas continuam sendo o principal.</p>}
       </div>
+      <Dialog.Root open={current !== null} onOpenChange={value => !value && closeViewer()}>
+        <Dialog.Portal>
+          <Dialog.Overlay className="hc5-guide-viewer-overlay" />
+          <Dialog.Content className="hc5-guide-viewer" aria-describedby={undefined} onOpenAutoFocus={event => event.preventDefault()} onCloseAutoFocus={event => { event.preventDefault(); trigger.current?.focus({ preventScroll: true }); }}>
+            {current && <>
+              <div className="hc5-guide-viewer-bar">
+                <Dialog.Title>Guia: {current.name}</Dialog.Title>
+                <Dialog.Close className="hc5-guide-viewer-close" aria-label="Fechar guia"><X aria-hidden="true" /></Dialog.Close>
+              </div>
+              <div className="hc5-guide-viewer-page"><img key={current.full} src={current.full} alt={current.alt} /></div>
+              <div className="hc5-guide-viewer-nav">
+                <button type="button" onClick={() => step(-1)}><ChevronLeft aria-hidden="true" /> Anterior</button>
+                <span>{(viewing ?? 0) + 1} de {guides.length}</span>
+                <button type="button" onClick={() => step(1)}>Próximo <ChevronRight aria-hidden="true" /></button>
+              </div>
+            </>}
+          </Dialog.Content>
+        </Dialog.Portal>
+      </Dialog.Root>
     </section>
   );
 }
