@@ -390,9 +390,6 @@ const AulaDemonstrativa = () => {
       <div className="container mx-auto px-4 max-w-4xl">
         {warm ? (
         <div className="text-center mb-5 md:mb-6">
-          <span className="inline-flex items-center gap-2 bg-green-500/15 text-green-300 text-sm font-bold px-4 py-2 rounded-full mb-4">
-            <HeartHandshake className="w-4 h-4" />
-          </span>
           <h2 ref={firstTitleRef} className="-mx-2 md:mx-0 font-black text-white leading-tight whitespace-nowrap text-3xl md:text-6xl">
             Você também consegue <span className="text-sky-300">aprender </span>
           </h2>
@@ -468,9 +465,6 @@ const AulaDemonstrativa = () => {
         <div className="text-center mb-3 md:mb-4">
           {warm ? (
             <>
-              <span className="inline-flex items-center gap-2 bg-amber-400 text-slate-900 text-xs md:text-sm font-black uppercase tracking-wide px-3 py-1.5 rounded-full mb-3">
-                <Award className="w-4 h-4" /> Aula completa de verdade
-              </span>
               <h2 ref={secondTitleRef} className="-mx-2 md:mx-0 font-black text-white leading-tight whitespace-nowrap text-3xl md:text-6xl">
                 Você aprende <span className="text-green-300">Fazendo junto!</span>
               </h2>
@@ -494,9 +488,6 @@ const AulaDemonstrativa = () => {
                 className="w-full h-full object-cover"
                 loading="lazy"
               />
-              <div className="absolute bottom-3 left-3 md:bottom-4 md:left-4 bg-slate-900/60 text-white text-xs md:text-sm font-bold px-3 py-1.5 rounded-lg">
-                {warm ? " 🎥 ASSISTA" : "Veja uma aula inteira de verdade"}
-              </div>
             </div>
           ) : (
             <div className="aspect-video relative">
