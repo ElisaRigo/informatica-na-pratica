@@ -391,7 +391,7 @@ const AulaDemonstrativa = () => {
         {warm ? (
         <div className="text-center mb-5 md:mb-6">
           <span className="inline-flex items-center gap-2 bg-green-500/15 text-green-300 text-sm font-bold px-4 py-2 rounded-full mb-4">
-            <HeartHandshake className="w-4 h-4" /> Aula de presente para você
+            <HeartHandshake className="w-4 h-4" />
           </span>
           <h2 ref={firstTitleRef} className="-mx-2 md:mx-0 font-black text-white leading-tight whitespace-nowrap text-3xl md:text-6xl">
             Você também consegue <span className="text-sky-300">aprender </span>
