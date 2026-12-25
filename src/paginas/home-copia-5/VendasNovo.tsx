@@ -1168,7 +1168,7 @@ const MiniValueSection = () => {
         <div className="mt-5">
           <LargeCTA onClick={openCheckout} className="group inline-flex items-center justify-center bg-green-600 hover:bg-green-700 active:scale-[.99] text-white font-extrabold rounded-2xl shadow-lg shadow-green-600/20 transition-all w-full py-4 md:py-5">
             <Monitor className="shrink-0" aria-hidden="true" />
-            <span data-cta-label>Quero perder o medo do computador</span>
+            <span data-cta-label>Quero aprender informática!</span>
           </LargeCTA>
         </div>
         <div className="mt-5 rounded-xl border-2 border-green-200 bg-green-50 px-5 py-4 text-center shadow-sm">
