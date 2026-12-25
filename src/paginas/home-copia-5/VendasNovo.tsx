@@ -395,7 +395,7 @@ const AulaDemonstrativa = () => {
             Você também consegue <span className="text-sky-300">aprender </span>
           </h2>
           <p className="text-slate-200 text-lg md:text-xl mt-3 max-w-2xl mx-auto leading-relaxed">
-            🎥 Descubra como aprender é fácil quando alguém explica com calma.
+            🎥Veja como é uma aula passo a passo — do jeito que você vai aprender !
           </p>
           <div className="mt-5 flex flex-wrap justify-center gap-2">
             {[
@@ -455,7 +455,7 @@ const AulaDemonstrativa = () => {
         </div>
 
         <p className="text-center text-slate-300 text-sm md:text-base mt-3 mb-2 leading-relaxed flex items-start justify-center gap-2 max-w-2xl mx-auto">
-          {warm ? "Você vai aprender comigo, como se eu estivesse ao seu lado. Repita sempre que precisar!" : "Sem termos difíceis. Sem pressa. A professora explica cada clique como se você estivesse do lado dela."}
+          {warm ? "Sem termos difíceis. Sem pressa. Você vai aprender comigo, como se eu estivesse ao seu lado." : "Sem termos difíceis. Sem pressa. A professora explica cada clique como se você estivesse do lado dela."}
         </p>
       </div>
     </section>
