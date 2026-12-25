@@ -40,3 +40,4 @@
 
 # Legibilidade da primeira oferta
 - [x] Aumentar espaçamento, corrigir ícone Hotmart, mover avatares acima da oferta e retirar faixa azul; conferir celular e computador.
+- [x] Unificar guias reais e quatro bônus acima do preço, com transição suave na foto e visual simples; conferir celular e computador.
