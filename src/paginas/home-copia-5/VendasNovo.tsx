@@ -1105,12 +1105,6 @@ const Certificate = () => (
 
 // ───────────────────────── Primeiro Valor (igual à home) ─────────────────────────
 const BonusBeneficios = () => {
-  const curso = [
-    { I: PqPlay, t: "+90 videoaulas", d: "Passo a passo do zero" },
-    { I: PqInfinity, t: "Acesso vitalício", d: "Sem mensalidade" },
-    { I: PqChat, t: "Suporte da professora", d: "Tire suas dúvidas" },
-    { I: PqAward, t: "Certificado", d: "De conclusão" },
-  ];
   const bonus = [
     { I: PqTrend, t: "Mercado de Trabalho", v: "R$ 127" },
     { I: PqKeys, t: "Atalhos Essenciais", v: "R$ 47" },
@@ -1120,21 +1114,6 @@ const BonusBeneficios = () => {
   return (
     <section className="py-8 px-4">
       <div className="max-w-3xl mx-auto">
-        <div className="text-center mb-5">
-          <span className="inline-block bg-blue-700 !text-white text-xs font-black px-3 py-1 rounded-full uppercase tracking-wide mb-2">Pacote completo</span>
-          <h2 className="font-black text-slate-900 text-2xl md:text-4xl leading-tight">Tudo o que você recebe hoje</h2>
-        </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-2">
-          {curso.map(({ I, t, d }) => (
-            <div key={t} className="rounded-2xl bg-white border-2 border-sky-200 shadow-lg px-3 py-2.5 flex items-center gap-3 text-left">
-              <div className="shrink-0 flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-br from-blue-600 to-sky-500 shadow-md">
-                <I className="h-6 w-6 !text-white" />
-              </div><div>
-              <p className="font-black text-slate-900 text-[17px] leading-tight">{t}</p>
-              <p className="text-[14px] text-slate-600 mt-0.5">{d}</p></div>
-            </div>
-          ))}
-        </div>
         <div className="mt-5 rounded-3xl bg-gradient-to-br from-amber-50 to-yellow-100 border-2 border-amber-300 shadow-lg p-4 md:p-6">
           <p className="flex items-center justify-center gap-2 font-black text-amber-800 text-lg mb-3">
             <PqGift className="h-6 w-6" /> 4 bônus de presente
