@@ -1,6 +1,7 @@
 import { PlayCircle as PqPlay, Infinity as PqInfinity, MessageCircle as PqChat, Award as PqAward, Gift as PqGift, Keyboard as PqKeys, FileText as PqFile, Mail as PqMail, TrendingUp as PqTrend } from "lucide-react";
 import "./claro.css";
 import { useGuidesCTA } from "./useGuidesCTA";
+import { finishInitialHome } from "./initial-home-handoff";
 import { useLayoutEffect, useEffect, useState, useRef, createContext, useContext } from "react";
 import type { ReactNode } from "react";
 import {
@@ -1615,6 +1616,7 @@ const VendasNovo = ({ videoThumb, centerPlay, instructorPhoto, minimalCtas = fal
   useEffect(() => {
     document.title = "Aprenda Informática do Zero • Curso Online com Garantia";
   }, []);
+  useLayoutEffect(finishInitialHome, []);
   return (
     <MinimalCtas.Provider value={minimalCtas}>
     <div className="home-copia-5-light min-h-screen pb-28">

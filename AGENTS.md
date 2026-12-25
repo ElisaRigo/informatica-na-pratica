@@ -35,8 +35,8 @@
 - Keep `/versao-05-07` on the isolated end-of-day July 5 snapshot (commit 6ead7fe5), with local presentation dependencies and root-scoped historical styles; reuse only byte-identical archived media so other routes never change.
 
 - Keep `/06` on the July 6 snapshot module with local dependencies and root-scoped styles so home changes never alter the archive.
-- Keep `/` on its independent copy of `/agora` under `src/paginas/home-agora/`, with `home-agora` / `ha-` style scopes and `HomeAgora` page, so future edits never change `/agora` or historical pages.
-- The home's instant first paint uses versioned local first-fold screenshots inlined through Vite from `src/paginas/home-agora/initial-home.html`, with the local mount handoff; retake the screenshots whenever its first screen changes to avoid flashing an older home.
+- Keep `/` on the `/home-copia` presentation (the v2109 module), and keep `src/paginas/home-agora/`, `/agora`, `/home-copia-4` and `/home-copia-5` on their own independent modules, so edits to any of them never change the home or the others.
+- The root instant first paint is disabled while `/` shows the v2109 presentation, because the inlined snapshot depicts a different first screen; the snapshot files stay under `src/paginas/home-agora/` to be rebuilt from whichever page the home actually renders.
 
 - Keep the home discount flow local to `home-agora`: all purchase controls request its dialog, and only accepting the gift emits checkout-start events with the actual discounted amount; historical helpers remain unchanged.
 

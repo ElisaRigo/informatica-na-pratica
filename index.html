@@ -232,19 +232,6 @@
     <link rel="dns-prefetch" href="https://api.mercadopago.com">
     <link rel="dns-prefetch" href="https://http2.mlstatic.com">
     
-    <!-- Early home only: the requested page is visible before application scripts. -->
-    <!-- initial-home-styles -->
-    <script>
-      if (window.location.pathname === '/') {
-        document.documentElement.dataset.initialHome = 'true';
-        var coverPreload = document.createElement('link');
-        coverPreload.rel = 'preload';
-        coverPreload.as = 'image';
-        coverPreload.href = window.innerWidth >= 768 ? '/images/home-unified-font-instant-desktop.jpg' : '/images/home-unified-font-instant-mobile.jpg';
-        coverPreload.setAttribute('fetchpriority', 'high');
-        document.head.appendChild(coverPreload);
-      }
-    </script>
     <link rel="modulepreload" href="/src/main.tsx" />
     
     <!-- Preload font crítica com display=swap -->
@@ -279,7 +266,6 @@
       <img height="1" width="1" style="display:none"
            src="https://www.facebook.com/tr?id=787096354071974&ev=PageView&noscript=1"/>
     </noscript>
-    <!-- initial-home-content -->
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
     
