@@ -396,7 +396,7 @@ const AulaDemonstrativa = () => {
             Você também consegue <span className="text-sky-300">aprender </span>
           </h2>
           <p className="text-slate-200 text-lg md:text-xl mt-3 max-w-2xl mx-auto leading-relaxed">
-            🎥Veja como é uma aula passo a passo — do jeito que você vai aprender !
+            🎥 Veja como é uma aula passo a passo — do jeito que você vai aprender!
           </p>
           <div className="mt-5 flex flex-wrap justify-center gap-2">
             {[
@@ -456,7 +456,7 @@ const AulaDemonstrativa = () => {
         </div>
 
         <p className="text-center text-slate-300 text-sm md:text-base mt-3 mb-2 leading-relaxed flex items-start justify-center gap-2 max-w-2xl mx-auto">
-          {warm ? "Sem termos difíceis. Sem pressa. Você vai aprender comigo, como se eu estivesse ao seu lado." : "Sem termos difíceis. Sem pressa. A professora explica cada clique como se você estivesse do lado dela."}
+          {warm ? "Sem termos difíceis. Sem pressa. Você vai aprender comigo, como se eu estivesse ao seu lado!" : "Sem termos difíceis. Sem pressa. A professora explica cada clique como se você estivesse do lado dela."}
         </p>
       </div>
     </section>
@@ -470,7 +470,7 @@ const AulaDemonstrativa = () => {
                 Você aprende <span className="text-sky-300">Fazendo junto!</span>
               </h2>
               <p className="text-slate-200 text-lg md:text-xl mt-3 max-w-2xl mx-auto leading-relaxed">
-                🎥 Assista e sinta como vai ser o seu curso, do começo ao fim.
+                🎥  Assista e sinta como vai ser o seu curso, do começo ao fim.
               </p>
             </>
           ) : (
@@ -516,7 +516,7 @@ const AulaDemonstrativa = () => {
           {warm ? (
           <>
           <p className="text-slate-100 text-lg md:text-xl max-w-2xl mx-auto leading-snug text-balance font-semibold">
-            Mais de <strong className="text-green-300">15.000 pessoas</strong> começaram assim, do zero. <span className="text-sky-300">Agora é a sua vez.</span>
+            Mais de <strong className="text-green-300">15.000 pessoas</strong> começaram assim, do zero. <span className="text-sky-300">Agora é a sua vez!</span>
           </p>
           </>
           ) : (
