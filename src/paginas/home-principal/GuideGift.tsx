@@ -44,6 +44,19 @@ export function GuideGift() {
 
   const reveal = () => {
     setOpen(true);
+    const hostname = window.location.hostname;
+    if (hostname === "informaticanapratica.com.br" || hostname === "www.informaticanapratica.com.br") {
+      try {
+        (window as any).gtag?.("event", "clique_presente", {
+          send_to: "G-08B5E33G3F",
+          page_path: "/",
+          event_category: "engagement",
+          event_label: "Descubra seu Presente",
+        });
+      } catch {
+        // Measurement must never prevent the gift from opening.
+      }
+    }
     requestAnimationFrame(() => section.current?.scrollIntoView?.({ block: "start", behavior: "smooth" }));
   };
   const closeGift = () => {

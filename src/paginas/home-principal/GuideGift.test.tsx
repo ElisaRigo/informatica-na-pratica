@@ -42,3 +42,34 @@ it("stays open while partially visible and closes once fully offscreen", () => {
   act(() => visibility([{ isIntersecting: false } as IntersectionObserverEntry], {} as IntersectionObserver));
   expect(screen.getByRole("button", { name: "Abrir meu presente" })).toBeVisible();
 });
+
+it("sends clique_presente to Analytics once per opening, not on closing or enlarging a guide", () => {
+  vi.stubGlobal("location", { hostname: "informaticanapratica.com.br" });
+  const gtag = vi.fn();
+  vi.stubGlobal("gtag", gtag);
+  render(<GuideGift />);
+  expect(gtag).not.toHaveBeenCalled();
+  fireEvent.click(screen.getByRole("button", { name: "Abrir meu presente" }));
+  expect(gtag).toHaveBeenCalledExactlyOnceWith("event", "clique_presente", {
+    send_to: "G-08B5E33G3F", page_path: "/", event_category: "engagement", event_label: "Descubra seu Presente",
+  });
+  fireEvent.click(screen.getByRole("button", { name: "Fechar presente" }));
+  expect(gtag).toHaveBeenCalledTimes(1);
+  fireEvent.click(screen.getByRole("button", { name: "Abrir meu presente" }));
+  expect(gtag).toHaveBeenCalledTimes(2);
+  fireEvent.click(screen.getByRole("button", { name: "Ampliar guia Word" }));
+  expect(gtag).toHaveBeenCalledTimes(2);
+});
+
+it("does not send gift clicks from preview or fail when Analytics is unavailable", () => {
+  const gtag = vi.fn();
+  vi.stubGlobal("gtag", gtag);
+  render(<GuideGift />);
+  fireEvent.click(screen.getByRole("button", { name: "Abrir meu presente" }));
+  expect(gtag).not.toHaveBeenCalled();
+  fireEvent.click(screen.getByRole("button", { name: "Fechar presente" }));
+  vi.stubGlobal("location", { hostname: "www.informaticanapratica.com.br" });
+  vi.stubGlobal("gtag", undefined);
+  fireEvent.click(screen.getByRole("button", { name: "Abrir meu presente" }));
+  expect(screen.getByRole("region", { name: "Seu presente: 4 Guias Práticos Ilustrados" })).toBeVisible();
+});
