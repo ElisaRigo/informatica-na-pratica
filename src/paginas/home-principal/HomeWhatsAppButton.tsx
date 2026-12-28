@@ -20,8 +20,7 @@ export const HomeWhatsAppButton = ({ raised = false }: { raised?: boolean }) => 
       target="_blank"
       rel="noopener noreferrer"
       onClick={handleWhatsAppClick}
-      className={`fixed right-4 z-50 ${raised ? "bottom-24 md:bottom-6" : "bottom-6"} bg-[#25D366] hover:bg-[#20BA5A] text-white font-bold px-4 py-3.5 rounded-full shadow-2xl transition-all hover:scale-110 animate-pulse flex items-center gap-2 group`}
-      data-testid="hp-home-whatsapp"
+      className={`fixed right-4 z-50 ${raised ? "bottom-24" : "bottom-6"} bg-[#25D366] hover:bg-[#20BA5A] text-white font-bold px-4 py-3.5 rounded-full shadow-2xl transition-all hover:scale-110 animate-pulse flex items-center gap-2 group`}
       aria-label="Tire suas dúvidas no WhatsApp"
     >
       <MessageCircle className="w-6 h-6 group-hover:animate-bounce" aria-hidden="true" />

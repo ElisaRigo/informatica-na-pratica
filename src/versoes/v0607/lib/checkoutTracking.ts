@@ -12,13 +12,9 @@ const uuid = () =>
   (crypto as any)?.randomUUID?.() ??
   `${Date.now()}-${Math.random().toString(36).slice(2)}`;
 
-export const openHotmartCheckout = (
-  url: string = CHECKOUT_URL,
-  options: { sameTab?: boolean } = {}
-) => {
-  // 1) Abrir a aba SINCRONAMENTE no clique (evita popup-blocker).
-  //    Com sameTab (opt-in), nenhuma aba em branco é aberta.
-  const newTab = options.sameTab ? null : window.open("about:blank", "_blank");
+export const openHotmartCheckout = (url: string = CHECKOUT_URL) => {
+  // 1) Abrir a aba SINCRONAMENTE no clique (evita popup-blocker)
+  const newTab = window.open("about:blank", "_blank");
 
   const eventID = uuid();
 

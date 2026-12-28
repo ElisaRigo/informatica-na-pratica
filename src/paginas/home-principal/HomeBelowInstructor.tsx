@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type ReactNode } from "react";
+import { useRef, useState, type ReactNode } from "react";
 import { ShieldCheck, Lock, CheckCircle2, Monitor, ArrowRight, Infinity as InfinityIcon, ChevronDown, Play, Pause, Volume2, Smartphone, ThumbsUp, Heart, Gift } from "lucide-react";
 import { openCheckout } from "./checkout";
 import { HomeBonuses } from "./HomeBonuses";
@@ -566,60 +566,18 @@ const Footer = () => (
 );
 
 // ───────────────────────── Sticky Mobile CTA ─────────────────────────
-// Aparece só depois que a pessoa viu a primeira oferta inteira (preço e garantia)
-// e some enquanto o presente está aberto, para não disputar o clique.
-// O WhatsApp flutuante acompanha: fica embaixo no começo, sobe junto com a barra
-// e também some enquanto o presente está aberto.
-const useFloatingState = () => {
-  const [state, setState] = useState({ seenOffer: false, giftOpen: false });
-  useEffect(() => {
-    const check = () => {
-      const offer = document.getElementById("primeiro-valor");
-      const giftOpen = !!document.querySelector("#hp-guides.is-open");
-      const seenOffer = !!offer && offer.getBoundingClientRect().bottom <= window.innerHeight;
-      setState((prev) => (prev.seenOffer === seenOffer && prev.giftOpen === giftOpen ? prev : { seenOffer, giftOpen }));
-    };
-    check();
-    window.addEventListener("scroll", check, { passive: true });
-    window.addEventListener("resize", check);
-    const gift = document.getElementById("hp-guides");
-    const observer = gift ? new MutationObserver(check) : null;
-    if (gift) observer!.observe(gift, { attributes: true, attributeFilter: ["class"] });
-    return () => {
-      window.removeEventListener("scroll", check);
-      window.removeEventListener("resize", check);
-      observer?.disconnect();
-    };
-  }, []);
-  return state;
-};
-
-const StickyMobile = ({ visible }: { visible: boolean }) => {
-  if (!visible) return null;
-  return (
-    <div data-testid="hp-home-fixed-bar" className="md:hidden fixed bottom-0 inset-x-0 z-30 bg-white border-t border-slate-200 px-2 py-3 shadow-2xl">
-      <button
-        onClick={() => openCheckout()}
-        className="w-full bg-green-600 active:scale-[.99] text-white font-extrabold px-2 py-4 rounded-xl flex items-center justify-center gap-1.5 [font-size:min(5vw,24px)] leading-[1.15] whitespace-nowrap"
-      >
-        <Monitor className="h-[1.05em] w-[1.05em] shrink-0" strokeWidth={2.5} />
-        <span>Quero aprender informática!</span>
-        <ArrowRight className="h-[1.05em] w-[1.05em] shrink-0" strokeWidth={2.5} aria-hidden="true" />
-      </button>
-    </div>
-  );
-};
-
-const FloatingControls = () => {
-  const { seenOffer, giftOpen } = useFloatingState();
-  const barVisible = seenOffer && !giftOpen;
-  return (
-    <>
-      <StickyMobile visible={barVisible} />
-      {!giftOpen && <HomeWhatsAppButton raised={barVisible} />}
-    </>
-  );
-};
+const StickyMobile = () => (
+  <div data-testid="hp-home-fixed-bar" className="md:hidden fixed bottom-0 inset-x-0 z-30 bg-white border-t border-slate-200 px-2 py-3 shadow-2xl">
+    <button
+      onClick={() => openCheckout()}
+      className="w-full bg-green-600 active:scale-[.99] text-white font-extrabold px-2 py-4 rounded-xl flex items-center justify-center gap-1.5 [font-size:min(5vw,24px)] leading-[1.15] whitespace-nowrap"
+    >
+      <Monitor className="h-[1.05em] w-[1.05em] shrink-0" strokeWidth={2.5} />
+      <span>Quero aprender informática!</span>
+      <ArrowRight className="h-[1.05em] w-[1.05em] shrink-0" strokeWidth={2.5} aria-hidden="true" />
+    </button>
+  </div>
+);
 
 export const HomeBelowInstructor = ({ courseContent }: { courseContent?: ReactNode }) => (
   <div className="hp-home-below bg-white text-slate-900">
@@ -635,6 +593,7 @@ export const HomeBelowInstructor = ({ courseContent }: { courseContent?: ReactNo
     <FAQ />
     <FinalCTA />
     <Footer />
-    <FloatingControls />
+    <StickyMobile />
+    <HomeWhatsAppButton raised />
   </div>
 );
