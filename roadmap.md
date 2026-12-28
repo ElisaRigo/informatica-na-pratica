@@ -44,3 +44,8 @@
 # Conteúdo da cópia 5 na home
 - [x] Copiar a apresentação completa da /home-copia-5 para a home, com estilos e controles independentes.
 - [x] Conferir home, presente, compra, celular, computador e preservação da cópia 5.
+
+# Checkouts sem compra na home
+- [x] Mostrar o botão fixo do celular só depois da primeira oferta e escondê-lo com o presente aberto.
+- [x] Abrir o pagamento na mesma aba, sem forçar cartão de crédito.
+- [ ] Dona confere no celular se o valor e as parcelas na Hotmart batem com R$ 297 / 12x de R$ 30,72.

@@ -43,3 +43,4 @@
 - Keep `/home-copia-5` under `src/paginas/home-copia-5/` with `hc5-` styles and local presentation dependencies; use the existing historical Hotmart helper for its direct offer so tracking remains consistent and sibling pages stay isolated.
 
 - Keep `/home-copia-6` on its own snapshot of `/home-copia-5` under `src/paginas/home-copia-6/`, with `hc6-` styles and its own discount event and local presentation dependencies, so edits never change the source or other pages.
+- Open the home checkout through the shared Hotmart helper's opt-in `sameTab` option with a URL that preselects no payment method, so tracking stays shared while historical pages keep their new-tab default.
