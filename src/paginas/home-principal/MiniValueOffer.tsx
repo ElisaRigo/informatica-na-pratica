@@ -15,7 +15,7 @@ export const MiniValueOffer = () => (
         <p className="hp-photo-offer-installments">ou <strong>12x de R$ 30,72</strong> no cartão</p>
         <p className="hp-photo-offer-bonuses">
           <Gift aria-hidden="true" />
-          <span>Hoje você leva os <strong>Guias Práticos + 4 bônus exclusivos</strong></span>
+          <span>Além do curso Hoje você leva os <strong>Guias Práticos + 4 bônus exclusivos</strong></span>
         </p>
       </div>
       <div className="hp-photo-offer-trust">
