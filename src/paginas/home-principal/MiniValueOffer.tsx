@@ -1,24 +1,22 @@
 import { CircleChevronRight, Gift, Monitor, ShieldCheck, Zap } from "lucide-react";
-import photo from "@/assets/hc5-elisa-oferta-recortada.webp.asset.json";
 import { openCheckout } from "./checkout";
 import "./mini-value-offer.css";
 
 export const MiniValueOffer = () => (
   <section id="primeiro-valor" className="hp-photo-offer" aria-labelledby="hp-photo-offer-title">
     <div className="hp-photo-offer-inner">
-      <div className="hp-photo-offer-top">
-        <div className="hp-photo-offer-portrait">
-          <img src={photo.url} alt="Professora Elisa sorrindo" width={677} height={1100} loading="lazy" />
-        </div>
-        <div className="hp-photo-offer-copy">
-          <h2 id="hp-photo-offer-title">Curso Completo de <span>Informática</span></h2>
-          <p className="hp-photo-offer-summary">+90 videoaulas • Suporte Direto • Acesso vitalício</p>
-          <p className="hp-photo-offer-gift"><Gift aria-hidden="true" /><span>+ Guias Práticos Ilustrados de presente</span></p>
-          <p className="hp-photo-offer-anchor">de <del>R$ 497,00</del> por apenas</p>
-          <p className="hp-photo-offer-price">R$ 297,00</p>
-          <p className="hp-photo-offer-installments">ou <strong>12x de R$ 30,72</strong> no cartão</p>
-          <p className="hp-photo-offer-bonuses"><Gift aria-hidden="true" /><span>Hoje você leva + <strong>4 bônus exclusivos</strong></span></p>
-        </div>
+      <div className="hp-photo-offer-copy">
+        <h2 id="hp-photo-offer-title">Curso Completo de Informática</h2>
+        <p className="hp-photo-offer-summary">+90 videoaulas · Suporte Direto · Acesso vitalício</p>
+        <span className="hp-photo-offer-divider" aria-hidden="true" />
+        <p className="hp-photo-offer-urgency">Desconto de R$ 200 liberado hoje</p>
+        <p className="hp-photo-offer-anchor">de <del>R$ 497,00</del> por apenas</p>
+        <p className="hp-photo-offer-price">R$ 297,00</p>
+        <p className="hp-photo-offer-installments">ou <strong>12x de R$ 30,72</strong> no cartão</p>
+        <p className="hp-photo-offer-bonuses">
+          <Gift aria-hidden="true" />
+          <span>Hoje você leva os <strong>Guias Práticos + 4 bônus exclusivos</strong></span>
+        </p>
       </div>
       <div className="hp-photo-offer-trust">
         <div><ShieldCheck aria-hidden="true" /><span>Compra<br /><strong>100% segura</strong></span></div>

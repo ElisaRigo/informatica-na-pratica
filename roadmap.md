@@ -44,3 +44,6 @@
 # Conteúdo da cópia 5 na home
 - [x] Copiar a apresentação completa da /home-copia-5 para a home, com estilos e controles independentes.
 - [x] Conferir home, presente, compra, celular, computador e preservação da cópia 5.
+
+# Primeira oferta simplificada na home
+- [x] Trocar o topo com foto da primeira oferta na home pelo bloco centralizado com urgência leve ("Desconto de R$ 200 liberado hoje"), mantendo selos de compra, botão verde e garantia.
