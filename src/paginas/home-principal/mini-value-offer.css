@@ -46,6 +46,3 @@
 @media (min-width: 768px) {
   .home-principal-light #primeiro-valor.hp-photo-offer { padding: 40px 24px 44px; }
 }
-
-.hp-value-social-proof { padding: 22px 12px 16px; background: hsl(var(--hp-surface)); }
-.hp-value-social-proof > div { margin-bottom: 0; }

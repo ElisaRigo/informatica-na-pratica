@@ -30,6 +30,7 @@ import {
   MessageCircle,
   GraduationCap,
   BookOpen,
+  Quote,
  } from "lucide-react";
 import logoBlue from "@/versoes/homebackup/assets/logo-blue.png";
 import elisa from "@/versoes/homebackup/assets/elisa-photo.jpg";
@@ -38,8 +39,6 @@ import heroCover from "@/versoes/homebackup/assets/hero-video-cover-home.jpg";
 const homeVideoThumb = "/images/capa-primeiro-video-aprender.jpg";
 import certificado from "@/versoes/homebackup/assets/certificado-exemplo.png";
 import recadoVideo from "@/assets/agora-recado-professora-leve.mp4.asset.json";
-import thirdVideoCover from "@/assets/hc5-terceiro-video.png.asset.json";
-const aulaGratisThumb = thirdVideoCover.url;
 import freeClassCover from "@/assets/hc5-segundo-video.png.asset.json";
 const freeClassThumb = freeClassCover.url;
 import avatar1 from "@/versoes/homebackup/assets/testimonial-new-1.jpg";
@@ -190,13 +189,13 @@ const ProgramMiniatures = () => (
 );
 
 const SocialProofRow = () => (
-  <div className="mb-3 flex items-center justify-center gap-3">
-    <div className="flex -space-x-2">
+  <div className="hp-social-proof-row mb-3 flex items-center justify-center gap-3">
+    <div className="hp-social-proof-avatars flex -space-x-2">
       {[avatar1, avatar2, avatar3, avatar4, avatar5].map((a, i) => (
         <img key={i} src={a} alt="" className="w-9 h-9 rounded-full border-2 border-white object-cover" />
       ))}
     </div>
-    <div className="text-left">
+    <div className="hp-social-proof-copy text-left">
       <div className="flex">
         {[...Array(5)].map((_, i) => (
           <Star key={i} className="w-4 h-4 text-yellow-400 fill-yellow-400" />
@@ -205,6 +204,48 @@ const SocialProofRow = () => (
       <p className="text-xs text-slate-300 font-medium">+15.000 alunos já aprenderam</p>
     </div>
   </div>
+);
+
+const miniTestimonials = [
+  {
+    name: "Tereza S.",
+    text: "Tô conseguindo usar o computador sozinha, muito obrigada!",
+  },
+  {
+    name: "Marcos V.",
+    text: "Achei que era difícil mas a didática é perfeita, parabéns!",
+  },
+  {
+    name: "Maria G.",
+    text: "Com 68 anos aprendi a mexer no computador. Deus abençoe!",
+  },
+];
+
+const MiniTestimonials = () => (
+  <section
+    className="hp-dark hp-mini-testimonials"
+    aria-labelledby="hp-mini-testimonials-title"
+    data-testid="hp-mini-testimonials"
+  >
+    <div className="container mx-auto max-w-4xl px-4">
+      <h2 id="hp-mini-testimonials-title">
+        O método que já ensinou <span>mais de 15.000 alunos</span> a perder o medo do computador.
+      </h2>
+      <SocialProofRow />
+      <div className="hp-mini-testimonials-grid">
+        {miniTestimonials.map((testimonial) => (
+          <figure key={testimonial.name} className="hp-mini-testimonial">
+            <Quote aria-hidden="true" />
+            <blockquote>“{testimonial.text}”</blockquote>
+            <figcaption>— {testimonial.name}</figcaption>
+          </figure>
+        ))}
+      </div>
+      <p className="hp-mini-testimonials-note">
+        Você também pode começar do zero, no seu ritmo e com ajuda em cada passo.
+      </p>
+    </div>
+  </section>
 );
 
 // ───────────────────────── Header ─────────────────────────
@@ -362,15 +403,13 @@ const Identification = () => {
 
 // ───────────────────────── Aula Demonstrativa (após o Quiz) ─────────────────────────
 const AulaDemonstrativa = () => {
-  const [isPlaying, setIsPlaying] = useState(false);
   const [isFreeClassPlaying, setIsFreeClassPlaying] = useState(false);
   const warm = useContext(MinimalCtas);
   const firstTitleRef = useRef<HTMLHeadingElement>(null);
-  const secondTitleRef = useRef<HTMLHeadingElement>(null);
 
   useEffect(() => {
     if (!warm) return;
-    const titles = [firstTitleRef.current, secondTitleRef.current].filter(
+    const titles = [firstTitleRef.current].filter(
       (title): title is HTMLHeadingElement => title !== null,
     );
     const fitTitles = () => {
@@ -467,73 +506,7 @@ const AulaDemonstrativa = () => {
       </div>
     </section>
 
-    <section className="py-4 md:py-6 bg-white/5 border-t border-white/10">
-      <div className="container mx-auto px-4 max-w-4xl">
-        <div className="text-center mb-3 md:mb-4">
-          {warm ? (
-            <>
-              <h2 ref={secondTitleRef} className="-mx-2 md:mx-0 font-black text-white leading-tight whitespace-nowrap text-3xl md:text-6xl">
-                Você aprende <span className="text-sky-300">Fazendo junto!</span>
-              </h2>
-              <p className="text-slate-200 text-lg md:text-xl mt-3 max-w-2xl mx-auto leading-relaxed">
-                🎥  Assista e sinta como vai ser o seu curso, do começo ao fim.
-              </p>
-            </>
-          ) : (
-          <h2 className="text-2xl md:text-4xl font-hero text-white leading-tight text-balance">
-            Aprender Informática vai transformar sua vida!
-          </h2>
-          )}
-        </div>
-
-        <div className="relative max-w-3xl -mx-4 md:mx-auto rounded-none md:rounded-2xl overflow-hidden shadow-xl shadow-blue-900/10 border-0 md:border border-white/10">
-          {!isPlaying ? (
-            <div className="relative aspect-video cursor-pointer group" onClick={() => setIsPlaying(true)}>
-              <img
-                src={aulaGratisThumb}
-                alt="Aula completa do curso"
-                className="w-full h-full object-cover"
-                loading="lazy"
-              />
-            </div>
-          ) : (
-            <div className="aspect-video relative">
-              <iframe
-                src="https://www.youtube-nocookie.com/embed/_0OPLnEiMHk?rel=0&controls=1&modestbranding=1&playsinline=1&iv_load_policy=3&fs=1&autoplay=1"
-                title="Aula completa do curso"
-                className="w-full h-full"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                referrerPolicy="strict-origin-when-cross-origin"
-                allowFullScreen
-              />
-              <a
-                href="https://www.youtube.com/watch?v=_0OPLnEiMHk"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="absolute bottom-2 right-2 bg-black/60 hover:bg-black/80 text-white text-[10px] md:text-xs px-2 py-1 rounded"
-              >
-                Ver no YouTube
-              </a>
-            </div>
-          )}
-        </div>
-
-        <div className={warm ? "text-center mt-4 md:mt-6" : "text-center space-y-4 mt-8 md:mt-10"}>
-          {warm ? (
-          <>
-          <p className="text-slate-100 text-lg md:text-xl max-w-2xl mx-auto leading-snug text-balance font-semibold">
-            Mais de <strong className="text-green-300">15.000 pessoas</strong> começaram assim, do zero. <span className="text-sky-300">Agora é a sua vez!</span>
-          </p>
-          </>
-          ) : (
-          <p className="text-slate-200 text-base md:text-lg max-w-2xl mx-auto leading-relaxed">
-            Essa é a mesma didática que já fez <strong className="text-white">+15.000 pessoas</strong> saírem do
-            zero e usarem o computador com confiança.
-          </p>
-          )}
-        </div>
-      </div>
-    </section>
+    <MiniTestimonials />
     </>
   );
 };
@@ -1533,9 +1506,6 @@ const VendasNovo = ({ videoThumb, centerPlay, instructorPhoto, minimalCtas = fal
       <Hero videoThumb={videoThumb} centerPlay={centerPlay} headline={headline} hidePrograms={hidePrograms} showCourseSeals={showCourseSeals} />
       <AulaDemonstrativa />
       <GuideGift />
-      <div className="hp-value-social-proof">
-        <SocialProofRow />
-      </div>
       <MiniValueSection />
       <Instructor photo={instructorPhoto} />
     </div>

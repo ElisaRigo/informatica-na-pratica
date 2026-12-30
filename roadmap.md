@@ -47,3 +47,7 @@
 
 # Primeira oferta simplificada na home
 - [x] Trocar o topo com foto da primeira oferta na home pelo bloco centralizado com urgência leve ("Desconto de R$ 200 liberado hoje"), mantendo selos de compra, botão verde e garantia.
+
+# Mini seção de depoimentos na home
+- [x] Substituir a segunda aula por uma mini seção compacta com o método, prova social e três comentários reais.
+- [x] Mover a faixa de 15 mil alunos para essa seção e mantê-la fora da primeira oferta.
